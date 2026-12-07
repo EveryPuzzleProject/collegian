@@ -1,0 +1,99 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-12-04",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-12-04-L004",
+   "title": "Crossword",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1978-12-04",
+    "1978-12-05",
+    "1978-12-06"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-12-05",
+     "page": "s0-L012",
+     "scan": "collegian-pages-1978-12-05",
+     "source": "scan",
+     "leaf": 12,
+     "folio": 13,
+     "box": [
+      411,
+      2468,
+      652,
+      2700
+     ],
+     "by": "grid finder",
+     "key": "s0-L012-g1",
+     "copy_of": "s0-L012-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 2,
+      "record": "sha256:457b6051b1bb3bbbd6a219bdc5e6557af902dff822639cf7772f6f754df3ff72"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-12-05",
+    "source": "scan",
+    "scan": "collegian-pages-1978-12-05",
+    "leaf": 12,
+    "page": "s0-L012",
+    "box": [
+     411,
+     2468,
+     652,
+     2700
+    ],
+    "by": "grid finder",
+    "key": "s0-L012-g1",
+    "mismatches": 0,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-12-04": "sha256:548982ce4f68ac6a5c4c167df33ebdb38fb017a02bb47bf1314594d2788644ed",
+  "1978-12-05": "sha256:130b909d9ba8e8782bdfd27ae2bfc944fbf24b7d99f7848ebcc23b637a377b77",
+  "1978-12-06": "sha256:a6643a002122ac8633c4e880f6b2831cf45e00dd700d8522dd7dbe2647bc6dd7"
+ }
+}

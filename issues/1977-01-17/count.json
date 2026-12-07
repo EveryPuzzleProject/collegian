@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-17",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:40Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:bf0c5045ae46d0b591d776fc3e4eabeeed2d281ea289eaea768c6e5af4076950",
+  "map.json": "sha256:5256b6e4e0dc3e1a67d1e599d0274266f4ca21589c8b99aec7b37b4f5e269946"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-17-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Night and Day",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 71 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 84 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 84",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.739)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 11)",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Block b3 holds the whole bordered puzzle box (Down at right of grid, Across below). Small block b5 sits inside the Across list (garbled OCR, no clue lines). Pointer printed under the Down list; code missed it. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L010-g1",
+   "page": "s0-L010",
+   "scan": "collegian-pages-1977-01-17",
+   "leaf": 10,
+   "folio": 11,
+   "box": [
+    210,
+    1608,
+    563,
+    1958
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Night and Day",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

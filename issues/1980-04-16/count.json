@@ -1,0 +1,67 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-04-16",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:49Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:88e23958e4ddd621e72fc08a1c77694793a5502a7efb5b276fa6d2fdceda8b0e",
+  "map.json": "sha256:442d7aeb44aeaf4bd9a05b9b4c2833ddaf373dc305ab23cd1a1f2679d1a070d1"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-04-16-L007",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L007-g1",
+   "page": "s0-L007",
+   "twins": [
+    "s0-L008-g1"
+   ],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 3 OCR lines start with a clue number",
+    "numbers-fit: 0 of the grid's 57 clue numbers start OCR lines in the areas named (0%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 15 (right half of the 14-15 spread). The Across and Down lists to the left of the grid are not captured as OCR blocks; only b65 (a fragment) falls inside them."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L007",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists (left of the grid, under 'Across' and 'Down' headings, page 15) are not OCR blocks; only fragment b65 (and b55/b68 on s0-L008) overlap them."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

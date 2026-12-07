@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-28",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-28-L003",
+   "title": "PHILADELPHIA FREEDOM",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-28",
+    "1976-04-29"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-28",
+     "page": "s0-L006",
+     "scan": "collegian-pages-1976-04-28",
+     "source": "scan",
+     "leaf": 6,
+     "folio": 7,
+     "box": [
+      207,
+      2320,
+      577,
+      2677
+     ],
+     "by": "grid finder",
+     "key": "s0-L006-g1",
+     "copy_of": "s0-L006-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:d91aa82f82a09caaeda6f6bf99eb573e6341bec7a44ab330c2907e9b5519cd52"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-28",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-28",
+    "leaf": 6,
+    "page": "s0-L006",
+    "box": [
+     207,
+     2320,
+     577,
+     2677
+    ],
+    "by": "grid finder",
+    "key": "s0-L006-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-28": "sha256:5e4210d462874a016459f73339b6b5531da9909c99d39feb54ea90d2bcac0f94",
+  "1976-04-29": "sha256:c21cb241f0f70ca99b6a591036a9d8649bc9deeb6d446934a35152520842b7d0"
+ }
+}

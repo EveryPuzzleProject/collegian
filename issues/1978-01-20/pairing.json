@@ -1,0 +1,155 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-01-20",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-20-L000",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1978-01-20",
+    "1978-01-23"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-01-23",
+     "page": "s0-L007",
+     "scan": "collegian-pages-1978-01-23",
+     "source": "scan",
+     "leaf": 7,
+     "folio": 8,
+     "box": [
+      1212,
+      2743,
+      1448,
+      2975
+     ],
+     "by": "grid finder",
+     "key": "s0-L007-g1",
+     "copy_of": "s0-L007-g1",
+     "window_at": null,
+     "mismatches": 12,
+     "title": "Answers",
+     "answers": {
+      "quote": "(Puzzle on page 4)",
+      "title": "",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 11,
+      "record": "sha256:eaa8f9988a376bea968e2927ceb0995fb44847bd02c1885dcc7526106b8bc5ba"
+     },
+     "relation": "next issue",
+     "era": 1,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      1,
+      1,
+      1,
+      1,
+      12
+     ]
+    }
+   ],
+   "decision": "choose",
+   "level": 2,
+   "conflict": "the key 1978-01-23/s0-L007-g1 fits 2 puzzles equally: collegian1978-01-20-L000, collegian1978-01-23-L003"
+  },
+  {
+   "pid": "collegian1978-01-20-L003",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1978-01-20",
+    "1978-01-23"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-01-20",
+     "page": "s0-L013",
+     "scan": "collegian-pages-1978-01-20",
+     "source": "scan",
+     "leaf": 13,
+     "folio": 14,
+     "box": [
+      678,
+      928,
+      923,
+      1187
+     ],
+     "by": "grid finder",
+     "key": "s0-L013-g1",
+     "copy_of": "s0-L013-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers",
+     "answers": {
+      "quote": "(Puzzle on page 4)",
+      "title": "",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:5a632b658a9328bf23c823701a4b45a88f934f568c0645cf5b3bead17b2eacd4"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-01-20",
+    "source": "scan",
+    "scan": "collegian-pages-1978-01-20",
+    "leaf": 13,
+    "page": "s0-L013",
+    "box": [
+     678,
+     928,
+     923,
+     1187
+    ],
+    "by": "grid finder",
+    "key": "s0-L013-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 1,
+  "none": 0
+ },
+ "inputs": {
+  "1978-01-20": "sha256:0ba5b1ce24ee22cc501ce82fef116ba595b37fa9fac00e0ad7a25bb08c2074a7",
+  "1978-01-23": "sha256:b8e0c8754440a6fbba00d86baffee77d86f6c15a04eae4ad099b0b28ed105ec7"
+ }
+}

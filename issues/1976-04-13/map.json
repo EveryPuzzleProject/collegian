@@ -1,0 +1,113 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-13",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:54Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 17830,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:a87531ca3edb66f4c3245ddec0f87ead2377539579a7c87a67e2980f5094e491"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46921,
+   "source": "sha256:fd6ffe248ed07fc6483ebf29a5bdbf555f603ed465ac80d901f4aef1b8f26d16"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.48647,
+   "source": "sha256:31ba8a803ad10464a0aafb049110ebb2d435cece293d9501b243fdf60d6b24c2"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.47393,
+   "source": "sha256:4876dee509845168f3944cb92b247adadf361bdbdbbb8c57f445e6335605e741"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "ROYAL FLUSH",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b17",
+      "b8",
+      "b9",
+      "b18"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 7)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b17, which also runs down over the 8-Ball and Little Caesars ads; Across list under the grid in b8, b9, b18, with its last column inside b17. The pointer (printed small under the Down list, missed by code) says page 7, but this issue's answer grid headed 'answers to page 4 puzzle' is on page 5 (s0-L004-g1). Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 123 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 93 clue numbers start OCR lines in the areas named (0%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.75)"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L004-g1",
+   "kind": "answer grid",
+   "title": "(answers to page 4 puzzle)",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "ROYAL FLUSH",
+    "folio": 4
+   },
+   "notes": "Answer key to the page 4 crossword in this issue, though that puzzle's pointer says page 7; under 'Compliments of the Penn State Bookstore'.",
+   "checks": [],
+   "page": "s0-L004"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "",
+   "what": "page not given",
+   "why": "(answers to puzzle on page 7) under the p. 4 crossword; page 7 is not in the task, and the answer grid for page 4 is actually printed on page 5 (s0-L004), so the pointer looks misprinted."
+  }
+ ],
+ "notes": "One crossword (p. 4); its answer grid is on p. 5, not p. 7 as its pointer says.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 3,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

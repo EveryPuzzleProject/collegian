@@ -1,0 +1,98 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-01",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:54Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:5500a94f9009c24803d28853af1510a8f0ad3e958b6576627e8892dab61a4733",
+  "map.json": "sha256:17b0db58a5304cd2616087d50beb5cc277fa2e8242d1ee360787b0d18c2532ab"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-01-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "THE THIRD MAN",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 52 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 94 clue numbers start OCR lines in the areas named (0%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers on page 6",
+    "page": "s0-L005",
+    "where": "page"
+   },
+   "notes": "Down list in b24 (right of grid); Across list under the grid split across b5, b6 and b7, and b7 also runs down into the Fred Harris ad below. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L005-g1",
+   "page": "s0-L005",
+   "scan": "collegian-pages-1976-04-01",
+   "leaf": 5,
+   "folio": 6,
+   "box": [
+    1841,
+    1843,
+    2210,
+    2201
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "(Answers to page 4 puzzle)",
+   "answers": {
+    "quote": "(Answers to page 4 puzzle)",
+    "title": "THE THIRD MAN",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "kind": "advertisement",
+   "notes": "April 1976 calendar in a full-page Penn State Bookstore ad (ring days).",
+   "box": [
+    412,
+    1255,
+    2144,
+    3044
+   ],
+   "rows": 5,
+   "cols": 7
+  }
+ ],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 1,
+  "doubts": 0
+ }
+}

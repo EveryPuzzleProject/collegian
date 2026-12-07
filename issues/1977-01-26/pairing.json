@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-26",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-26-L003",
+   "title": "14 Karat",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-26",
+    "1977-01-27"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-26",
+     "page": "s0-L011",
+     "scan": "collegian-pages-1977-01-26",
+     "source": "scan",
+     "leaf": 11,
+     "folio": 12,
+     "box": [
+      1013,
+      1745,
+      1364,
+      2092
+     ],
+     "by": "grid finder",
+     "key": "s0-L011-g1",
+     "copy_of": "s0-L011-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "14 Karat",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:f16c4e3e1c6e5f93047d6b59b59316ed969fbe03bf9ff8f9b4958449ef7ed60c"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-26",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-26",
+    "leaf": 11,
+    "page": "s0-L011",
+    "box": [
+     1013,
+     1745,
+     1364,
+     2092
+    ],
+    "by": "grid finder",
+    "key": "s0-L011-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-26": "sha256:43622481e0451411ef47b592657154261c1f0d2fa8d23c9b4ccb759916af498d",
+  "1977-01-27": "sha256:b8c7e4278668b7f61bbcd0df4236e5f40b0b0f725115ce8c0754394faf4e188a"
+ }
+}

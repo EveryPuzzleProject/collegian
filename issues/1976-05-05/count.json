@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-05-05",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:20Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:7f96a688e5beea174f4f5140fab0e64ad2007ececc097154d8544eff2f22ee43",
+  "map.json": "sha256:08dd6d2925c2c847d68ea601a942c5480cd89a7816a6969618b3166cddaca689"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-05-05-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "KIPLING",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 85 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 87 clue numbers start OCR lines in the areas named (0%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.469)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers to puzzle on page 9)",
+    "page": "s0-L008",
+    "where": "page"
+   },
+   "notes": "Across list is b2, b3, b5 and its last column inside b7; Down list is b7 (with the pointer). Pointer printed; code missed it. Byline By Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L008-g1",
+   "page": "s0-L008",
+   "scan": "collegian-pages-1976-05-05",
+   "leaf": 8,
+   "folio": 9,
+   "box": [
+    1795,
+    1290,
+    2168,
+    1650
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

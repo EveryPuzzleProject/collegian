@@ -1,0 +1,103 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1979-04-19-L014",
+ "publication": "collegian",
+ "issue": "1979-04-19",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1979-04-19",
+   "scan": "collegian-pages-1979-04-19",
+   "leaf": 14,
+   "role": "grid",
+   "folio": 15,
+   "area": [
+    1796,
+    353,
+    2277,
+    828
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:636772a7673a): its quad's bounding box, grid s0-L014-g1 15x15",
+   "grid": "s0-L014-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:collegian-pages-1979-04-19",
+   "scan": "collegian-pages-1979-04-19",
+   "leaf": 14,
+   "role": "clues",
+   "folio": 15,
+   "area": [
+    1228,
+    171,
+    2135,
+    1443
+   ],
+   "area_from": "OCR text blocks b17, b25, b26 of s0-L014 (issue-pages/2)",
+   "blocks": [
+    "b17",
+    "b25",
+    "b26"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:collegian-pages-1979-04-23",
+   "scan": "collegian-pages-1979-04-23",
+   "leaf": 10,
+   "role": "solution",
+   "area": [
+    943,
+    2007,
+    1180,
+    2246
+   ],
+   "area_from": "the grid finder (s0-L010-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): later issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:d5b982e4771b473eb4ebb6a8bff7322ab68f36236c45e29de354ad47c925d907",
+  "map_json": "sha256:bff403b51fbdce28082a2c6c77f9f56938c6f76029e7dbf49826bdf1f79cadb4",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "(Answers in tomorrow's Collegian Classifieds)",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "numbers-fit: 6 of the grid's 61 clue numbers start OCR lines in the areas named (10%); 1 numbers above its last, 61"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1979-04-19/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:20:20Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 6 of the grid's 61 clue numbers start OCR lines in the areas named (10%); 1 numbers above its last, 61); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: collegian-pages-1979-04-23 leaf 10"
+  }
+ ]
+}

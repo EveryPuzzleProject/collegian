@@ -1,0 +1,149 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-09",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:52Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 17830,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:9a9159de8904ed9a16bfcb7a9c46869b51045dc231c8ccce50e9339818bcc52e"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46962,
+   "source": "sha256:60f7e202d847f76d07e37b6bec3e9826c4e68e31dfe2339bbaac0cbbec6d5fd5"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47718,
+   "source": "sha256:a7392c581f8d1c1035cd296385291e76e4a87ea30de11751e6c5f51e55db8935"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.47184,
+   "source": "sha256:9f8e08574b7d5136157c0dfb0e22fa68e27a285849195678f7d0b5c60c3ea32d"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.47436,
+   "source": "sha256:e2a9e1413b8e7004a833f6de7447545eb00a35e4e618118dcedae595fcfc46fc"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.47045,
+   "source": "sha256:0af32c45b64c2a5e5a9a4e6c06401b8d31f7fa0d032bf094f30a5945e1854b8e"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.47464,
+   "source": "sha256:6b5187d9f6dc5808f06c33c65abe1a89c17c51671a3b3ebf05e1b16dd2cd91a6"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.47253,
+   "source": "sha256:cd5848c0fcf1b9d0496a6afe511ac57c4012ad9cc6aed5ecf85651a765bab297"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "CROSSWORDS",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b12",
+      "b5",
+      "b4",
+      "b13"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers on page 10)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b12 (its first lines, above b12's top, are in no block; b12 also runs down into the ads below); Across list under the grid in b5, b4, b13, with its last column inside b12. The pointer says page 10, but this issue's answer grid headed 'answers to page 4 puzzle' is on page 12 (s0-L011-g1). Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 87 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "1 of the grid's 77 clue numbers start OCR lines in the areas named (1%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.739)"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L006-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "The finder took the starred border of the Colloquy / Edmund Muskie lecture ad for a grid.",
+   "checks": [],
+   "page": "s0-L006"
+  },
+  {
+   "grid": "s0-L011-g1",
+   "kind": "answer grid",
+   "title": "(answers to page 4 puzzle)",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "CROSSWORDS",
+    "folio": 4
+   },
+   "notes": "Answer key to the page 4 crossword in this issue, though that puzzle's pointer says page 10; 'Compliments of the Penn State Bookstore' under it.",
+   "checks": [],
+   "page": "s0-L011"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "",
+   "what": "page not given",
+   "why": "(answers on page 10) under the p. 4 crossword; page 10 is not in the task, and the answer grid for page 4 is actually printed on page 12 (s0-L011), so the pointer looks misprinted."
+  }
+ ],
+ "notes": "One crossword (p. 4); its answer grid is on p. 12, not p. 10 as its pointer says.",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 3,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1,
+   "advertisement": 1
+  }
+ }
+}

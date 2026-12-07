@@ -1,0 +1,116 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:38Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:cca952940e21f4f3a123a9a04724c4bc91385a469481ce049cef080db82ecd52"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.4561,
+   "source": "sha256:27766663d2943ed87ef77a22b3285d9727ecdf78f479815990fc61e879c3d6e6"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.4574,
+   "source": "sha256:34b914bd9068be6e920d501433344b3ee40c577f0b3269c4ff43f8e5a03bbd36"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.45964,
+   "source": "sha256:c1c59f6187e18a4690246c6f9cb75df70375686991ac0e9661cfe6a960d174cc"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.45519,
+   "source": "sha256:c22fb39aa2b46d49f03631c22440cd942765c51451d7c5b37b776354b0f75d44"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Puns and Anagrams",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b3",
+      "b20",
+      "b8",
+      "b9",
+      "b13"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answers on page 7",
+    "page": "s0-L006",
+    "where": "page"
+   },
+   "notes": "Puns-and-anagrams style clues (American, not a British cryptic). b3 spans the bordered puzzle box; b20 is the Down list right of the grid; b8, b9, b13 are pieces of the three Across columns below. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "2 of 50 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "2 of the grid's 71 clue numbers start OCR lines in the areas named (3%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L006 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L006-g1",
+   "kind": "answer grid",
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Puns and Anagrams",
+    "folio": 4
+   },
+   "notes": "Filled key with 'Compliments of the Penn State Bookstore' under it; answers this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

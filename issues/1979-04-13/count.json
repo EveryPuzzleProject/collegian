@@ -1,0 +1,89 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1979-04-13",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:00Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:0010d42143d0c401ecb4bdec05b98744264ce0bbd3d4e465556be277bc5afe6a",
+  "map.json": "sha256:4e65391125ee8e67f650bb3cddd96ef93e558c31ed7041d99a9e9139a92cdd1f"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-13-L014",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L014-g1",
+   "page": "s0-L014",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 58 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 53 clue numbers start OCR lines in the areas named (2%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b34); no puzzle title. Clues left of the grid: b19 (Across 1-30), b29 (Across, from about 38 to 53), b23 (Down 1-26), b30 (Down 27-49). The first lines of the right Across column (about Across 31-37) seem to fall outside every block. Printed: '(Answers in tomorrow's Collegian Classifieds)'; Friday issue, so the key would be in the next (Monday) issue."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L009-g1",
+   "page": "s0-L009",
+   "scan": "collegian-pages-1979-04-13",
+   "leaf": 9,
+   "folio": 10,
+   "box": [
+    1483,
+    2432,
+    1720,
+    2665
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers to Yesterday's Puzzle",
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L014",
+   "what": "clue list not in OCR blocks",
+   "why": "the top of the right Across column (about Across 31-37) lies above b29, outside every listed block"
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

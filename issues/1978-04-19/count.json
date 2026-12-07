@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-04-19",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:07Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:10c335b0c54807cc8b2c9ec33295468124843ef45dd676f5c12a8a90629a63fd",
+  "map.json": "sha256:5156fd40808c8801aac33e2665cc4f209b4c820380760f35f3dcc90a6dee66c6"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-19-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x13",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 24 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 53 clue numbers start OCR lines in the areas named (0%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.432)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b27). The scan cuts the page's right edge: the banner reads 'Crosswor', 'by Mike She', and the grid's right-hand columns are cut off (finder found 15x13 of a 15x15). The answers pointer under the banner is also cut. Across 21-28, the foot of left Down and the lower right Down lines fall outside the listed blocks. The answer grid is in this issue's classifieds, s0-L015-g1, headed 'Puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L015-g1",
+   "page": "s0-L015",
+   "scan": "collegian-pages-1978-04-19",
+   "leaf": 15,
+   "folio": 16,
+   "box": [
+    437,
+    2028,
+    670,
+    2252
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

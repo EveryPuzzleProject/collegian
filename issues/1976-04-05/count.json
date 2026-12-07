@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-05",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:54Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:14a96dcb8e87ae843341e670573c68b1bf03bdcbe4836924361ba9ccb3ab3073",
+  "map.json": "sha256:6794bd7effdeb42f6dec4034b4efb3215d5b42b4feaf6b52db319b7b0289de8c"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-05-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "PARIS SIGHTS",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 81 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 87 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 87",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.739)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 11)",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b37, continued under it in b39 (b38 is a scrap between them); Across list under the grid is inside b31, which also covers the Londoner ad below. The answers pointer is printed small under the Down list; code did not find it. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L010-g1",
+   "page": "s0-L010",
+   "scan": "collegian-pages-1976-04-05",
+   "leaf": 10,
+   "folio": 11,
+   "box": [
+    1267,
+    1972,
+    1637,
+    2330
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "(answers to page 4 puzzle)",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "PARIS SIGHTS",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

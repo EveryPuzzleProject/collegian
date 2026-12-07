@@ -1,0 +1,115 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-21",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:37Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:1edb4566e29b936bd69be435d2831583d2628b13ea6d0710132bddffc1544d04"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45845,
+   "source": "sha256:54b4a7d199962080a75b0f8c46d4c488caa48a55c4f0ceead627a83b24499c6a"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47421,
+   "source": "sha256:ffb1700160ceb11c310b78bd4452b2365c0953d602002536ae961ab1ead59f2b"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.45558,
+   "source": "sha256:2b009bb2659e333f462e47d1c1868977d7d6f6f8432b2e5d42cfbea86a75991e"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.45819,
+   "source": "sha256:7d37bd518f6c608a196643c5218fab76d97037ccc9d287fdcec3cec65e013f7f"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Furniture",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b4",
+      "b10",
+      "b5",
+      "b13"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers on page 8)",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "b4 spans the whole bordered puzzle box; b10 is the Down list right of the grid; b5 and b13 are pieces of the second and third Across columns. Pointer printed at the foot of the Down list; code missed it. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 61 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 87 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 87"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.682)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L007 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L007-g1",
+   "kind": "answer grid",
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Furniture",
+    "folio": 4
+   },
+   "notes": "Filled key with 'Compliments of the Penn State Bookstore' under it; answers this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

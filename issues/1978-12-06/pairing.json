@@ -1,0 +1,99 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-12-06",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-12-06-L004",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1978-12-06",
+    "1978-12-07",
+    "1978-12-08"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-12-07",
+     "page": "s0-L013",
+     "scan": "collegian-pages-1978-12-07",
+     "source": "scan",
+     "leaf": 13,
+     "folio": 14,
+     "box": [
+      943,
+      2124,
+      1181,
+      2357
+     ],
+     "by": "grid finder",
+     "key": "s0-L013-g1",
+     "copy_of": "s0-L013-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:30860b73290cd76aa94cbe7eb67d4d949397255888b76f1b4be5a38e4072d079"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-12-07",
+    "source": "scan",
+    "scan": "collegian-pages-1978-12-07",
+    "leaf": 13,
+    "page": "s0-L013",
+    "box": [
+     943,
+     2124,
+     1181,
+     2357
+    ],
+    "by": "grid finder",
+    "key": "s0-L013-g1",
+    "mismatches": 0,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-12-06": "sha256:a6643a002122ac8633c4e880f6b2831cf45e00dd700d8522dd7dbe2647bc6dd7",
+  "1978-12-07": "sha256:aeb8a423d97c1638d684a398441f308ce91e56abe428eff7be38138359e26a49",
+  "1978-12-08": "sha256:2fe035bee4f0e61d3f55c1e318e0d7b0e393693e3fbd12644ef04111ad38f91b"
+ }
+}

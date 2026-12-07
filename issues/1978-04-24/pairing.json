@@ -1,0 +1,133 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-04-24",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-24-L003",
+   "title": "Crossword",
+   "size": "15x14",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1978-04-24",
+    "1978-04-25"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-04-24",
+     "page": "s0-L011",
+     "scan": "collegian-pages-1978-04-24",
+     "source": "scan",
+     "leaf": 11,
+     "folio": 12,
+     "box": [
+      401,
+      2525,
+      640,
+      2756
+     ],
+     "by": "grid finder",
+     "key": "s0-L011-g1",
+     "copy_of": "s0-L011-g1",
+     "window_at": null,
+     "mismatches": 1,
+     "title": "Answers",
+     "answers": {
+      "quote": "Answers (Puzzle on page 4)",
+      "title": "Crossword",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:4f32ed72c0f1cbba6cc2416c2fe4d295e2ecb6eb71c6cd6634645b2269d23963"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "issue": "1978-04-25",
+     "page": "s0-L005",
+     "scan": "collegian-pages-1978-04-25",
+     "source": "scan",
+     "leaf": 5,
+     "folio": 6,
+     "box": [
+      409,
+      2514,
+      647,
+      2743
+     ],
+     "by": "grid finder",
+     "key": "s0-L005-g1",
+     "copy_of": "s0-L005-g1",
+     "window_at": null,
+     "mismatches": 20,
+     "title": "Answers",
+     "answers": {
+      "quote": "Answers (Puzzle on page 4)",
+      "title": "Crossword",
+      "folio": 4
+     },
+     "relation": "next issue",
+     "era": 1,
+     "distance": 1,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      1,
+      1,
+      0,
+      0,
+      20
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-04-24",
+    "source": "scan",
+    "scan": "collegian-pages-1978-04-24",
+    "leaf": 11,
+    "page": "s0-L011",
+    "box": [
+     401,
+     2525,
+     640,
+     2756
+    ],
+    "by": "grid finder",
+    "key": "s0-L011-g1",
+    "mismatches": 1,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-04-24": "sha256:f0359b6763facd363f21f7ab6c9a19d0d5dbcf1f372460ef6d695ca354a64d9c",
+  "1978-04-25": "sha256:10c50f2b3380129ed6407fc42bc5e7774fd388afd1f661e32fd253aefe011339"
+ }
+}

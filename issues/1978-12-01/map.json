@@ -1,0 +1,89 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-12-01",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:06Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14919,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:a69eb3d21af8f7c0787f76168c76b2ac6624d25dfc8c8b6e65a540e4d17a3009"
+ },
+ "shown": {
+  "s0-L020": {
+   "file": "s0-L020.jpg",
+   "scale": 0.4662,
+   "source": "sha256:de4773756dffd5cbc8bf3292da31c73f2b2d70f2d82f90623c220727cb717b15"
+  },
+  "s0-L021": {
+   "file": "s0-L021.jpg",
+   "scale": 0.4662,
+   "source": "sha256:7617026c35f46266662bfc198e1d7f109567e3ce81d378dae065cf13ef1e124f"
+  },
+  "s0-L022": {
+   "file": "s0-L022.jpg",
+   "scale": 0.46962,
+   "source": "sha256:da9100973cddd66ac2e722ccb5daf5aa562b46cdd4131d0f1e6fd9da30c9b38f"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L021-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L021",
+     "blocks": [
+      "b15",
+      "b21"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "By Mike Shenk (b29). b15 holds the left column (Across 1-37, Down 1-28), b21 the right column (Across 40-65, Down 30-59). Printed pointer: 'Answers in tomorrow's classifieds'; the answers appear in the 1978-12-04 issue, headed 'Answers to Friday's puzzle'. Folio 22.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L021",
+     "says": "4 of 72 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "4 of the grid's 65 clue numbers start OCR lines in the areas named (6%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L021",
+     "says": "the quote is in the OCR of s0-L021"
+    }
+   ],
+   "page": "s0-L021"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 22). The classifieds of this issue are not among the pages given, so any answer grid for the 11-30 puzzle here is not mapped.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

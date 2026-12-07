@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-19",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-19-L003",
+   "title": "The Event",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-19",
+    "1977-01-20"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-19",
+     "page": "s0-L007",
+     "scan": "collegian-pages-1977-01-19",
+     "source": "scan",
+     "leaf": 7,
+     "folio": 8,
+     "box": [
+      1835,
+      1401,
+      2186,
+      1747
+     ],
+     "by": "grid finder",
+     "key": "s0-L007-g1",
+     "copy_of": "s0-L007-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "answers to poge 4 puzzle",
+      "title": "The Event",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:bd46cc8c858334ec27493445537002b6bc5fed53a246ecd29f3268be30e36776"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-19",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-19",
+    "leaf": 7,
+    "page": "s0-L007",
+    "box": [
+     1835,
+     1401,
+     2186,
+     1747
+    ],
+    "by": "grid finder",
+    "key": "s0-L007-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-19": "sha256:f0578507bfa88cfddaf1962095af880b381be9e98a02d938ea928e54a8cf5fa8",
+  "1977-01-20": "sha256:1c6bdbe8eb5cbf9a893c0cdc7b563220ba1b4fedb089ab3b157f804072e83545"
+ }
+}

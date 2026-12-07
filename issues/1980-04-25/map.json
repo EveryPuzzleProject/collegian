@@ -1,0 +1,75 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-04-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:47Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16158,
+ "seconds": 17.0,
+ "inputs": {
+  "pages.json": "sha256:5393537edb309c540e2061b6a5820613194640551069deda6de242c6c1346fa0"
+ },
+ "shown": {
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:8232633f9b09fc4be6e765f90ab99cf5d148bcb88d5903b8469eef86994ce48c"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:5bacdd523f2e70d7ed6325c46bdfc22b9ecf9c3d1d1508498768d55265a9f5bf"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.66667,
+   "source": "sha256:a80be59b41adf8f633832e880de30736434f395d244d364f6b36fbc363141864"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L007-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Monday's Coliegian classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 15 (right half of the 14-15 spread). Across and Down lists printed left of the grid; no OCR block covers them.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L007",
+     "says": "the quote is in the OCR of s0-L007"
+    }
+   ],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L007",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 15) are not captured as any OCR block."
+  }
+ ],
+ "notes": "The classifieds (where the key to the 04-24 puzzle would be) are not among the pages given; no answer grid seen on L006 or L007.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 1,
+  "links_failed": 0,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

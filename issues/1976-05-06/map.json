@@ -1,0 +1,112 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-05-06",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:32Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:9bfa86897ea619573a3e6107c004046544db8a40ae55b0b769624c3268de37ba"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46458,
+   "source": "sha256:1763820d5fb1a2919fa7697cf2faf60d29fc5b8507d008f6a66096d57c7f28ef"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47478,
+   "source": "sha256:e31b052452727064f45e5c69056e6b2eee33747994284f299093d9a3eb80d1be"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.4635,
+   "source": "sha256:e31f0c3e8aae51c5999ee2539c347afc75e607b4d96465de5e44c4440cc137b5"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.46444,
+   "source": "sha256:cc01206222d4e8d8c103d87ef17a28bcc0f7461e41eabc05c0685ed93eae66f8"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Coining Phrases",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b6"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answers to puzxie on page 11",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Block b6 holds the whole puzzle box: Down list at right of the grid and Across list below it. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 53 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 89 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 89"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L010 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Coining Phrases",
+    "folio": 4
+   },
+   "notes": "Filled key under 'Compliments of the Penn State Bookstore'; answers this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

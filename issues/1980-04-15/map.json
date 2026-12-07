@@ -1,0 +1,80 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-04-15",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:19Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16467,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:6d579d8ea995842537f3bf76fe023a344247c69a71c1f961d4c2bc8b4dc2bd54"
+ },
+ "shown": {
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.66667,
+   "source": "sha256:d1e2804cb63614c6d175de80e8c13f17f16fb8853e6d25bfa2b083d4f28d7410"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.66667,
+   "source": "sha256:7a3e6cfd70cfa1a90310c123a78d7b164fa3c82db6768ad3cb1440a6b2e5e2e1"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:dcd09e8e3dce1f97b3113d8c04d3acb1e7d056f5f1a951d88cdbb97231d94500"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L004-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. The Across and Down lists are printed left of the grid (p. 9, top right of the spread), but OCR made no block over them, so no clue blocks can be named. Printed pointer: 'Answers in tomorrow's Collegian Classifieds'.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L004",
+     "says": "the quote is in the OCR of s0-L004"
+    }
+   ],
+   "page": "s0-L004"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L004",
+   "what": "clue lists not in OCR blocks",
+   "why": "Across and Down lists left of grid s0-L004-g1 are clearly printed, but no OCR block covers them; the text step will find no clues."
+  },
+  {
+   "page": "s0-L003",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' (heading in block b67) in the classifieds on the right-hand page of the spread (p. 7), right column below the 'Think Friday!' box; not in the grid list. It is the key to the previous (1980-04-14) crossword."
+  }
+ ],
+ "notes": "One crossword (p. 9) answered in the next issue. Scan is two-page spreads at low resolution; the answer key to the previous puzzle is printed in the classifieds but the finder missed it.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 0,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

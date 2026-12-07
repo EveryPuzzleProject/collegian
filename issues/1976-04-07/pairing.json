@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-07",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-07-L003",
+   "title": "PRESIDENTS",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-07",
+    "1976-04-08"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-07",
+     "page": "s0-L012",
+     "scan": "collegian-pages-1976-04-07",
+     "source": "scan",
+     "leaf": 12,
+     "folio": 13,
+     "box": [
+      191,
+      1250,
+      558,
+      1605
+     ],
+     "by": "grid finder",
+     "key": "s0-L012-g1",
+     "copy_of": "s0-L012-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "(answers to page 4 puzzle)",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "PRESIDENTS",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:306dbbd66ef9758df6092d1558193d2483ba879a11f6b0ea9e978b4758a7f8bc"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-07",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-07",
+    "leaf": 12,
+    "page": "s0-L012",
+    "box": [
+     191,
+     1250,
+     558,
+     1605
+    ],
+    "by": "grid finder",
+    "key": "s0-L012-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-07": "sha256:50fbf58ef8756630467ae4cd0a00ed96cb3704d81a0d4239caad9a5fb193a344",
+  "1976-04-08": "sha256:97eaf79541d20d7170b972d771ba58b95f838ac1838ccfc141a00ef432e9e66b"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-02-01",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:07Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:e8cac55953c7425dde6ca671dc8a36d1f5d5fb7e94dd18605b92667aab1b9383",
+  "map.json": "sha256:86518cab110ad9e5d872681cd0eda6a84895518bcbc6abbcbf6e90d5cc826ea4"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-02-01-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 63 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 58 clue numbers start OCR lines in the areas named (2%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.568)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b26). The clue blocks are fragments: several Across and Down lines fall between them; b21 (lower Down lines) also spans the grid bottom and the ad below. The answer grid is in this issue's classifieds, s0-L009-g1, headed 'Puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L009-g1",
+   "page": "s0-L009",
+   "scan": "collegian-pages-1978-02-01",
+   "leaf": 9,
+   "folio": 10,
+   "box": [
+    402,
+    1956,
+    644,
+    2186
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L005-g1",
+   "page": "s0-L005",
+   "kind": "advertisement",
+   "notes": "Part of the A&P Family supermarket ad (the Eight O'Clock coffee panel), not a puzzle.",
+   "box": [
+    1494,
+    2028,
+    1672,
+    2137
+   ],
+   "rows": 5,
+   "cols": 9
+  }
+ ],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 1,
+  "doubts": 0
+ }
+}

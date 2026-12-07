@@ -1,0 +1,65 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-09-24",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:58Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:50b200d181d2f01cbfb634d7ffbf1378e121571c78a7ddde7f3b496a572bc027",
+  "map.json": "sha256:08b256e0678d0b37bdf5a9ae9bbf47e47a464cf3333672d75397220dda3f6380"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-09-24-L007",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L007-g1",
+   "page": "s0-L007",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L007 (best 0.75)",
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b37, page 15). The Across and Down lists are printed left of the grid in the same box, but OCR found no text block there, so no clue blocks can be named. Circled squares spell a quotation; no puzzle title printed."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L007",
+   "what": "clue list not in blocks",
+   "why": "Across and Down lists are printed left of grid g1 inside the crossword box (between the Peanuts strip and the grid), but no OCR block covers them."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1981-02-23",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:45Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:6cc9c0959561b0fb7fcbfc7117b4189ed23b71da1a298c794c4a7b30cc22431f",
+  "map.json": "sha256:c6eef1d1f6e28ae75b157d649432cbc92745dd6d50ead6b0b2289012dfc790fe"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1981-02-23-L011",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L011-g1",
+   "page": "s0-L011",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in today's Collegian Classifieds",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 22 (left half of the 22-23 spread, top right corner). The Across and Down lists left of the grid are in no OCR block except fragment b18, which has no clue lines; b21 is the banner. The line under the banner says the answers are in this same issue (today's), but the classifieds page is not among the pages given."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L011",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists left of the grid (page 22) fall in no OCR block apart from the fragment b18."
+  },
+  {
+   "page": "",
+   "what": "page not given",
+   "why": "Answers in today's Collegian Classifieds (the classifieds page of this issue is not in the task)"
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

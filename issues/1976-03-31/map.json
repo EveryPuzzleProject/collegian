@@ -1,0 +1,136 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-03-31",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:47Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 17830,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:bc21bec3c64a46a47c2f4f1853cb51e575207a62836805b2f8eb635b80fe1fb7"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.46976,
+   "source": "sha256:81a3d7af0554af5a1f4690d03a0c1250bbc8f22e774e2426d227c7eebfbdd7fa"
+  },
+  "s0-L001": {
+   "file": "s0-L001.jpg",
+   "scale": 0.46976,
+   "source": "sha256:90019ed54a778918033527c13eefa9da0cd35688e2042a1bb5c10fc50460cf54"
+  },
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.47142,
+   "source": "sha256:22ca4ab0f1235502f12d122619be641c12c1dcf04e502d6c10a0ddacf5649090"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46935,
+   "source": "sha256:a70698731a42934f70ce5e0b14952b4e9f03f9381d0c4c4f1883381889a1a256"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.47676,
+   "source": "sha256:0d2e012cce88c35044dd618e0c59141c2e4542af6350bef2d29f99486c75469c"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.47919,
+   "source": "sha256:34cb02e3bbc3db621e8bd6484192a1c6a3635204c19f6584f2001e8b584a468e"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.47253,
+   "source": "sha256:f89b697177d4acb99680ffb4b9c5f094296dc475c2608696340840975b18e3b8"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.4878,
+   "source": "sha256:8bbc2ac6f50379c3419277585258110147baebe570d4429196ce1a99bb148dec"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "WHODUNIT",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b17",
+      "b22",
+      "b6"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers on page 11",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Down list is merged into b17 with the 'Ancient Roman dinner' news column (b22 is one Down clue split off); Across list under the grid is in b6, whose OCR found no clue lines. Byline Mike Shenk; 'Compliments of the Penn State Bookstore'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "6 of 322 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "2 of the grid's 96 clue numbers start OCR lines in the areas named (2%); 3 numbers above its last, 96"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L010 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "(Answers to page 4 puzzle)",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(Answers to page 4 puzzle)",
+    "title": "WHODUNIT",
+    "folio": 4
+   },
+   "notes": "Answer key to the page 4 crossword in this same issue.",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) and its answer grid (p. 11) in the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

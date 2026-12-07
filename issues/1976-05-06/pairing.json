@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-05-06",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1976-05-06-L003",
+   "title": "Coining Phrases",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-05-06",
+    "1976-05-07"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-05-06",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1976-05-06",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      1003,
+      204,
+      1374,
+      566
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "Coining Phrases",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:b7f54ab35a3d8bc4930851034c740fc089aae55ea8e5d8f59982d218745d63e4"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-05-06",
+    "source": "scan",
+    "scan": "collegian-pages-1976-05-06",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     1003,
+     204,
+     1374,
+     566
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-05-06": "sha256:4909fdf86f18ef143ca2b6f05833a7e1f58e7b60680fb15ab7fc54afa1adfe93",
+  "1976-05-07": "sha256:46595fd1d2018052de3d392e9c721bfa2345449715c7ea0dd7d665f81fd982eb"
+ }
+}

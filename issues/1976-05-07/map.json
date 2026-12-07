@@ -1,0 +1,111 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-05-07",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:33Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:ecb499534f7d16859048d364ce1816c01b8dd05811e95e757bb6a18691ba6334"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46243,
+   "source": "sha256:4ac58a22cd4cce7e44ce8a70a8fbc56b634736e70d5f3264eca73ed8abe0dbde"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47128,
+   "source": "sha256:df6825df773f7ed478fe5616d989df5e0bf18f283d974b45330d682792545a1e"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46296,
+   "source": "sha256:133a266c7857e244e1e3969cc2f4461bc247f1a233f9c1cf41a584dd9458586d"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Jobs",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b10",
+      "b11",
+      "b4",
+      "b3",
+      "b9"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 5)",
+    "page": "s0-L004",
+    "where": "page"
+   },
+   "notes": "Down list right of grid (b10 heading, b11 list); Across list below grid in three columns (b4, b3, b9), whose clue numbers OCR did not pick up. Pointer printed at foot of the Down list; code missed it. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 86 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 89 clue numbers start OCR lines in the areas named (0%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.469)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L004 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L004-g1",
+   "kind": "answer grid",
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Jobs",
+    "folio": 4
+   },
+   "notes": "Filled key under 'Compliments of the Penn State Bookstore'; answers this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L004"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

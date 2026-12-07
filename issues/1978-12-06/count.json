@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-12-06",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:00Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:584a8b65b0ef82d5b796adea2d98154d8ed24303fc9a5d9362f355ba9a820e4c",
+  "map.json": "sha256:66f0d7df2ab4a1016f7780140ddcba89858d65673891a3041a5fee05b5ae10ed"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-12-06-L004",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L004-g1",
+   "page": "s0-L004",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 67 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 59 clue numbers start OCR lines in the areas named (2%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b32); no puzzle title. Clues left of the grid: b20 (Across 1-32, Down 1-25), b28 (Across 33-59), b29 (Down 26-55). Printed: 'Answers in tomorrow's classifieds'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L016-g1",
+   "page": "s0-L016",
+   "scan": "collegian-pages-1978-12-06",
+   "leaf": 16,
+   "folio": 17,
+   "box": [
+    666,
+    1638,
+    908,
+    1872
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers to Yesterday's Puzzle",
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-21",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-21-L003",
+   "title": "Furniture",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-21",
+    "1977-01-24"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-21",
+     "page": "s0-L007",
+     "scan": "collegian-pages-1977-01-21",
+     "source": "scan",
+     "leaf": 7,
+     "folio": 8,
+     "box": [
+      1296,
+      2966,
+      1649,
+      3316
+     ],
+     "by": "grid finder",
+     "key": "s0-L007-g1",
+     "copy_of": "s0-L007-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "Furniture",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:688ff57f10c914cca7a59b0a279ac62965e44e33e37ceffc842b3f89a0947fe7"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-21",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-21",
+    "leaf": 7,
+    "page": "s0-L007",
+    "box": [
+     1296,
+     2966,
+     1649,
+     3316
+    ],
+    "by": "grid finder",
+    "key": "s0-L007-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-21": "sha256:959eff5a19bbe7c2ebc05f4616cb9d18450e46a13670c4d2dcf0c9ebfea1d7ed",
+  "1977-01-24": "sha256:6c0dd06f8c0cb6bd159ecfa943a41b2e2b2e50bbcaa1b35426b1357a1eb63b91"
+ }
+}

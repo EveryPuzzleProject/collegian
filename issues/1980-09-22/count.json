@@ -1,0 +1,65 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-09-22",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:49Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:a4dd3b9e5762e9355a894855c1af75d54d60b6e8b2e46dd1886e66438e9c09f5",
+  "map.json": "sha256:e0c5fa9acfb69cbc8b7d382db82394fabdad17bffb5495e8ca9ea7fb78a8e968"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-09-22-L004",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L004-g1",
+   "page": "s0-L004",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L004 (best 0.458)",
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 11 (right half of the 10-11 spread). Across and Down lists printed left of the grid; no OCR block covers them (b36 is only the 'Across' heading). Pointer line under the banner not picked up by code; copied as printed."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L004",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 11) are not captured as OCR blocks; b36 holds only the 'Across' heading."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

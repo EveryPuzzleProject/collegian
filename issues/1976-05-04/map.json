@@ -1,0 +1,129 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-05-04",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:19Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:d6055ca124e4004b5fd993c8078caa0fd27e5e93cc10b046e2d3d3665458d2be"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.46404,
+   "source": "sha256:ef761b8824a7a78251c040ea2e2b83665304fe3dc6aa963bc3e1f0f6cedef7ed"
+  },
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46363,
+   "source": "sha256:9fea7bd84528023e0fb68c8f383449580bdd483f0d95b6fce048f30d277f5955"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47295,
+   "source": "sha256:9f02542218f6c569fa78f028edd37a48fbf7974ab9b022f3c4a2d9c2c07331a8"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46498,
+   "source": "sha256:ebf89bf0101c1a793a92cae88cb82a9f9b2b0044dcca5a94c3e0652bfdee1944"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.47226,
+   "source": "sha256:f2354fdb604d9da2caa807d0e9d14a583b2957046cd9f51c8e7bbea65222b46f"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.47323,
+   "source": "sha256:08f7bba0f9c891bf068a486f475a41f4c16b3f8d86549ba29fd14b82cfa93a59"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "SHERLOCK HOLMES",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b2",
+      "b5",
+      "b8",
+      "b10",
+      "b11",
+      "b12"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 8)",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "Across list is b2, b5, b8 and its last column inside b12. Down list starts inside b10 (merged with the news columns), then b11 and b12. Pointer printed beside the title (in b1); code missed it. Byline By Mike Shenk. The 'continued from page 1' pointers in this issue are news stories, not the puzzle.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "12 of 241 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "11 of the grid's 90 clue numbers start OCR lines in the areas named (12%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.5)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L007 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L007-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Pointer printed in b11 left of the grid, split over two lines; the bookstore credit is printed below the grid. Answers this issue's page 4 crossword (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) and its answer grid (p. 8).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

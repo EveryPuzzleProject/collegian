@@ -1,0 +1,118 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-01-18",
+ "publication": "collegian",
+ "made": "2026-12-07T14:15:47Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:ec81ff8a4c495ca5bae937e6eaad0a01d629f2b578f95888eaadbcceabfc750d",
+  "map.json": "sha256:90c755ec265d6e947d746db36d5465a639b54fc8e4c1a49ad8c7795b32856e18"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-18-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 33 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 59 clue numbers start OCR lines in the areas named (2%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.676)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "s0-L009",
+    "where": "page"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b34); no puzzle title printed. Clue lists are left of the grid. OCR blocks cover only parts of them: b17 (Across about 15-35 and the Down heading), b26 (Across 36-59), b20 (Down 7-27), b28 (Down about 36-44), b29 (Down 50-53). Across 1-14, Down 1-6, Down 28-35 and Down 45-49 are in no block. Today's classifieds (s0-L009) carry the answer grid headed 'Answers (Puzzle on page 4)'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L009-g1",
+   "page": "s0-L009",
+   "scan": "collegian-pages-1978-01-18",
+   "leaf": 9,
+   "folio": 10,
+   "box": [
+    431,
+    2174,
+    653,
+    2300
+   ],
+   "rows": 8,
+   "cols": 14,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "(Puzzle on page 4)",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L009-g2",
+   "page": "s0-L009",
+   "scan": "collegian-pages-1978-01-18",
+   "leaf": 9,
+   "folio": 10,
+   "box": [
+    419,
+    2065,
+    655,
+    2146
+   ],
+   "rows": 5,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "(Puzzle on page 4)",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L003",
+   "what": "clue list not in OCR blocks",
+   "why": "Across 1-14, Down 1-6, Down 28-35 and Down 45-49, left of the grid, fall outside every listed block"
+  },
+  {
+   "page": "s0-L009",
+   "what": "answer grid split",
+   "why": "One printed answer grid under 'Answers (Puzzle on page 4)' was found as two grids, g2 (top) and g1 (bottom), with middle rows in neither"
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 2,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

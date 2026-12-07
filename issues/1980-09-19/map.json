@@ -1,0 +1,80 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-09-19",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:47Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16158,
+ "seconds": 17.0,
+ "inputs": {
+  "pages.json": "sha256:e0e84aa3340a963bed1e8627bcca63998bcc932716124c93451216f133f44888"
+ },
+ "shown": {
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:9ebb65ebc69b8c7bb9d9f34c04aca72a3ffb6efa82c2b59e8daa7e13b190d549"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:a9c9ea201f3a557ebfddc40dbc23aeb80e08a1eaebcf4e305c4531f4b78fd893"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.66667,
+   "source": "sha256:4bd2a0b72b430f2e73bb5b31c07c765dee6afb7fc1d9037908a7bb23d9fda571"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L007-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Monday's Collegian classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 15 (right half of the 14-15 spread). The finder's box (9x15) covers only the lower part of the printed grid; the top rows above it (about y 270-360) are outside the box. Across and Down lists printed left of the grid; no OCR block covers them.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L007",
+     "says": "the quote is in the OCR of s0-L007"
+    }
+   ],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L007",
+   "what": "grid box cut",
+   "why": "Printed grid looks 15x15 (top at about y 270 in page coordinates); finder box [2016, 361, 2248, 499] takes only its lower 9 rows."
+  },
+  {
+   "page": "s0-L007",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 15) are not captured as any OCR block."
+  }
+ ],
+ "notes": "No answer grid seen on the pages given; the classifieds are not among them.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 0,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

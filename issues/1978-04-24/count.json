@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-04-24",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:08Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:e5c5efb9de7bddf3aaf0271ec69deced82d4fc0dfdad9f8bf0fa3106fb69e727",
+  "map.json": "sha256:142eabab81495a20788d5bce7d42219bc95c49148b265a1dc7d605af4e5ca78b"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-24-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x14",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 42 OCR lines start with a clue number",
+    "numbers-fit: 0 of the grid's 60 clue numbers start OCR lines in the areas named (0%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in Collegian Classified",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b27). b15 holds the left column (Across 1-36, Down 1-24); b20 and b22 hold parts of the right column; the last lines of the left column and the rest of the right column (Across 47-52, Down 39-57) fall outside the listed blocks. Finder box reads 15x14: the grid's right column runs past the red box. Answer grid is in this issue's classifieds, s0-L011-g1, headed 'Puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "scan": "collegian-pages-1978-04-24",
+   "leaf": 11,
+   "folio": 12,
+   "box": [
+    401,
+    2525,
+    640,
+    2756
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

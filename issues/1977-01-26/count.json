@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-26",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:40Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:6150005e8c9d97417b4b2caab3102272a588c783eac1137c5f38d86a24c440c0",
+  "map.json": "sha256:e950ece1406cda4cf55a1bf89a8f20ea095f610b6a5fa3a5f3737010ac30dc12"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-26-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "14 Karat",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 58 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 85 clue numbers start OCR lines in the areas named (1%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.522)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 12)",
+    "page": "s0-L011",
+    "where": "page"
+   },
+   "notes": "b3 spans the bordered puzzle box; b23 and b24 are pieces of the Down list right of the grid; b9 and b17 are the second and third Across columns below. Pointer printed at the foot of the Down list; code missed it. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "scan": "collegian-pages-1977-01-26",
+   "leaf": 11,
+   "folio": 12,
+   "box": [
+    1013,
+    1745,
+    1364,
+    2092
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "14 Karat",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

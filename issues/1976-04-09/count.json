@@ -1,0 +1,105 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-09",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:55Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:9a9159de8904ed9a16bfcb7a9c46869b51045dc231c8ccce50e9339818bcc52e",
+  "map.json": "sha256:d88d7684aefed15c1a2587d4f0fe6d528060265aa735559139bd589e078a62f7"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-09-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "CROSSWORDS",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 87 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 77 clue numbers start OCR lines in the areas named (1%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.739)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 10)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b12 (its first lines, above b12's top, are in no block; b12 also runs down into the ads below); Across list under the grid in b5, b4, b13, with its last column inside b12. The pointer says page 10, but this issue's answer grid headed 'answers to page 4 puzzle' is on page 12 (s0-L011-g1). Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "scan": "collegian-pages-1976-04-09",
+   "leaf": 11,
+   "folio": 12,
+   "box": [
+    1812,
+    2859,
+    2177,
+    3211
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "(answers to page 4 puzzle)",
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "CROSSWORDS",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L006-g1",
+   "page": "s0-L006",
+   "kind": "advertisement",
+   "notes": "The finder took the starred border of the Colloquy / Edmund Muskie lecture ad for a grid.",
+   "box": [
+    249,
+    1705,
+    1224,
+    3225
+   ],
+   "rows": 54,
+   "cols": 33
+  }
+ ],
+ "doubts": [
+  {
+   "page": "",
+   "what": "page not given",
+   "why": "(answers on page 10) under the p. 4 crossword; page 10 is not in the task, and the answer grid for page 4 is actually printed on page 12 (s0-L011), so the pointer looks misprinted."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 1,
+  "doubts": 1
+ }
+}

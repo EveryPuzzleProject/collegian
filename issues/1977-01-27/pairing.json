@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-27",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-27-L003",
+   "title": "The Sciences",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-27",
+    "1977-01-28"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-27",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1977-01-27",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      196,
+      2938,
+      546,
+      3285
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "answers to pege 4 puzzle",
+      "title": "The Sciences",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:ce0f1aae4b5a67e2e1ac1c325e6e4d1a6f7b24f1e25d770ab24cc0580345af27"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-27",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-27",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     196,
+     2938,
+     546,
+     3285
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-27": "sha256:b8c7e4278668b7f61bbcd0df4236e5f40b0b0f725115ce8c0754394faf4e188a",
+  "1977-01-28": "sha256:061e74cd738eec443d4dabe3a4a61d903ee45eeeaa032fdbf37f0c52afb28112"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-18",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-18-L003",
+   "title": "S.O.S.",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-18",
+    "1977-01-19"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-18",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1977-01-18",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      1837,
+      1573,
+      2187,
+      1919
+     ],
+     "by": "grid finder",
+     "key": "s0-L009-g1",
+     "copy_of": "s0-L009-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "S.O.S.",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:e4f645f79b5dd07018ebff1041e5b3e8d11dbeceea041c9df13a193e7d45183f"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-18",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-18",
+    "leaf": 9,
+    "page": "s0-L009",
+    "box": [
+     1837,
+     1573,
+     2187,
+     1919
+    ],
+    "by": "grid finder",
+    "key": "s0-L009-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-18": "sha256:47e7fb489b261582951673218f04a2d61638a0b921b3abc33bf93311841d52f3",
+  "1977-01-19": "sha256:f0578507bfa88cfddaf1962095af880b381be9e98a02d938ea928e54a8cf5fa8"
+ }
+}

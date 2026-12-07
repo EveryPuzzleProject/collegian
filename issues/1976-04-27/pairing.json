@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-27",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-27-L003",
+   "title": "HORRORS!",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-27",
+    "1976-04-28"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-27",
+     "page": "s0-L008",
+     "scan": "collegian-pages-1976-04-27",
+     "source": "scan",
+     "leaf": 8,
+     "folio": 9,
+     "box": [
+      234,
+      2276,
+      606,
+      2639
+     ],
+     "by": "grid finder",
+     "key": "s0-L008-g1",
+     "copy_of": "s0-L008-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:ec4e9513c068d8b1a8829a78ddb9023d4c251dc9da0bcd73fe62ea8294d3e1ee"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-27",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-27",
+    "leaf": 8,
+    "page": "s0-L008",
+    "box": [
+     234,
+     2276,
+     606,
+     2639
+    ],
+    "by": "grid finder",
+    "key": "s0-L008-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-27": "sha256:65e59a9958bcb650aa4e1ff0f9f9fde4de335b1ec1c6d8a0ad939c05c10332b0",
+  "1976-04-28": "sha256:5e4210d462874a016459f73339b6b5531da9909c99d39feb54ea90d2bcac0f94"
+ }
+}

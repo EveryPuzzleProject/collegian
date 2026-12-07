@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-17",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-17-L003",
+   "title": "Night and Day",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-17",
+    "1977-01-18"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-17",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1977-01-17",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      210,
+      1608,
+      563,
+      1958
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "Night and Day",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:195294291be5d1a0b80a91aba9eebeedfae41aec73a98ecc29c6a8d0a359ca9a"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-17",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-17",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     210,
+     1608,
+     563,
+     1958
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-17": "sha256:0723c5b0e7f75e33363fd2cd5632ab43217e713ae6a820a7c830e14c1328c968",
+  "1977-01-18": "sha256:47e7fb489b261582951673218f04a2d61638a0b921b3abc33bf93311841d52f3"
+ }
+}

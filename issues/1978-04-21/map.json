@@ -1,0 +1,111 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-04-21",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:06Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:b469c3e6f1920410d4adb3cd3f4b5f563c4f176fc5fd4558db06bdcf07ec0d19"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46948,
+   "source": "sha256:a3cbdcc9d5bd3a8e13ee24dd8b10d72bff29937a5f12448bb0f2954bccc5a458"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.48426,
+   "source": "sha256:5477825bec33b6805b9f4468446764fe0dc0b66360766855da772192d296e71e"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.471,
+   "source": "sha256:dc53b9642e2fd18adb1789bd78c244175fbedd4fb52a6ba729a22b51afca49a7"
+  },
+  "s0-L015": {
+   "file": "s0-L015.jpg",
+   "scale": 0.47506,
+   "source": "sha256:7d1f6cb96d0e358144e4f61bfeb245acefd7849b544c13b7efbe8c05ffd798dc"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b16",
+      "b18",
+      "b20",
+      "b17",
+      "b19"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b26). The clue blocks are fragments: Across 16-23, Down 3-9, the top of the right Across column and Across 43-60 fall outside the listed blocks. The answer grid is in this issue's classifieds, s0-L015-g1, headed 'Puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 27 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 60 clue numbers start OCR lines in the areas named (0%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.459)"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L015-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 16).",
+   "checks": [],
+   "page": "s0-L015"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 16).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

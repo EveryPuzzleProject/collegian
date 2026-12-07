@@ -1,0 +1,87 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-20",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-20-L003",
+   "title": "Electrical",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-20",
+    "1977-01-21"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-20",
+     "page": "s0-L007",
+     "scan": "collegian-pages-1977-01-20",
+     "source": "scan",
+     "leaf": 7,
+     "folio": 8,
+     "box": [
+      1842,
+      1550,
+      2196,
+      1904
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:dbebbf8c416a",
+     "mismatches": 0,
+     "lettered": 0.987,
+     "title": "",
+     "answers": {},
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-20",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-20",
+    "leaf": 7,
+    "page": "s0-L007",
+    "box": [
+     1842,
+     1550,
+     2196,
+     1904
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:dbebbf8c416a",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-20": "sha256:1c6bdbe8eb5cbf9a893c0cdc7b563220ba1b4fedb089ab3b157f804072e83545",
+  "1977-01-21": "sha256:959eff5a19bbe7c2ebc05f4616cb9d18450e46a13670c4d2dcf0c9ebfea1d7ed"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-10-02",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:56Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 13904,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:35ea3f865bafb01ac0deedbd05589e337f36c7298f35fa0e174c80c78cb786a2"
+ },
+ "shown": {
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:f921df810a9990c2ca5548d9990601dfb15096ce29ab7a33cbce0707a82b7283"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:0d563883a1f80a15ee9ca9f3bc75b9682ec238aefefede21f54cad1cbda5ae0c"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:c59977895b8733a8f7418654d3fe9dfaeefcd7657b7f03e4f08ae056273860f4"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L006-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b29, page 13); the pointer line is printed just below b29 and is not in any block. The Across and Down lists are left of the grid in the same box but have no OCR block. No puzzle title printed.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L006",
+     "says": "not found in the OCR of s0-L006 (best 0.5)"
+    }
+   ],
+   "page": "s0-L006"
+  },
+  {
+   "grid": "s0-L006-g2",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Keypad of a calculator drawn in the Campus Stereo advertisement.",
+   "checks": [],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue list not in blocks",
+   "why": "The Across and Down lists left of grid g1 have no OCR block at all."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' at the bottom of the classifieds (right half of the spread, lower right, left of block b53); not in the grid list. Key to the 1980-10-01 crossword."
+  }
+ ],
+ "notes": "One crossword (p. 13) and an ad keypad; an answer key in the classifieds (p. 11) was missed by the grid finder.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "advertisement": 1
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-24",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-24-L003",
+   "title": "Quotation",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-24",
+    "1977-01-25"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-24",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1977-01-24",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      1852,
+      1272,
+      2201,
+      1619
+     ],
+     "by": "grid finder",
+     "key": "s0-L009-g1",
+     "copy_of": "s0-L009-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "answers to page 4 puzzle",
+      "title": "Quotation",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:d07986d867e84d0cff13b5956579b3f00bc711ac3266e81cf304777f94a5f743"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-24",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-24",
+    "leaf": 9,
+    "page": "s0-L009",
+    "box": [
+     1852,
+     1272,
+     2201,
+     1619
+    ],
+    "by": "grid finder",
+    "key": "s0-L009-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-24": "sha256:6c0dd06f8c0cb6bd159ecfa943a41b2e2b2e50bbcaa1b35426b1357a1eb63b91",
+  "1977-01-25": "sha256:116f648cf708d993dab2e9458e50fcfd26a1642d79d16a06784c0cf72a02456d"
+ }
+}

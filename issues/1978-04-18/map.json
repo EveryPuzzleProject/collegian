@@ -1,0 +1,141 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-04-18",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:04Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:b8e194713a27fd9ad8d552994cfec896cee1c28a114a63e91e068d56dc2f278c"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.47267,
+   "source": "sha256:d481f3ccc86e81cc43a8a339cb7ad80d0227c1a432e06f0373102c380f1817d9"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47506,
+   "source": "sha256:0187498b8670d80eabe6442b8d36db9f3fa3876ec2737307f2e004da5f3b5191"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46702,
+   "source": "sha256:808bf2d5b4eab11e3f7bcfd7cdb023aeeeaa5e47c53feb22a813f3eb3ce24871"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.47295,
+   "source": "sha256:5e5bb5a160b828e23926f6fc40d1dfc8a5a9c1974d606cde123b19946402c3fe"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.47337,
+   "source": "sha256:9407fa9282a6c9d94292f949c7c96fb3a2cf9576302e3b6f87cc9e2113fad7dc"
+  },
+  "s0-L014": {
+   "file": "s0-L014.jpg",
+   "scale": 0.46907,
+   "source": "sha256:74e701f1d3b6b3e163d8eb430c6e35bbe989660a057369f4ffa6b438342eb5f4"
+  },
+  "s0-L015": {
+   "file": "s0-L015.jpg",
+   "scale": 0.47407,
+   "source": "sha256:1e59d694203ff3c183dea57ed6f4b177262103850ed38f90fd60f48c7f9d599c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b17",
+      "b18",
+      "b19",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b26). b17 holds only the Across header and its first line; b18 (Across 23 to Down 4), b19 (lower left Down), b27 (right Across column and the top of right Down). Across 5-20, Down 5-12 and the lower right Down lines fall outside the listed blocks. The answer grid is in this issue's classifieds, s0-L011-g1, headed 'Puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "2 of 25 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "1 of the grid's 63 clue numbers start OCR lines in the areas named (2%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.73)"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L011-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 12).",
+   "checks": [],
+   "page": "s0-L011"
+  },
+  {
+   "grid": "s0-L015-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "A June 1978 calendar drawn in an ad for an arts and crafts fair at Talleyrand Park, not a puzzle.",
+   "checks": [],
+   "page": "s0-L015"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 12). The 'continued' pointer on p. 5 belongs to a news story, not a puzzle.",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1,
+   "advertisement": 1
+  }
+ }
+}

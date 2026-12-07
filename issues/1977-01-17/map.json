@@ -1,0 +1,112 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-17",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:34Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:bf0c5045ae46d0b591d776fc3e4eabeeed2d281ea289eaea768c6e5af4076950"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.4688,
+   "source": "sha256:20762381950dc04101928b19cd597a89edf4db9c60c0b28b76e00e9c626c25a0"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46539,
+   "source": "sha256:d001bfa27037ac79b639fd5a93b188c33422a510508539615ff09766c008ddb8"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46552,
+   "source": "sha256:c2397dfcc673cc4ea0c090c46dc6f9fb83080d84c95a522a42514ddaeb89c08b"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.45701,
+   "source": "sha256:cf9723aa7083b589568bcefd0b9123449febb412f588d411ddb749c572605498"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Night and Day",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b3"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers on page 11)",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Block b3 holds the whole bordered puzzle box (Down at right of grid, Across below). Small block b5 sits inside the Across list (garbled OCR, no clue lines). Pointer printed under the Down list; code missed it. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 71 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 84 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 84"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.739)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L010 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Night and Day",
+    "folio": 4
+   },
+   "notes": "Filled key with 'Compliments of the Penn State Bookstore' under it; answers this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

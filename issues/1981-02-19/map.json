@@ -1,0 +1,85 @@
+{
+ "format": "issue-map/1",
+ "issue": "1981-02-19",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:37Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 19775,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:73e4034d8aae80659b694c7c64ade44d06495463ac06c0a41499cf3188ee1c56"
+ },
+ "shown": {
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:14e89bc89fb58d43adabac6846b6ef6134e5636c1cc171c8317539f58ca16512"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:497ed8326d8a5136c112289062a2a0f989fc206a47037a394611ac5c0d4563b7"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:698bee7eee22cc2a92a9c820213fa69c5c5cf38e81b1d4d902cedf7b06cdb9a3"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.66667,
+   "source": "sha256:d1a9c17baf4b85557fb77d37b3770cef897f2f7cb63d33105590155cb2e8f951"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L007-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's Collegian classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 15 (right half of the 14-15 spread). The Across and Down lists to the left of the grid are not captured as any OCR block (b30 is only the banner; b28 starts below), so no clue blocks can be named.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L007",
+     "says": "not found in the OCR of s0-L007 (best 0.542)"
+    }
+   ],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L007",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists left of the grid (under 'Across' and 'Down' headings, page 15) fall in no OCR block."
+  },
+  {
+   "page": "s0-L006",
+   "what": "grid missed",
+   "why": "A small filled answer grid headed 'Answers' sits in the classifieds on page 13 (right half of the spread, middle column, near the AUTOMOTIVE/ROOMMATES ads); it is not in the grid list. Likely the key to the previous day's crossword."
+  }
+ ],
+ "notes": "One crossword (p. 15); its answers are promised in the next issue. An unlisted answer grid in this issue's classifieds (p. 13) probably answers the previous issue's puzzle.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

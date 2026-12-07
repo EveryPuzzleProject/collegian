@@ -1,0 +1,99 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1981-03-18",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:45Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:c1e363d5ce2e180df9114d63c9901dd49bf8a98b71bf32f5afabb76dc69b66d6",
+  "map.json": "sha256:2dab5bdd8d1c2b4681ec78a5e0ecf582208c4353e062aa955d66410da40d5468"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1981-03-18-L008",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L008-g1",
+   "page": "s0-L008",
+   "twins": [],
+   "size": "20x20",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L008 (best 0.472)",
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Monday's Classifieds)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 17 (right half of the 16-17 spread, top right). The finder's box (read as 20x20) runs past the grid's bottom into the decorative border of the contest notice below. The Across and Down lists left of the grid are in no OCR block. The pointer under the byline is faint; read as '(Answers in Monday's Classifieds)'."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [
+  {
+   "id": "s0-L008-g2",
+   "page": "s0-L008",
+   "kind": "other",
+   "notes": "Part of the decorative crossword-grid border around the Collegian 'Do You Have All the Answers?!?' contest notice (b50), bottom edge.",
+   "box": [
+    1902,
+    841,
+    2059,
+    888
+   ],
+   "rows": 3,
+   "cols": 10
+  },
+  {
+   "id": "s0-L002-g1",
+   "page": "s0-L002",
+   "kind": "other",
+   "notes": "Grocery price-comparison table in the 'Shopper's helper' article (page 5).",
+   "box": [
+    1841,
+    291,
+    2168,
+    595
+   ],
+   "rows": 9,
+   "cols": 7
+  }
+ ],
+ "doubts": [
+  {
+   "page": "s0-L008",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists left of the crossword (page 17) fall in no OCR block."
+  },
+  {
+   "page": "s0-L007",
+   "what": "grid missed",
+   "why": "A filled answer grid headed 'Answers (to Monday's puzzle)' (heading is b44) sits in the classifieds on page 15, right column below HELP WANTED/WANTED TO RENT; it is not in the grid list. It answers Monday's (1981-03-16) crossword."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 2,
+  "doubts": 2
+ }
+}

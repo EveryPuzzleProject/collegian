@@ -1,0 +1,113 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-24",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:38Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:9b794a74e7a89c10f7be5aa4839b1d421bdc22825790153e678028e7d3fe9d37"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45714,
+   "source": "sha256:7c1109cd6018e1b1c0b849332af29fdd32bbbcd1bd412139c8d01cb64d2eca27"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.45806,
+   "source": "sha256:9c34acfdf8c25322f3cefeea568cc9870fb473fb90c58a050c2ffc2bf703cf83"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46136,
+   "source": "sha256:e07cf544e82a4781696fd882281fe3bda32d2d5363236d87c57bd42855b4ed6a"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.46404,
+   "source": "sha256:addc1e9f656356eb090125b9982b67e52c50e1d19e0202e451e6dbf3934a3f38"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Quotation",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b3",
+      "b7"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answers on page 10",
+    "page": "s0-L009",
+    "where": "page"
+   },
+   "notes": "b3 spans the whole bordered puzzle box (Down list right of grid, Across list below); b7 is a piece of the second Across column. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "3 of 61 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "1 of the grid's 74 clue numbers start OCR lines in the areas named (1%); 1 numbers above its last, 74"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L009 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L009-g1",
+   "kind": "answer grid",
+   "title": "",
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "Quotation",
+    "folio": 4
+   },
+   "notes": "Answers this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L009"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

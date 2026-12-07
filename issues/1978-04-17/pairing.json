@@ -1,0 +1,129 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-04-17",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-17-L003",
+   "title": "Crossword",
+   "size": "15x15",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1978-04-17",
+    "1978-04-18"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-04-17",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1978-04-17",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      696,
+      1757,
+      933,
+      1987
+     ],
+     "by": "grid finder",
+     "key": "s0-L009-g1",
+     "copy_of": "s0-L009-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers",
+     "answers": {
+      "quote": "Answers (Puzzle on page 4)",
+      "title": "Crossword",
+      "folio": 4
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "issue": "1978-04-18",
+     "page": "s0-L011",
+     "scan": "collegian-pages-1978-04-18",
+     "source": "scan",
+     "leaf": 11,
+     "folio": 12,
+     "box": [
+      417,
+      2703,
+      654,
+      2933
+     ],
+     "by": "grid finder",
+     "key": "s0-L011-g1",
+     "copy_of": "s0-L011-g1",
+     "window_at": null,
+     "mismatches": 22,
+     "title": "Answers",
+     "answers": {
+      "quote": "Answers (Puzzle on page 4)",
+      "title": "Crossword",
+      "folio": 4
+     },
+     "relation": "next issue",
+     "era": 1,
+     "distance": 1,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      1,
+      1,
+      0,
+      0,
+      22
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-04-17",
+    "source": "scan",
+    "scan": "collegian-pages-1978-04-17",
+    "leaf": 9,
+    "page": "s0-L009",
+    "box": [
+     696,
+     1757,
+     933,
+     1987
+    ],
+    "by": "grid finder",
+    "key": "s0-L009-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-04-17": "sha256:480958bb8a261f7b8dc37fc1d6dc987f6df684a98c596ce31a60cdd8b469c821",
+  "1978-04-18": "sha256:9d09a6294038d14781ded40da63bf4e07944334c3cd989e159ba224cc876ae3c"
+ }
+}

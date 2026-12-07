@@ -1,0 +1,70 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1980-09-22-L004",
+ "publication": "collegian",
+ "issue": "1980-09-22",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Crossword",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1980-09-22",
+   "scan": "collegian-pages-1980-09-22",
+   "leaf": 4,
+   "role": "grid",
+   "folio": 5,
+   "area": [
+    2010,
+    284,
+    2248,
+    520
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:10e5100d5dc3): its quad's bounding box, grid s0-L004-g1 15x15",
+   "grid": "s0-L004-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:a4dd3b9e5762e9355a894855c1af75d54d60b6e8b2e46dd1886e66438e9c09f5",
+  "map_json": "sha256:e0c5fa9acfb69cbc8b7d382db82394fabdad17bffb5495e8ca9ea7fb78a8e968",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in tomorrow's Collegian classifieds.",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L004 (best 0.458)",
+   "clues: the map names no clue blocks"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1980-09-22/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:19:49Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (solution-quote: not found in the OCR of s0-L004 (best 0.458); clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

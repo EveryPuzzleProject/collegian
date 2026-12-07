@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-01-31",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:07Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:eceafa4856b35f9beb486330abd8d8a843e7290e45e986416a47da580b731e03",
+  "map.json": "sha256:368d14a3fe944b74b7ee7907be195a32c9574c231086148c91b0fc22de804527"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-31-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 64 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 60 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 60",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.757)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b27). b16 holds Across 1-35 and the Down header; b25 and b26 the right Across/Down column tops; b21 (Down 1 onward) also spans the grid and the ad below. Down 3-4 and 32 fall between blocks. The answer grid is in this issue's classifieds, s0-L012-g1, headed 'Puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L012-g1",
+   "page": "s0-L012",
+   "scan": "collegian-pages-1978-01-31",
+   "leaf": 12,
+   "folio": 13,
+   "box": [
+    411,
+    1903,
+    644,
+    2137
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

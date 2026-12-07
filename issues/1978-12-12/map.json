@@ -1,0 +1,188 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-12-12",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:56Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16206,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:f750c5b46a89b248534db57d7479587740e098b354c7dec61ecb92b16ce8000f"
+ },
+ "shown": {
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46838,
+   "source": "sha256:d51f682de25e5814f2346599ff1f21dcba0dd610de0e295d7a05e717515fd00b"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46203,
+   "source": "sha256:5350b8397f2cc4038b857d138feafe430cc06705f0eeda23a5d09dd0e32fb94f"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.47253,
+   "source": "sha256:7d585b01930e24c43927f94bf1364b2108213a33505ed9c18b48bf2353b7f9bf"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.47267,
+   "source": "sha256:e13fd9c4c158430235f032e267ec4b28cea95b241ecfca9bf9b67bb3cfd7f8f3"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.46083,
+   "source": "sha256:50b59663564cf9679722fc78895f7af7ce82004d72a92521594638a7fc1d1515"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.4677,
+   "source": "sha256:693ef8fa297c287eacdb1c1ca144bef6ec3c530e67d41ad22ead06aea289b0ef"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.46825,
+   "source": "sha256:07bde60ffc2f6d388c16ac03b64ad6364da59fc0202b8d5749b8f37624dfe646"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L004-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L004",
+     "blocks": [
+      "b17",
+      "b13",
+      "b18",
+      "b19"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b22); no puzzle title. Clues left of the grid: b17 (Across heading and first lines), b13 (rest of Across 1-32 and Down 1-24), b18 (Across 33-55), b19 (Down 25-49). Printed: 'Answers in tomorrow's classifieds'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L004",
+     "says": "1 of 48 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "1 of the grid's 55 clue numbers start OCR lines in the areas named (2%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L004",
+     "says": "the quote is in the OCR of s0-L004"
+    }
+   ],
+   "page": "s0-L004"
+  },
+  {
+   "grid": "s0-L007-g1",
+   "kind": "answer grid",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "For Correct Solutions See Facing Page",
+    "title": "CARE FOR YOUR CAR CROSSWORD PUZZLE",
+    "folio": 9
+   },
+   "notes": "Small filled grid with no heading, in the Collegian Automotive section (p. 8), facing p. 9; answers s0-L008-g1, whose clue list ends 'For Correct Solutions See Facing Page'. The quote is from s0-L008.",
+   "checks": [],
+   "page": "s0-L007"
+  },
+  {
+   "grid": "s0-L008-g1",
+   "kind": "crossword",
+   "title": "CARE FOR YOUR CAR CROSSWORD PUZZLE",
+   "clues": [
+    {
+     "page": "s0-L008",
+     "blocks": [
+      "b6"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "For Correct Solutions See Facing Page",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "A 13x13 car-themed crossword in the Collegian Automotive section (p. 9), title in b7; Across and Down clues all in b6 below the grid. Not a Mike Shenk daily puzzle. The pointer is printed at the foot of b6 but code did not list it; the facing page is p. 8 (s0-L007), whose s0-L007-g1 is its answer grid.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L008",
+     "says": "59 of 135 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "says": "53 of the grid's 65 clue numbers start OCR lines in the areas named (82%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L008",
+     "says": "the quote is in the OCR of s0-L008"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L007 is a page of the issue"
+    }
+   ],
+   "page": "s0-L008"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "Answers to Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "notes": "In the classifieds (p. 11); answers the 1978-12-11 crossword.",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Two crosswords: the daily Shenk puzzle (p. 5, answers tomorrow) and a 'Care for Your Car' crossword in the automotive section (p. 9) with its answers on the facing p. 8. The classifieds (p. 11) carry the key to yesterday's puzzle.",
+ "counts": {
+  "grids": 4,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 7,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 2,
+   "answer grid": 2
+  }
+ }
+}

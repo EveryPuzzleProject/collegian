@@ -1,0 +1,70 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-09-30",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:58Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:0075de047463b911306ce01e799ecfba55aab395a890f4024e5aea492228e578",
+  "map.json": "sha256:4a64d6e967750516ec60025c304bd6d87f5719f8ed2b677a2b360c667f3e50dd"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-09-30-L005",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L005-g1",
+   "page": "s0-L005",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 3 OCR lines start with a clue number",
+    "numbers-fit: 0 of the grid's 70 clue numbers start OCR lines in the areas named (0%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow'",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b44, page 11); printed pointer reads 'Answers in tomorrow's Collegian classifieds.' Across and Down lists are left of the grid; only b36 (the 'Across' heading and first two lines) has a block, the rest of both lists has none. No puzzle title printed."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L005",
+   "what": "clue list not in blocks",
+   "why": "Nearly all of the Across and Down lists left of grid g1 have no OCR block; b36 covers only the 'Across' heading and two lines."
+  },
+  {
+   "page": "s0-L004",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' in the classifieds (right half of the spread, upper middle, above 'HELP WANTED', left of the colorectal-cancer ad b56); not in the grid list. Key to the 1980-09-29 crossword."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

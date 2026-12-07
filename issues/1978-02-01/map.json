@@ -1,0 +1,134 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-02-01",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:02Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:e8cac55953c7425dde6ca671dc8a36d1f5d5fb7e94dd18605b92667aab1b9383"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46323,
+   "source": "sha256:6fa03dc337581de27efb7556132ccfc67dd03097030e9be905405dd32900202b"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47198,
+   "source": "sha256:b72bb217f96574172697b6cbebbf8d922ddc9f6aa45846771c14ca74b12556af"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46431,
+   "source": "sha256:3b824e1f41bfe525fa3562b1df44e391085fc6c96e44365aedc255ce937e5ea8"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.471,
+   "source": "sha256:7acd04dce0a56ab5cd0d16791b9b48c9faafaf1f83a8e9dc79644877bcd64d3f"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.46825,
+   "source": "sha256:bcb49d295af7c92043117333a1e6bc8ad524aaeb47c98bfbe541fc05e5b119e6"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b15",
+      "b17",
+      "b19",
+      "b16",
+      "b18",
+      "b20",
+      "b21"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b26). The clue blocks are fragments: several Across and Down lines fall between them; b21 (lower Down lines) also spans the grid bottom and the ad below. The answer grid is in this issue's classifieds, s0-L009-g1, headed 'Puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 63 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "1 of the grid's 58 clue numbers start OCR lines in the areas named (2%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.568)"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L005-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Part of the A&P Family supermarket ad (the Eight O'Clock coffee panel), not a puzzle.",
+   "checks": [],
+   "page": "s0-L005"
+  },
+  {
+   "grid": "s0-L009-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 10).",
+   "checks": [],
+   "page": "s0-L009"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 10); one false grid in an ad.",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1,
+   "advertisement": 1
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-18",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:40Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:96eba9f54bd76d85957a705222877476e6b4f027661ec377242352f564448ed2",
+  "map.json": "sha256:af521de8427254f50b7fce826c5f64a350da6cdf2d76f7d998983772ef6656e8"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-18-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "S.O.S.",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 84 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 71 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 71",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.739)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 10)",
+    "page": "s0-L009",
+    "where": "page"
+   },
+   "notes": "b2 spans the whole bordered puzzle box incl. the Across list below the grid; b17 is the Down list right of the grid; b10 and b11 are pieces of the third Across column. Pointer printed at the foot of the Down list; code missed it. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L009-g1",
+   "page": "s0-L009",
+   "scan": "collegian-pages-1977-01-18",
+   "leaf": 9,
+   "folio": 10,
+   "box": [
+    1837,
+    1573,
+    2187,
+    1919
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "S.O.S.",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

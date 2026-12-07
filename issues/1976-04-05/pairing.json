@@ -1,0 +1,133 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-05",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-05-L003",
+   "title": "PARIS SIGHTS",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-05",
+    "1976-04-06"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-05",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1976-04-05",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      1267,
+      1972,
+      1637,
+      2330
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "(answers to page 4 puzzle)",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "PARIS SIGHTS",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:73bd49403762063bb3edaf0cef6c6a80bbff255bd4ba5209ca76fbf023e82896"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "issue": "1976-04-06",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1976-04-06",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      715,
+      1688,
+      1090,
+      2049
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 32,
+     "title": "(answers to page 4 puzzle)",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "DIRECTIONS",
+      "folio": 4
+     },
+     "relation": "next issue",
+     "era": 1,
+     "distance": 1,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      1,
+      1,
+      0,
+      1,
+      32
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-05",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-05",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     1267,
+     1972,
+     1637,
+     2330
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-05": "sha256:4f939d7c8f5acedf5c985aa0aa0fd366e4b5d5c260f10e3ebade2a39f80aa2aa",
+  "1976-04-06": "sha256:7ad23b8cbc8dfe1e3ddcd8ede13efa57d1d2f9b9746a0fbb4585a1cdc30c37e2"
+ }
+}

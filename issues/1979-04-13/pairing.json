@@ -1,0 +1,99 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1979-04-13",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-13-L014",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1979-04-13",
+    "1979-04-16",
+    "1979-04-17"
+   ],
+   "candidates": [
+    {
+     "issue": "1979-04-16",
+     "page": "s0-L008",
+     "scan": "collegian-pages-1979-04-16",
+     "source": "scan",
+     "leaf": 8,
+     "folio": 9,
+     "box": [
+      2008,
+      2499,
+      2252,
+      2737
+     ],
+     "by": "grid finder",
+     "key": "s0-L008-g1",
+     "copy_of": "s0-L008-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 4,
+      "record": "sha256:0df1106377262aee02c2fc71b9aea011ca1d12a197b680cb70878afad36d30e6"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1979-04-16",
+    "source": "scan",
+    "scan": "collegian-pages-1979-04-16",
+    "leaf": 8,
+    "page": "s0-L008",
+    "box": [
+     2008,
+     2499,
+     2252,
+     2737
+    ],
+    "by": "grid finder",
+    "key": "s0-L008-g1",
+    "mismatches": 0,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1979-04-13": "sha256:385ccef0424247c6fa0c118d628eccb028017a74726b0ed59e8f829e7507fa49",
+  "1979-04-16": "sha256:48351fff2cec7b77d0ed8f8248abe15765dee81ad64b963f5b4b1d2e1300e68f",
+  "1979-04-17": "sha256:df9394d2ec12569ca35922b8f5a19dd6ec0ec74650a754ca10a57dbb8f40612a"
+ }
+}

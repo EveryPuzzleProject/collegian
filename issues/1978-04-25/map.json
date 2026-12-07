@@ -1,0 +1,109 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-04-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:01Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14919,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:b72f03f1dcc2cceb1fe29b9841473a6b1aa135f95d05c1f9d848bec3e0fa0064"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46634,
+   "source": "sha256:f78752ab25047d302d4f3c4f4c3d2b327bd8f85a51ed123e2edae2bae8267d4e"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47577,
+   "source": "sha256:21bc5ac50b2002973ba0c034d62a42fbff9dbef84ca160c3fada42ed39682c97"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.4745,
+   "source": "sha256:dc960f23e192297ad42071f4ae92a180f92d59cb76a661743ab5efaa4d15bfe6"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.47114,
+   "source": "sha256:4bcb7f77d33b4874d3ec8d87f970d2af01a3875fa3045c3d9379fe9008e30fb6"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b3",
+      "b4",
+      "b13"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Collegian Classifieds",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b16). b3 holds the left column's Across list and the start of Down, b4 the lower left Down clues, b13 the middle of the right column; the top of the right column (Across 36 on) and a few lines between blocks fall outside the listed blocks. Answer grid is in this issue's classifieds, s0-L005-g1, headed 'Puzzle on page 4'. The page's folio line prints 'April 10, 1978' though the issue is April 25.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 35 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 63 clue numbers start OCR lines in the areas named (0%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L005-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 6).",
+   "checks": [],
+   "page": "s0-L005"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 6).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

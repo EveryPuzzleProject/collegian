@@ -1,0 +1,119 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-28",
+ "publication": "collegian",
+ "made": "2026-12-07T14:15:42Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16523,
+ "seconds": 27.0,
+ "inputs": {
+  "pages.json": "sha256:26ca2a461b17099d0bd11d1bde76d71bc9cac6bc61dc78483c3e3153fecab6d3"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45377,
+   "source": "sha256:738b45fc154a56b140a05d1193db8ed49cff53f15da329e7b3881590d43c9227"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.45885,
+   "source": "sha256:575ed2a93cf06298234aa6af2e1a4be03016979dec3a63d64625b90fd824e26f"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.45858,
+   "source": "sha256:d85ca8293091626ffe857a7b76f0c6e61b8fd508916f1ae8d69f4c153b479b52"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.45636,
+   "source": "sha256:7345ef6fd6083e6bec988f32ca23f55d351e47a228535bef773f8abf4387e04b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Paper Lions",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b2",
+      "b13",
+      "b14",
+      "b15",
+      "b16",
+      "b17"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answers to puzzio on page 7",
+    "page": "s0-L006",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk, in a Penn State Bookstore box. Down list is right of the grid, split across b13-b17 with the rest inside the large b2; the Across list under the grid is inside b2. Pointer printed as '(answers to puzzle on page 7)'; quote is code's OCR reading.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "3 of 290 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "2 of the grid's 98 clue numbers start OCR lines in the areas named (2%); 1 numbers above its last, 98"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L006 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L006-g1",
+   "kind": "answer grid",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Paper Lions",
+    "folio": 4
+   },
+   "notes": "Answer to today's page 4 puzzle (s0-L003-g1); the small heading over the grid is not in any OCR block. Caption under it: Compliments of the Penn State Bookstore.",
+   "checks": [],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword on page 4 with its answer grid on page 7 of the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

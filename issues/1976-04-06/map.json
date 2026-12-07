@@ -1,0 +1,117 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-06",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:49Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 17830,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:5c9ba6634a88cc4e230910b48971d28a00c5312aa49b90970b05bfef92a7b229"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.47156,
+   "source": "sha256:b395dd87fb99c18190e8c04bbb5bc25de9684825c7b0e54d896547014247fbb3"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.48766,
+   "source": "sha256:1b8f2df686ab39edb3ac71673f8d48b008f93d9d5995fde2cbb0a77c4a7bc197"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.47156,
+   "source": "sha256:4a8ce3ac4b199878b962c2c1da33901e65a7d760ee85090543493f1bc20820bb"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.46458,
+   "source": "sha256:8a569dcc622bcc22381fdca7e71aafc5afdea36d72dc762a6cbd240d2b31f96b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "DIRECTIONS",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b27",
+      "b7",
+      "b6",
+      "b19"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answers on page 11",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Down list in b27 (right of grid, running down past it); Across list under the grid in b7, with b6 and b19 as pieces of it found separately. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 46 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 87 clue numbers start OCR lines in the areas named (0%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L010 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "(answers to page 4 puzzle)",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "DIRECTIONS",
+    "folio": 4
+   },
+   "notes": "Answer key to the page 4 crossword in this issue; 'Compliments of the Penn State Bookstore' under it.",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answer grid on p. 11 of the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

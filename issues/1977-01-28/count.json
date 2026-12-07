@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-28",
+ "publication": "collegian",
+ "made": "2026-12-07T14:15:47Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:26ca2a461b17099d0bd11d1bde76d71bc9cac6bc61dc78483c3e3153fecab6d3",
+  "map.json": "sha256:ae3a31cf9e4b87826587aa95feea7ecc1f9ad6b36a3349c67fe62e491c400222"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-28-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Paper Lions",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 3 of 290 OCR lines start with a clue number",
+    "numbers-fit: 2 of the grid's 98 clue numbers start OCR lines in the areas named (2%); 1 numbers above its last, 98"
+   ],
+   "solution_pointer": {
+    "quote": "answers to puzzio on page 7",
+    "page": "s0-L006",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk, in a Penn State Bookstore box. Down list is right of the grid, split across b13-b17 with the rest inside the large b2; the Across list under the grid is inside b2. Pointer printed as '(answers to puzzle on page 7)'; quote is code's OCR reading."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L006-g1",
+   "page": "s0-L006",
+   "scan": "collegian-pages-1977-01-28",
+   "leaf": 6,
+   "folio": 7,
+   "box": [
+    1833,
+    1149,
+    2215,
+    1526
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Paper Lions",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

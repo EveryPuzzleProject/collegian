@@ -1,0 +1,87 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-01-18",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-18-L003",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1978-01-18",
+    "1978-01-19"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-01-18",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1978-01-18",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      420,
+      2070,
+      652,
+      2302
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:1b4c30759cd4",
+     "mismatches": 0,
+     "lettered": 1.0,
+     "title": "",
+     "answers": {},
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-01-18",
+    "source": "scan",
+    "scan": "collegian-pages-1978-01-18",
+    "leaf": 9,
+    "page": "s0-L009",
+    "box": [
+     420,
+     2070,
+     652,
+     2302
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:1b4c30759cd4",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-01-18": "sha256:1fee064ea36254239d3815a47f253e92fc3ea064dc92afeb824e47f90a1cda29",
+  "1978-01-19": "sha256:75e3685a134350e0fed14c6612206a110b035246fc1fdee01ba92b4565d42f0d"
+ }
+}

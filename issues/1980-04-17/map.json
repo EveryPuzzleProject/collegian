@@ -1,0 +1,75 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-04-17",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:42Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16158,
+ "seconds": 17.0,
+ "inputs": {
+  "pages.json": "sha256:71bce17781e9d57c7d9357457830a5d847cd10149e75447373a83e062fdb3cad"
+ },
+ "shown": {
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:43aa9de6263cd31868f8ccb5166cbef5924945f832eef988187c3ce38b3001ce"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:712a522cebbd9ecbf23a8542009f19b18d0a8eccc7dcac4b04dcbd49401fd9d6"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:36b674afbd599fb2c35eb1922aea48590e0f0e373c0ea7569ca10053d571bdd9"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L006-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 13 (right half of the 12-13 spread). Across and Down lists are printed left of the grid but no OCR block covers them. Finder reports 16x15; the printed grid looks 15x15.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L006",
+     "says": "the quote is in the OCR of s0-L006"
+    }
+   ],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 13) are not captured as any OCR block."
+  }
+ ],
+ "notes": "No answer key to an earlier puzzle seen on the pages given.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 1,
+  "links_failed": 0,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

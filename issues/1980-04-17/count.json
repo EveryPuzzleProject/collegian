@@ -1,0 +1,64 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-04-17",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:49Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:71bce17781e9d57c7d9357457830a5d847cd10149e75447373a83e062fdb3cad",
+  "map.json": "sha256:45071aa2710f29851075cc814e4e38485b6c6b375b671bd0c264f778dbbf3171"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-04-17-L006",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L006-g1",
+   "page": "s0-L006",
+   "twins": [],
+   "size": "16x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 13 (right half of the 12-13 spread). Across and Down lists are printed left of the grid but no OCR block covers them. Finder reports 16x15; the printed grid looks 15x15."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 13) are not captured as any OCR block."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

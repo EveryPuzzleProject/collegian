@@ -1,0 +1,98 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-04-18",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:07Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:b8e194713a27fd9ad8d552994cfec896cee1c28a114a63e91e068d56dc2f278c",
+  "map.json": "sha256:55ce83e181ebc4edd216cdd628c85f3d8aa280902000d7fd725f2d1d251ce0c4"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-18-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 1 of the grid's 63 clue numbers start OCR lines in the areas named (2%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.73)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b26). b17 holds only the Across header and its first line; b18 (Across 23 to Down 4), b19 (lower left Down), b27 (right Across column and the top of right Down). Across 5-20, Down 5-12 and the lower right Down lines fall outside the listed blocks. The answer grid is in this issue's classifieds, s0-L011-g1, headed 'Puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "scan": "collegian-pages-1978-04-18",
+   "leaf": 11,
+   "folio": 12,
+   "box": [
+    417,
+    2703,
+    654,
+    2933
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L015-g1",
+   "page": "s0-L015",
+   "kind": "advertisement",
+   "notes": "A June 1978 calendar drawn in an ad for an arts and crafts fair at Talleyrand Park, not a puzzle.",
+   "box": [
+    1530,
+    2732,
+    1873,
+    3015
+   ],
+   "rows": 5,
+   "cols": 6
+  }
+ ],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 1,
+  "doubts": 0
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-12-01",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-12-01-L021",
+   "title": "Crossword",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1978-12-01",
+    "1978-12-04",
+    "1978-12-05"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-12-04",
+     "page": "s0-L012",
+     "scan": "collegian-pages-1978-12-04",
+     "source": "scan",
+     "leaf": 12,
+     "folio": 13,
+     "box": [
+      1214,
+      1445,
+      1451,
+      1682
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:53e69bd31cfd",
+     "mismatches": 0,
+     "lettered": 0.99,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-12-04",
+    "source": "scan",
+    "scan": "collegian-pages-1978-12-04",
+    "leaf": 12,
+    "page": "s0-L012",
+    "box": [
+     1214,
+     1445,
+     1451,
+     1682
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:53e69bd31cfd",
+    "mismatches": 0,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-12-01": "sha256:606e87b4aa9b2cb47c5ad5a074e598d13158bc5348832caccc24ddd3368df3eb",
+  "1978-12-04": "sha256:548982ce4f68ac6a5c4c167df33ebdb38fb017a02bb47bf1314594d2788644ed",
+  "1978-12-05": "sha256:130b909d9ba8e8782bdfd27ae2bfc944fbf24b7d99f7848ebcc23b637a377b77"
+ }
+}

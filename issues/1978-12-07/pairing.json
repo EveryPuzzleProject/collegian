@@ -1,0 +1,78 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-12-07",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-12-07-L004",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1978-12-07",
+    "1978-12-08",
+    "1978-12-11"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-12-11",
+     "page": "s0-L013",
+     "scan": "collegian-pages-1978-12-11",
+     "source": "scan",
+     "leaf": 13,
+     "folio": 14,
+     "box": [
+      1241,
+      2242,
+      1477,
+      2469
+     ],
+     "by": "grid finder",
+     "key": "s0-L013-g1",
+     "copy_of": "s0-L013-g1",
+     "window_at": null,
+     "mismatches": 26,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "relation": "later issue",
+     "era": 2,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      2,
+      2,
+      1,
+      1,
+      26
+     ]
+    }
+   ],
+   "decision": "choose",
+   "level": 2,
+   "conflict": "the key 1978-12-11/s0-L013-g1 fits 2 puzzles equally: collegian1978-12-07-L004, collegian1978-12-08-L024"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "choose": 1,
+  "none": 0
+ },
+ "inputs": {
+  "1978-12-07": "sha256:aeb8a423d97c1638d684a398441f308ce91e56abe428eff7be38138359e26a49",
+  "1978-12-08": "sha256:2fe035bee4f0e61d3f55c1e318e0d7b0e393693e3fbd12644ef04111ad38f91b",
+  "1978-12-11": "sha256:ec7b70342532c31486d3dbe497a2c31a4e8df8ff821147f7097bb72d029246e9"
+ }
+}

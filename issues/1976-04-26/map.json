@@ -1,0 +1,118 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-26",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:14Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:fc375702f32e6c7ccb87c9a9e7510d378f1de88b67f346b434da30cb0b3c94a6"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46229,
+   "source": "sha256:a96d918e1810ec184d7de531e3ae55d623355ad3be83677c786fbe2dd617512f"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46674,
+   "source": "sha256:1e7e231f57d8a3c373a02561c5483e690e026b428632c234238d25f98fb3cf6b"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46176,
+   "source": "sha256:27334fdca348c99a98c70ab84f447e1da506aa6f342648430c1d9f1f32fb33ef"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.4677,
+   "source": "sha256:283072292693c1aa6c24b492c54de4ec430c1c7584a714e8ca3d0a7064b990d9"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "COLORFUL ANATOMY",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b5",
+      "b7",
+      "b6",
+      "b14",
+      "b15"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 10)",
+    "page": "s0-L009",
+    "where": "page"
+   },
+   "notes": "Across list under the grid is only partly covered by blocks (b5 header, b7, b6, b14); most Across lines are in no block. The Down list (and its tail under the grid, with the pointer) is inside b15, merged with the news columns. Pointer printed; code missed it. Byline By Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "3 of 332 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "2 of the grid's 93 clue numbers start OCR lines in the areas named (2%); 1 numbers above its last, 93"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.788)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L009 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L009-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "",
+    "title": "",
+    "folio": null
+   },
+   "notes": "No line says which puzzle it answers; the page 4 crossword's pointer names page 10, which is this page, so it is presumably s0-L003-g1.",
+   "checks": [],
+   "page": "s0-L009"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Answer grid on page 10 has no 'answers to' line; linked by the puzzle's own pointer.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-31",
+ "publication": "collegian",
+ "made": "2026-12-07T14:15:47Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:540b47fed18ddb6d0fdbc7a34eb4bb67ac8bf3fcdea00e1ebb710a672d1a775b",
+  "map.json": "sha256:aa1bdab3ca2ce30a3c84df8674d3738ead23b72d9144441e3bedc43828e4f059"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-31-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Forest",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 34 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 72 clue numbers start OCR lines in the areas named (0%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.652)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 12)",
+    "page": "s0-L011",
+    "where": "page"
+   },
+   "notes": "Printed 'FOREST', by Mike Shenk, in a Penn State Bookstore box. Down list is right of the grid: b14 holds the top (to about 15) and b27 a short middle run; the rest of the Down list (about 16-68) is in no OCR block. Across list under the grid: b4 (first columns) and b15 (third column). Pointer printed under the Down list; code did not list it."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "scan": "collegian-pages-1977-01-31",
+   "leaf": 11,
+   "folio": 12,
+   "box": [
+    1856,
+    1715,
+    2203,
+    2059
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Forest",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L003",
+   "what": "clue list not in OCR blocks",
+   "why": "Most of the Down list (roughly Down 16-68), in the column right of the grid between b14 and the pointer, is not inside any listed block"
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

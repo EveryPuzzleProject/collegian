@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-04-27",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:08Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:cf21560a7bbe0582dcb4ef41539766015f0ab96d88eb5aa78b2e7bd596a68f72",
+  "map.json": "sha256:9937009380ea0bc1031d5cec0577b695cbc4193dab1875f2f7e8ffa3cfe6232e"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-27-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 11 OCR lines start with a clue number",
+    "numbers-fit: 0 of the grid's 63 clue numbers start OCR lines in the areas named (0%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in Collegian Classifieds",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b26). Only fragments are in blocks: b18 (left column, Across 19-38 and Down 1) and b27 (right column, Down 30-34); the rest of both columns (Across 1-17, 39-63, Down 2-29, 37-57) falls outside the listed blocks. Answer grid is in this issue's classifieds, s0-L011-g1, headed 'Puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "scan": "collegian-pages-1978-04-27",
+   "leaf": 11,
+   "folio": 12,
+   "box": [
+    419,
+    2734,
+    659,
+    2965
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

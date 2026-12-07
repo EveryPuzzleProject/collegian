@@ -1,0 +1,111 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-01-30",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:01Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:37ea9368bf46a5cf1838f377077f2e448f13a836cce72528d9d75d076f9f0a73"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46647,
+   "source": "sha256:4c4ace404463fac1b8800e0c58a88db2c6eb89a22b2c8925bcd2075834fe2430"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.45662,
+   "source": "sha256:2a89ea58f6043e363f50fd530b9e8f6ab5d531217445f337e5090a052bba8504"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.45714,
+   "source": "sha256:3dbb8afd33d00f534262736b0669d4ef37cb65a2b13c16edc79a77af93f562dd"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.46337,
+   "source": "sha256:32eff6d331c348b20583144c9a3ab0735dbb99cca39be158c00ac394eb36a8e1"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b14",
+      "b16",
+      "b18",
+      "b15",
+      "b17"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b21). The clue blocks cover the lists only in part: Across 5-19, Down 6-12 and the last lines of the right-hand columns sit in no listed block; b16 runs from Across into Down. The answer grid is in this issue's classifieds, s0-L006-g1, headed 'puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 32 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 55 clue numbers start OCR lines in the areas named (0%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.432)"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L006-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 7).",
+   "checks": [],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 7).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

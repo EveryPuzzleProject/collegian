@@ -1,0 +1,177 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1979-04-11",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-11-L016",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1979-04-11",
+    "1979-04-12",
+    "1979-04-13"
+   ],
+   "candidates": [
+    {
+     "issue": "1979-04-12",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1979-04-12",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      134,
+      2418,
+      370,
+      2659
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 6,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 6,
+      "record": "sha256:ea9785ba8d182d3b87582876e8b7f1acd92336216028c2fc1c3226f037affe29"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      6
+     ]
+    },
+    {
+     "issue": "1979-04-11",
+     "page": "s0-L014",
+     "scan": "collegian-pages-1979-04-11",
+     "source": "scan",
+     "leaf": 14,
+     "folio": 15,
+     "box": [
+      427,
+      2336,
+      665,
+      2575
+     ],
+     "by": "grid finder",
+     "key": "s0-L014-g1",
+     "copy_of": "s0-L014-g1",
+     "window_at": null,
+     "mismatches": 8,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "relation": "same issue",
+     "era": 1,
+     "distance": 0,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      1,
+      0,
+      1,
+      1,
+      8
+     ]
+    },
+    {
+     "issue": "1979-04-13",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1979-04-13",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      1483,
+      2432,
+      1720,
+      2665
+     ],
+     "by": "grid finder",
+     "key": "s0-L009-g1",
+     "copy_of": "s0-L009-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:6e9aae0be1568d64ae2fcdcdb28ffd00b04b1c6a076296a0b2efb89ec02049bb"
+     },
+     "relation": "later issue",
+     "era": 2,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      2,
+      2,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1979-04-12",
+    "source": "scan",
+    "scan": "collegian-pages-1979-04-12",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     134,
+     2418,
+     370,
+     2659
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 6,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1979-04-11": "sha256:b81d08c6f9b3882b44b38924f9f39ee25693c3b669889836a937f46138a11a6e",
+  "1979-04-12": "sha256:bc3f1c043194cb2b8552fc78b66c59e13a6430600587c60802d5f1f86465c4b4",
+  "1979-04-13": "sha256:385ccef0424247c6fa0c118d628eccb028017a74726b0ed59e8f829e7507fa49"
+ }
+}

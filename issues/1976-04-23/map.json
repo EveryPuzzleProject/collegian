@@ -1,0 +1,130 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-23",
+ "publication": "collegian",
+ "made": "2026-12-07T14:04:13Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:f324f9b4039ebcfb232c251425bc1a4823af6665c9eb0258fb948109e295c531"
+ },
+ "shown": {
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.48077,
+   "source": "sha256:ef5f786f121b6749826f915b11bec0501137bcf51e3d4ff843b29b3a100337ad"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.47128,
+   "source": "sha256:761427f567365d61be93f723358a08184628cc01519f3afdeb4bb5b2815dd0b7"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.48691,
+   "source": "sha256:443ef61622d1765054331f9119b29d25fe7079a82bb1718f056e29d84971ed7c"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.46444,
+   "source": "sha256:5c1d2735a21435e961a73dce1a499eeb4f454522a870993ee9fd387c3b6f5551"
+  },
+  "s0-L018": {
+   "file": "s0-L018.jpg",
+   "scale": 0.4635,
+   "source": "sha256:ff907cf312f08e928f5d138ab230b0e903d3c41692c33f42e9811a24556d5538"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L005-g1",
+   "kind": "crossword",
+   "title": "GREEK-STYLE",
+   "clues": [
+    {
+     "page": "s0-L005",
+     "blocks": [
+      "b2",
+      "b5",
+      "b6",
+      "b7",
+      "b12",
+      "b11"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 19)",
+    "page": "s0-L018",
+    "where": "page"
+   },
+   "notes": "Across list is b2, b5, b6 (merged with the Spring Art and Crafts ad below), b7 and the tail in b12 (with the pointer). Down list beside the grid is b11, but its first ~8 lines and its last line fall outside any block. Byline By Mike Shenk. Puzzle is on page 6 this issue, not page 4.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L005",
+     "says": "1 of 53 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "1 of the grid's 83 clue numbers start OCR lines in the areas named (1%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L005",
+     "says": "not found in the OCR of s0-L005 (best 0.455)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L018 is a page of the issue"
+    }
+   ],
+   "page": "s0-L005"
+  },
+  {
+   "grid": "s0-L018-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Heading says page 4, but this issue's page 4 (s0-L003) is a voters' guide with no puzzle; the crossword is on page 6 (s0-L005-g1), whose pointer names page 19. Heading is likely a stock line; answers s0-L005-g1.",
+   "checks": [],
+   "page": "s0-L018"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L018",
+   "what": "pointer mismatch",
+   "why": "answer grid heading says 'answers to page 4 puzzle' but the issue's crossword is on page 6 (s0-L005); page 4 has no puzzle"
+  }
+ ],
+ "notes": "Crossword moved to page 6 this issue; answer grid on page 19.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

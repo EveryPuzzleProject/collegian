@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-29",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-29-L003",
+   "title": "PLAY BALL",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-29",
+    "1976-04-30"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-29",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1976-04-29",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      196,
+      2123,
+      562,
+      2481
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:0b621b3be771671fd5473f0fefce9a4c27bbb7d54d84d3b5915bb143b28f234f"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-29",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-29",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     196,
+     2123,
+     562,
+     2481
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-29": "sha256:c21cb241f0f70ca99b6a591036a9d8649bc9deeb6d446934a35152520842b7d0",
+  "1976-04-30": "sha256:d6aa7998892f5dce8830b2dbf70aecf01843a8c3a3adc931e0e84eeee352473d"
+ }
+}

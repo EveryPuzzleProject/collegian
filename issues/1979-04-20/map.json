@@ -1,0 +1,91 @@
+{
+ "format": "issue-map/1",
+ "issue": "1979-04-20",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:15Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16467,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:ac054ee06a0cf70ac4d50a439d10ed84e177843871f469b0def6e8f13aeebc34"
+ },
+ "shown": {
+  "s0-L019": {
+   "file": "s0-L019.jpg",
+   "scale": 0.45767,
+   "source": "sha256:19b55d72d080e4c9435f11552ac6698cadb1cd6da815f0837435d4e92c3b7bfc"
+  },
+  "s0-L020": {
+   "file": "s0-L020.jpg",
+   "scale": 0.45964,
+   "source": "sha256:fabd516110a867fb777d103219b11dd00e4125589c513ac6f38a48cac4522524"
+  },
+  "s0-L021": {
+   "file": "s0-L021.jpg",
+   "scale": 0.45937,
+   "source": "sha256:231f25d2eda01f91157b3eafb7d0099df69bc02dc86937c9486e173a3712b70c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L020-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L020",
+     "blocks": [
+      "b25",
+      "b20",
+      "b26",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. Left column: Across heading b25, rest of Across and the Down list in b20; right column: Across in b26, Down in b27. Printed pointer: '(Answers in tomorrow's Collegian Classifieds)'; Friday issue, so the key would run in the next issue.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L020",
+     "says": "3 of 59 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "3 of the grid's 67 clue numbers start OCR lines in the areas named (4%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L020",
+     "says": "the quote is in the OCR of s0-L020"
+    }
+   ],
+   "page": "s0-L020"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 21). No answer key to the previous puzzle on the pages given (the classifieds page was not in the task).",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

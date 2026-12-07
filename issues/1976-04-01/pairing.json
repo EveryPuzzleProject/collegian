@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-01",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-01-L003",
+   "title": "THE THIRD MAN",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-01",
+    "1976-04-02"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-01",
+     "page": "s0-L005",
+     "scan": "collegian-pages-1976-04-01",
+     "source": "scan",
+     "leaf": 5,
+     "folio": 6,
+     "box": [
+      1841,
+      1843,
+      2210,
+      2201
+     ],
+     "by": "grid finder",
+     "key": "s0-L005-g1",
+     "copy_of": "s0-L005-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "(Answers to page 4 puzzle)",
+     "answers": {
+      "quote": "(Answers to page 4 puzzle)",
+      "title": "THE THIRD MAN",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:4594e1f72021c4f873bb5261b986429b78ad2cc91e52b8b71a6d8ed9b88193ae"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-01",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-01",
+    "leaf": 5,
+    "page": "s0-L005",
+    "box": [
+     1841,
+     1843,
+     2210,
+     2201
+    ],
+    "by": "grid finder",
+    "key": "s0-L005-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-01": "sha256:da617961456af96a997bafaedcf5f33479cfdf473a10e000f3e0eb4c5ca21517",
+  "1976-04-02": "sha256:873a68a731ca48b19e476e2848477bdf57f049f6ea770c3d17125e1ef9113807"
+ }
+}

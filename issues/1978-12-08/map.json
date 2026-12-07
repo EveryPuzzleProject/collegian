@@ -1,0 +1,110 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-12-08",
+ "publication": "collegian",
+ "made": "2026-12-07T14:19:55Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16206,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:27dc58e2dbf779292c4d27e29c05ba36b4a9f8733aeb4acd081174d42a3c3d70"
+ },
+ "shown": {
+  "s0-L018": {
+   "file": "s0-L018.jpg",
+   "scale": 0.46216,
+   "source": "sha256:d13861b726fafb2eba3edf26617ea63f37d69b6d77498d77237d6f01de507d63"
+  },
+  "s0-L023": {
+   "file": "s0-L023.jpg",
+   "scale": 0.46935,
+   "source": "sha256:dd9aeb9d7de15ee20eb60a6f6723abbc526658a4d3948a2ff5b9cfce89fe0f50"
+  },
+  "s0-L024": {
+   "file": "s0-L024.jpg",
+   "scale": 0.46539,
+   "source": "sha256:30279b8744a16651b20dd775095fb38ddfd15ca26d9c65960ec9a690260031b6"
+  },
+  "s0-L025": {
+   "file": "s0-L025.jpg",
+   "scale": 0.47534,
+   "source": "sha256:9b4b01802daa0fcae72fb0b9ea040635303d3e9615aada5800a01e7695d32221"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L018-g1",
+   "kind": "answer grid",
+   "title": "Answers to Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "notes": "In the classifieds (p. 19); answers the 1978-12-07 crossword. The finder read it as 14x15; the printed key looks like a full 15x15, so a row or column may be cut from the box.",
+   "checks": [],
+   "page": "s0-L018"
+  },
+  {
+   "grid": "s0-L024-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L024",
+     "blocks": [
+      "b24",
+      "b32"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b31); no puzzle title. Clues left of the grid: b24 (Across 1-37, Down 1-27), b32 (Across 39-65 and Down 29-59). Printed: 'Answers in tomorrow's classifieds'; Friday issue, so the key would be in the next (Monday) issue.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L024",
+     "says": "2 of 75 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "2 of the grid's 65 clue numbers start OCR lines in the areas named (3%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L024",
+     "says": "the quote is in the OCR of s0-L024"
+    }
+   ],
+   "page": "s0-L024"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 25) answered in the next issue's classifieds; the classifieds (p. 19) carry the answer grid to yesterday's puzzle.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

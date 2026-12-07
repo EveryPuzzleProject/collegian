@@ -1,0 +1,111 @@
+{
+ "format": "issue-map/1",
+ "issue": "1979-04-24",
+ "publication": "collegian",
+ "made": "2026-12-07T14:20:16Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16467,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:946ad90727d2f553fb5a1aa05c6c67186e6e3b0a8c1fb712572aff67c0fa59a8"
+ },
+ "shown": {
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.45351,
+   "source": "sha256:82e4a73c786c1c6b158ff4558ba4324b8a953a0d79626fc33f98b3b81cca6cc8"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.4548,
+   "source": "sha256:9d1dbf6c72eb24790f7867b06afabe0097c9a8b2a71cfe78888088b60c88ee2d"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.45313,
+   "source": "sha256:9adddc066066fd8e3ab1beb7f620710ed2d1f0e662ff6a3949e60f46e678b63f"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.46017,
+   "source": "sha256:7e43bc1fd745ab349bae29738caa042fa5ead9455265c98759bfdc42667f6b46"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L006-g1",
+   "kind": "answer grid",
+   "title": "Answers to Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Answer key in the classifieds (p. 7) to the previous issue's crossword; at the foot of the page.",
+   "checks": [],
+   "page": "s0-L006"
+  },
+  {
+   "grid": "s0-L008-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L008",
+     "blocks": [
+      "b29",
+      "b36",
+      "b37"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. Left column (Across and Down) in b29; right column Across in b36, Down in b37. Printed pointer: '(Answers in tomorrow's Collegian Classifieds)'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L008",
+     "says": "2 of 75 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "1 of the grid's 59 clue numbers start OCR lines in the areas named (2%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L008",
+     "says": "the quote is in the OCR of s0-L008"
+    }
+   ],
+   "page": "s0-L008"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 9) answered in the next issue; answer key to the previous issue's puzzle on p. 7.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

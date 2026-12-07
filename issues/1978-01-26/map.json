@@ -1,0 +1,124 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-01-26",
+ "publication": "collegian",
+ "made": "2026-12-07T14:15:46Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16523,
+ "seconds": 27.0,
+ "inputs": {
+  "pages.json": "sha256:a1303cd56b038d1afffdaad63e82b307136d32a71b9d7a9004ded599e7ab54c7"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45313,
+   "source": "sha256:d3639e7a34452f986c20baf42efca76d056736b7c83fffbb36ef2a550dada0de"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.45636,
+   "source": "sha256:29b42921332fef544801d30b883f8feb84138c5f8b9689fbdbb0b166584b1327"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.45636,
+   "source": "sha256:f51ad57406ca7b7a22ec42322315ad05176067508a4c50d2ff09c9a378c1b58f"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.46606,
+   "source": "sha256:99882179fa29a2ffd7c091a0e82e949cbba4e14d84dd800ead462fbc918ab951"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b17",
+      "b19",
+      "b18",
+      "b20",
+      "b21"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner; no puzzle title printed. Clue lists left of the grid. OCR blocks cover only parts: b17 (Across 1-14), b19 (Across 24-33, the Down heading and Down 1-9), b18 (Across 42-54), b20 (Down 26-31), b21 (Down 23-25). Across 15-23, 34-41 and 55-57 and Down 10-19 and 34-51 fall in no block. Today's classifieds (s0-L010) carry its answer grid headed 'Answers (Puzzle on page 4)'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 25 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 57 clue numbers start OCR lines in the areas named (0%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.541)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L010 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(Puzzle on page 4)",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Answer grid in the classifieds for today's page 4 crossword (s0-L003-g1). The heading 'Answers (Puzzle on page 4)' is in no OCR block.",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L003",
+   "what": "clue list not in OCR blocks",
+   "why": "Across 15-23, 34-41, 55-57 and Down 10-19, 34-51, left of the grid, fall outside every listed block"
+  }
+ ],
+ "notes": "One crossword on page 4; its answer grid is in today's classifieds.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

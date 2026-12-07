@@ -1,0 +1,97 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-11-09",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-11-09-L004",
+   "title": "Crossword",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1978-11-09",
+    "1978-11-10",
+    "1978-11-30"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-11-10",
+     "page": "s0-L023",
+     "scan": "collegian-pages-1978-11-10",
+     "source": "scan",
+     "leaf": 23,
+     "folio": 24,
+     "box": [
+      432,
+      1691,
+      661,
+      1914
+     ],
+     "by": "grid finder",
+     "key": "s0-L023-g1",
+     "copy_of": "s0-L023-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle"
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:51bb252f1c1c7dc6797747f4995dece91de04b22da66d9611a0223fecf335963"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-11-10",
+    "source": "scan",
+    "scan": "collegian-pages-1978-11-10",
+    "leaf": 23,
+    "page": "s0-L023",
+    "box": [
+     432,
+     1691,
+     661,
+     1914
+    ],
+    "by": "grid finder",
+    "key": "s0-L023-g1",
+    "mismatches": 0,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-11-09": "sha256:aabf741550dcb51290580d18984b84d57a2accb6e7555583318c4b02ad0777af",
+  "1978-11-10": "sha256:56c7aac4cc32ef831e3f5f93637e5f96aaff65e63692010e76505a3aa40abcdb",
+  "1978-11-30": "sha256:5f127e56026751d4dc2e286109657f193c6f07217fab532fe69618d4d6a20f42"
+ }
+}

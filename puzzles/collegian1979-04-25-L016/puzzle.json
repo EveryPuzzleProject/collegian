@@ -1,0 +1,78 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1979-04-25-L016",
+ "publication": "collegian",
+ "issue": "1979-04-25",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1979-04-25",
+   "scan": "collegian-pages-1979-04-25",
+   "leaf": 16,
+   "role": "grid",
+   "folio": 17,
+   "area": [
+    1758,
+    373,
+    2230,
+    842
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:543743b0ced4): its quad's bounding box, grid s0-L016-g1 15x15",
+   "grid": "s0-L016-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:collegian-pages-1979-04-25",
+   "scan": "collegian-pages-1979-04-25",
+   "leaf": 16,
+   "role": "clues",
+   "folio": 17,
+   "area": [
+    1214,
+    196,
+    1669,
+    1209
+   ],
+   "area_from": "OCR text blocks b25, b28, b32 of s0-L016 (issue-pages/2)",
+   "blocks": [
+    "b25",
+    "b28",
+    "b32"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:e34ec6b3191993a0c19fb01bdbb2ac981fcd4bcdba68a0f704f9409a21ed972c",
+  "map_json": "sha256:89715f09b33351ed4256f1c93183f43b57f271440555c0ddc16bce4f31abce3a",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers In tomorrow's",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "numbers-fit: 3 of the grid's 63 clue numbers start OCR lines in the areas named (5%)"
+  ]
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:20:20Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 3 of the grid's 63 clue numbers start OCR lines in the areas named (5%)); 2 page(s)"
+  }
+ ]
+}

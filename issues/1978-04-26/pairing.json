@@ -1,0 +1,96 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-04-26",
+ "made": "2026-12-07T14:24:53Z",
+ "tool": "blitz 0.1.0",
+ "pins_used": false,
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-26-L003",
+   "title": "Crossword",
+   "size": "15x15",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1978-04-26",
+    "1978-04-27"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-04-26",
+     "page": "s0-L012",
+     "scan": "collegian-pages-1978-04-26",
+     "source": "scan",
+     "leaf": 12,
+     "folio": 13,
+     "box": [
+      665,
+      1357,
+      906,
+      1587
+     ],
+     "by": "grid finder",
+     "key": "s0-L012-g1",
+     "copy_of": "s0-L012-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers",
+     "answers": {
+      "quote": "Answers (Puzzle on page 4)",
+      "title": "Crossword",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:32522e340d5a2b0ecdc643ced3f69147cc906cb1bbf5fd4e1ddaa91b4c2bfdcf"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-04-26",
+    "source": "scan",
+    "scan": "collegian-pages-1978-04-26",
+    "leaf": 12,
+    "page": "s0-L012",
+    "box": [
+     665,
+     1357,
+     906,
+     1587
+    ],
+    "by": "grid finder",
+    "key": "s0-L012-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-04-26": "sha256:4977a5dbdc62f133249b95628abff2df9ccdbc052740e5f24ee0bbd8f389590c",
+  "1978-04-27": "sha256:a9b9d117337f5f9acde1848bf67b809a706ce373e0f4a265b88dbfba3355ef89"
+ }
+}

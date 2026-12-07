@@ -1,0 +1,107 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-20",
+ "publication": "collegian",
+ "made": "2026-12-07T14:03:36Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:6eb795d6f01adb68f1ee17cca8ab7db249c323fc0d076f49c52b981ab3370964"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45898,
+   "source": "sha256:5199fb2a1f3c9f4c9b014ee43270a5aed29ad2fa2a30c3a776ab880449fb2bf1"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.45636,
+   "source": "sha256:e5ba58a156fd4ef5e93717c8a090aed5ba9338c1a66ade34b7eded5842048278"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46203,
+   "source": "sha256:d732d04a57cf8505fb2c5c318c22619633fd34520ccafedec4994bf88141e088"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.4599,
+   "source": "sha256:0173defb7c9389f945f93718b1d39275172efaa6226b9962db4ece61675135c6"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Electrical",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b3",
+      "b13",
+      "b7",
+      "b14"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answers on page 8",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "b3 spans the whole bordered puzzle box; b13 is the Down list right of the grid; b7 and b14 are pieces of the second and third Across columns below the grid. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 71 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "says": "0 of the grid's 86 clue numbers start OCR lines in the areas named (0%); 1 numbers above its last, 86"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L007 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L007",
+   "what": "grid missed",
+   "why": "Filled answer grid headed '(answers to page 4 puzzle)' with 'Compliments of the Penn State Bookstore' under it, right column, middle of the page (above block b14 / beside the le bistro ad); not in the grid list. It is the key to s0-L003-g1."
+  }
+ ],
+ "notes": "",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}
