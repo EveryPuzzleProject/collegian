@@ -66,7 +66,7 @@
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/1",
   "pages_json": "sha256:eb0f13adb738433495648f845b90735b14d20598ce59d57866d30fc534646d76",
-  "map_json": "sha256:257ae433fbdb0e82d9bcde96662aba8c99f143256d651d29352b84ea680b7ad7",
+  "map_json": "sha256:f8654be628af064b1bc71684cd5421ebb42dd365643f3721a86c9f140e5b2306",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/2 sha256:2325542989dd",
   "solution_pointer": {
@@ -75,7 +75,7 @@
    "where": "later issue"
   },
   "doubts": [
-   "numbers-fit: 2 of the grid's 59 clue numbers start OCR lines in the areas named (3%)"
+   "numbers-fit: 2 of the grid's 59 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
   ],
   "pairing": {
    "version": "pair/1",
@@ -95,6 +95,19 @@
   },
   {
    "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: collegian-pages-1979-04-12 leaf 10"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 2 of the grid's 59 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: collegian-pages-1979-04-12 leaf 10"

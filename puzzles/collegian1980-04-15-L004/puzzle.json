@@ -32,7 +32,7 @@
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/1",
   "pages_json": "sha256:6d579d8ea995842537f3bf76fe023a344247c69a71c1f961d4c2bc8b4dc2bd54",
-  "map_json": "sha256:1782e66b51e29e86d6cacb07f3425dc8d6bc0bb56807b53a1c7ba9cdbba8d18f",
+  "map_json": "sha256:184f74d504da0066b1fbee11b6a7f6082f16da53fb9f120b06521174095ccaea",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/2 sha256:2325542989dd",
   "solution_pointer": {
@@ -61,6 +61,19 @@
   },
   {
    "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"

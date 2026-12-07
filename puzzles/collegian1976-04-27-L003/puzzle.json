@@ -68,7 +68,7 @@
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/1",
   "pages_json": "sha256:6545eeb31178eaf6ad57ab4b57dfdbef9eb09e6773274f6780c36822ea2aa4f9",
-  "map_json": "sha256:c864e398c4eb82df7dfea1fb257d79c1d00c87d620a8864dbf77991b42d69b22",
+  "map_json": "sha256:62e8bb5f4b22161927328827b87592ecf2a29d4486f18c125e48e8649d4c348e",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/2 sha256:2325542989dd",
   "solution_pointer": {
@@ -78,7 +78,7 @@
   },
   "doubts": [
    "clues-text: 0 of 68 OCR lines start with a clue number; an ACROSS/DOWN heading",
-   "numbers-fit: 0 of the grid's 83 clue numbers start OCR lines in the areas named (0%)",
+   "numbers-fit: 0 of the grid's 83 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)",
    "solution-quote: not found in the OCR of s0-L003 (best 0.469)"
   ],
   "pairing": {
@@ -105,6 +105,19 @@
   },
   {
    "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: collegian-pages-1976-04-27 leaf 8"
+  },
+  {
+   "at": "2026-12-07T14:53:24Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 0 of 68 OCR lines start with a clue number; an ACROSS/DOWN heading; numbers-fit: 0 of the grid's 83 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%); solution-quote: not found in the OCR of s0-L003 (best 0.469)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: collegian-pages-1976-04-27 leaf 8"

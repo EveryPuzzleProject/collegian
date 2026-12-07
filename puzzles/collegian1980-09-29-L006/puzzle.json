@@ -52,7 +52,7 @@
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/1",
   "pages_json": "sha256:a86c58b50481260789be6939a769b427e69635071e43ccdb069cc10bdf54fa61",
-  "map_json": "sha256:6223a8c7e877464503cb1183f77eb5e7748664cbb1124b0bd55f3b41452a4027",
+  "map_json": "sha256:11ce78870715bfe92ca6db399db9a041d47f8b9e4381ef7ad3b5eb78b2aab81b",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/2 sha256:2325542989dd",
   "solution_pointer": {
@@ -62,7 +62,7 @@
   },
   "doubts": [
    "clues-text: 1 of 7 OCR lines start with a clue number",
-   "numbers-fit: 1 of the grid's 65 clue numbers start OCR lines in the areas named (2%)"
+   "numbers-fit: 1 of the grid's 65 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
   ],
   "pairing": {
    "version": "pair/1",
@@ -82,6 +82,19 @@
   },
   {
    "at": "2026-12-07T14:24:54Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 1 of 7 OCR lines start with a clue number; numbers-fit: 1 of the grid's 65 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"

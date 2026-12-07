@@ -52,7 +52,7 @@
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/1",
   "pages_json": "sha256:b2462d61e985a9070a433a3bd33c88290eaaa00e637dfe630887cb8d8a15fb2b",
-  "map_json": "sha256:fb3cbd7e12991cb985cd2b68f1c8222319959de418c579ba51c07db31268dd5c",
+  "map_json": "sha256:452e6a7bab9f7d978e3a9321d9087fb63b0980a3f5b763cb4801064d2b8e90ba",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/2 sha256:2325542989dd",
   "solution_pointer": {
@@ -61,7 +61,7 @@
    "where": "later issue"
   },
   "doubts": [
-   "numbers-fit: 2 of the grid's 62 clue numbers start OCR lines in the areas named (3%)"
+   "numbers-fit: 2 of the grid's 62 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
   ],
   "solution_candidates": [
    {
@@ -115,6 +115,19 @@
   },
   {
    "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 2 of the grid's 62 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: 2 level candidates; the readers choose (and record it)"

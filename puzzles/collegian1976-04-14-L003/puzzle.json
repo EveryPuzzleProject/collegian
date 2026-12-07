@@ -51,7 +51,7 @@
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/1",
   "pages_json": "sha256:e944c1b6105a71a56bbb80daa8a559dede0968ae671aa93d2fea2ea67db30899",
-  "map_json": "sha256:e28582f420ae307fcdcbfc4f9c220f3d0bc3f6f8335c01b69d2e72cd05cf836f",
+  "map_json": "sha256:f5851ea1531389fca31962610fc95810d9ef3df55d97abde4fd07bdfdeae14f9",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/2 sha256:2325542989dd",
   "solution_pointer": {
@@ -60,7 +60,7 @@
    "where": "page"
   },
   "doubts": [
-   "numbers-fit: 1 of the grid's 91 clue numbers start OCR lines in the areas named (1%); 1 numbers above its last, 91",
+   "numbers-fit: 1 of the grid's 91 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 2 numbers read are start squares of the grid (50%, at least 90%)",
    "solution-quote: not found in the OCR of s0-L003 (best 0.758)"
   ]
  },
@@ -73,6 +73,13 @@
    "tool": "blitz 0.1.0",
    "state": "counted",
    "says": "crossword, counted (numbers-fit: 1 of the grid's 91 clue numbers start OCR lines in the areas named (1%); 1 numbers above its last, 91; solution-quote: not found in the OCR of s0-L003 (best 0.758)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:53:24Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 1 of the grid's 91 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 2 numbers read are start squares of the grid (50%, at least 90%); solution-quote: not found in the OCR of s0-L003 (best 0.758)); 2 page(s)"
   }
  ]
 }

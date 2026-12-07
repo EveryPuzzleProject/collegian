@@ -2,7 +2,7 @@
  "format": "issue-map/1",
  "issue": "1977-01-28",
  "publication": "collegian",
- "made": "2026-12-07T14:15:42Z",
+ "made": "2026-12-07T14:53:17Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
  "model": "claude-opus-5-5",
@@ -69,7 +69,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "2 of the grid's 98 clue numbers start OCR lines in the areas named (2%); 1 numbers above its last, 98"
+     "share_found": 0.02,
+     "share_valid": 0.667,
+     "says": "2 of the grid's 98 clue numbers start OCR lines in the areas named (2%, at least 40%); 2 of the 3 numbers read are start squares of the grid (67%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -111,6 +113,7 @@
   "links": 4,
   "links_failed": 2,
   "repeats": 0,
+  "repeats_refused": 0,
   "by_kind": {
    "crossword": 1,
    "answer grid": 1
