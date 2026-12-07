@@ -25,7 +25,7 @@ the dev lane.
 | page image cache and stage artifacts | `C:\Users\adeja\Projects\xword-ocr\.cache\ia` (always pass `--cache` in full) |
 | gxd answers | `C:\Users\adeja\Projects\xd\gxd.sqlite` |
 | harvest tools, /boxes and /answers views | blitz `tools/collegian/` |
-| lessons and measurements | blitz `design/collegian-lessons.md`; xword-ocr `docs/collegian-run2.md` |
+| lessons and measurements | blitz `design/collegian-lessons.md`; xword-ocr `docs/collegian-run2.md` (branch 0.x) |
 | memory | `~/.claude/projects/C--Users-adeja-Projects-blitz/memory/` (`collegian-shenk-harvest.md`, `collegian-run2-prep.md`, `operating-model.md`) |
 
 ## The run registry
@@ -38,7 +38,8 @@ the dev lane.
 | run2 | current in the registry; run 2026-11-10, prepared for publishing 2026-11-11 (`manager/2026-11-11.md` has the commands), not published | xword-ocr 422eace, collegian 522febd; ship record on blitz c7eb1be | `blitz-work/runs/collegian` (`textstep/run2`, `proof/run2`, `triage/run2`, `proofreview/run2`, `site-batch/collegian-1976-81`: the batch snapshot with its `ship.json`) |
 
 Run2's worktrees, on merged main of each repo, all on a branch named `claude/collegian-run2-run`:
-`xword-ocr/.claude/worktrees/collegian-run2-run` (run every `uv run xword-ocr` from here),
+`xword-ocr/.claude/worktrees/collegian-run2-run` (run every `uv run xword-ocr` from here; since xword-ocr 1.0 the old pipeline's commands are
+on its branch `0.x`: a worktree made now should be of branch 0.x),
 `C:\Users\adeja\Projects\collegian-run2-run` (this repo: the fix path the session records are keyed to;
 keep one fix path for a whole run), `blitz/.claude/worktrees/collegian-run2-run`. Remove them only after
 this repo's branch is merged.
@@ -71,7 +72,7 @@ this repo's branch is merged.
   yet"); 70 of run1's still stand in run2's record.
 - From a blitz worktree, always give `site-publish-batch --out` in full (inside the run folder): its
   default lands inside the blitz checkout. The snapshot takes about 13 minutes and needs a running
-  `xword-ocr watch` on the run folder; `--keep` uploads a snapshot already made.
+  xword-ocr 0.x's `watch` on the run folder; `--keep` uploads a snapshot already made.
 - In PowerShell `$R` and `$r` are one variable: don't name the run folder `$R` in a script that also
   uses `$r`.
 
