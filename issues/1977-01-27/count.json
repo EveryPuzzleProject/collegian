@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-27",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:f84d125a93f78b1722ffe9823e3257603e72dd94d454b872b9aa56f507d8a779",
+  "map.json": "sha256:2cad0a97f329f4de34de1a785caeefc7a531054c709dfa743c5304addc8b1f9e"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-27-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "The Sciences",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 75 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 71 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.739)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 11)",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk, in a Penn State Bookstore box. Down list is right of the grid (b10 holds Down 1-61; Down 63-67 and the pointer fall just below b10, inside the large b3). Across list is under the grid, mostly inside b3, with b6 and b11 holding parts of its second and third columns. Pointer printed under the Down list; code did not list it."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L010-g1",
+   "page": "s0-L010",
+   "scan": "collegian-pages-1977-01-27",
+   "leaf": 10,
+   "folio": 11,
+   "box": [
+    196,
+    2938,
+    546,
+    3285
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "answers to pege 4 puzzle",
+    "title": "The Sciences",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

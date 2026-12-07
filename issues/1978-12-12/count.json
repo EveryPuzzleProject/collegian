@@ -1,0 +1,126 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-12-12",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:f750c5b46a89b248534db57d7479587740e098b354c7dec61ecb92b16ce8000f",
+  "map.json": "sha256:1914be5d624c3571e229d837273fcf0322dedd39f0b9dc9fa975c3375c937ad7"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-12-12-L004",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L004-g1",
+   "page": "s0-L004",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 48 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 55 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b22); no puzzle title. Clues left of the grid: b17 (Across heading and first lines), b13 (rest of Across 1-32 and Down 1-24), b18 (Across 33-55), b19 (Down 25-49). Printed: 'Answers in tomorrow's classifieds'."
+  },
+  {
+   "pid": "collegian1978-12-12-L008",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "CARE FOR YOUR CAR CROSSWORD PUZZLE",
+   "grid": "s0-L008-g1",
+   "page": "s0-L008",
+   "twins": [],
+   "size": "13x13",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "For Correct Solutions See Facing Page",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "A 13x13 car-themed crossword in the Collegian Automotive section (p. 9), title in b7; Across and Down clues all in b6 below the grid. Not a Mike Shenk daily puzzle. The pointer is printed at the foot of b6 but code did not list it; the facing page is p. 8 (s0-L007), whose s0-L007-g1 is its answer grid."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L007-g1",
+   "page": "s0-L007",
+   "scan": "collegian-pages-1978-12-12",
+   "leaf": 7,
+   "folio": 8,
+   "box": [
+    191,
+    1522,
+    421,
+    1744
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "For Correct Solutions See Facing Page",
+    "title": "CARE FOR YOUR CAR CROSSWORD PUZZLE",
+    "folio": 9
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L010-g1",
+   "page": "s0-L010",
+   "scan": "collegian-pages-1978-12-12",
+   "leaf": 10,
+   "folio": 11,
+   "box": [
+    404,
+    2355,
+    643,
+    2588
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers to Yesterday's Puzzle",
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 2,
+  "by_kind": {
+   "crossword": 2,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 2,
+  "by_state": {
+   "located": 1,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 2,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

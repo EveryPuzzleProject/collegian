@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-30",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-30-L003",
+   "title": "DOCTOR",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-30",
+    "1976-05-03"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-30",
+     "page": "s0-L007",
+     "scan": "collegian-pages-1976-04-30",
+     "source": "scan",
+     "leaf": 7,
+     "folio": 8,
+     "box": [
+      1040,
+      2124,
+      1409,
+      2479
+     ],
+     "by": "grid finder",
+     "key": "s0-L007-g1",
+     "copy_of": "s0-L007-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:039b12f2057a29a63fa3328b35040721fec88c7afda98cc0895fafa247041084"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-30",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-30",
+    "leaf": 7,
+    "page": "s0-L007",
+    "box": [
+     1040,
+     2124,
+     1409,
+     2479
+    ],
+    "by": "grid finder",
+    "key": "s0-L007-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-30/count.json": "sha256:d2ef97ca53c1afe98ebedc8972870da9bae73eda9c6ac5112529225f3cbb8a01",
+  "1976-05-03/count.json": "sha256:1935de6e07d9c1e1dd77bf949e85654a53b77f35620a42305e99e9f19f8606cf",
+  "1976-04-30/pages.json": "sha256:9e3b60e374240fefe347029bc9729c3b01fd07c9fd18c10119f931c611e28c42",
+  "1976-05-03/pages.json": "sha256:4187f525e32445882014ecffd9e068c92f85f2ed5a67a39c4ea2c189cd2ac25d",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

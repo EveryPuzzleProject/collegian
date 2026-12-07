@@ -1,0 +1,114 @@
+{
+ "format": "issue-map/1",
+ "issue": "1979-04-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16467,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:e34ec6b3191993a0c19fb01bdbb2ac981fcd4bcdba68a0f704f9409a21ed972c"
+ },
+ "shown": {
+  "s0-L013": {
+   "file": "s0-L013.jpg",
+   "scale": 0.4548,
+   "source": "sha256:5faba460c5861099d607fcccf4931f2169ddb1e3464f72a8702f54c331fa6717"
+  },
+  "s0-L015": {
+   "file": "s0-L015.jpg",
+   "scale": 0.45754,
+   "source": "sha256:a9ecc9c4bc3754806038ba85aa5a7527cae9e0000f6f5cd318f53b4b6b50ee4a"
+  },
+  "s0-L016": {
+   "file": "s0-L016.jpg",
+   "scale": 0.46485,
+   "source": "sha256:75da5d0dfa38d8ce6c8ac00305075802b3fd65722e575e24f43ebede50c5e7d3"
+  },
+  "s0-L017": {
+   "file": "s0-L017.jpg",
+   "scale": 0.47045,
+   "source": "sha256:99a1740d276a52b9e08a4a29b5df662ce186b5a055ddd4c521c9f3339c1bc5e9"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L013-g1",
+   "kind": "answer grid",
+   "title": "Answers to Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Answer key in the classifieds (p. 14) to the previous issue's crossword.",
+   "checks": [],
+   "page": "s0-L013"
+  },
+  {
+   "grid": "s0-L016-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L016",
+     "blocks": [
+      "b25",
+      "b28",
+      "b32"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers In tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. Left column: Across and the start of Down in b25, rest of Down in b28 (which also runs down into the German-language notice below); right column (Across and Down) in b32. Printed pointer: '(Answers in tomorrow's Collegian Classifieds)'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L016",
+     "says": "3 of 70 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.048,
+     "share_valid": 1.0,
+     "says": "3 of the grid's 63 clue numbers start OCR lines in the areas named (5%, at least 40%); 3 of the 3 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L016",
+     "says": "the quote is in the OCR of s0-L016"
+    }
+   ],
+   "page": "s0-L016"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 17) answered in the next issue; answer key to the previous issue's puzzle on p. 14.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1981-03-12-L012",
+ "publication": "collegian",
+ "issue": "1981-03-12",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 10,
+  "rows": 11
+ },
+ "title_printed": "Crossword",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1981-03-12",
+   "scan": "collegian-pages-1981-03-12",
+   "leaf": 12,
+   "role": "grid",
+   "folio": 13,
+   "area": [
+    2020,
+    286,
+    2174,
+    456
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:2ecbabd5f593): its quad's bounding box, grid s0-L012-g2 11x10",
+   "grid": "s0-L012-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:b63582fc15c3060e4ff07659fb11de74bdc1d0679898eaf509b27257af984e7c",
+  "map_json": "sha256:c8006e45d21caf6be60fa77837650e5d48126305ab815f27491f8f0ab3c2cfbe",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in tomorrow's Classifieds",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L012 (best 0.474)",
+   "clues: the map names no clue blocks"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1981-03-12/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:20:45Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (solution-quote: not found in the OCR of s0-L012 (best 0.474); clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:54Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (solution-quote: not found in the OCR of s0-L012 (best 0.474); clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

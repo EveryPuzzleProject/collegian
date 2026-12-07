@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-04-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:b72f03f1dcc2cceb1fe29b9841473a6b1aa135f95d05c1f9d848bec3e0fa0064",
+  "map.json": "sha256:0299975b7085a1bfcfb76c19a9be7a06e2dba06dee5b3eadae9e956308ca90da"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-04-25-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 35 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 63 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in Collegian Classifieds",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b16). b3 holds the left column's Across list and the start of Down, b4 the lower left Down clues, b13 the middle of the right column; the top of the right column (Across 36 on) and a few lines between blocks fall outside the listed blocks. Answer grid is in this issue's classifieds, s0-L005-g1, headed 'Puzzle on page 4'. The page's folio line prints 'April 10, 1978' though the issue is April 25."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L005-g1",
+   "page": "s0-L005",
+   "scan": "collegian-pages-1978-04-25",
+   "leaf": 5,
+   "folio": 6,
+   "box": [
+    409,
+    2514,
+    647,
+    2743
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

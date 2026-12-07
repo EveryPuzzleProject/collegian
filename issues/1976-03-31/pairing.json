@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-03-31",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1976-03-31-L003",
+   "title": "WHODUNIT",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-03-31",
+    "1976-04-01"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-03-31",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1976-03-31",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      220,
+      1373,
+      584,
+      1728
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "(Answers to page 4 puzzle)",
+     "answers": {
+      "quote": "(Answers to page 4 puzzle)",
+      "title": "WHODUNIT",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:6b53b053fd0ea43a99fe589485f2d828e688c221f108089be6cdd5fba39075ba"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-03-31",
+    "source": "scan",
+    "scan": "collegian-pages-1976-03-31",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     220,
+     1373,
+     584,
+     1728
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-03-31/count.json": "sha256:7dfcb0a37f8e3adbec158614aa4cc28af0295af1d607f4a9c9d20b95d7bd04cc",
+  "1976-04-01/count.json": "sha256:879cdd912d7b8ef2fc32c20b6f5e1c3f9a3744cd077dd23e81b2cf359f33ed85",
+  "1976-03-31/pages.json": "sha256:bc21bec3c64a46a47c2f4f1853cb51e575207a62836805b2f8eb635b80fe1fb7",
+  "1976-04-01/pages.json": "sha256:5500a94f9009c24803d28853af1510a8f0ad3e958b6576627e8892dab61a4733",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

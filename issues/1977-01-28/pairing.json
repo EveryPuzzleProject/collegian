@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-28",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-28-L003",
+   "title": "Paper Lions",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-28",
+    "1977-01-31"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-28",
+     "page": "s0-L006",
+     "scan": "collegian-pages-1977-01-28",
+     "source": "scan",
+     "leaf": 6,
+     "folio": 7,
+     "box": [
+      1833,
+      1149,
+      2215,
+      1526
+     ],
+     "by": "grid finder",
+     "key": "s0-L006-g1",
+     "copy_of": "s0-L006-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "Paper Lions",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:5e1957b58557cdd059fc089214eab528fbc25e7cf248fe08e7dffada5b7ae393"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-28",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-28",
+    "leaf": 6,
+    "page": "s0-L006",
+    "box": [
+     1833,
+     1149,
+     2215,
+     1526
+    ],
+    "by": "grid finder",
+    "key": "s0-L006-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-28/count.json": "sha256:b4ce85d460c2181cb9279ecfe90c9a2acd30e1fd2ec6cd58672b4de3bc9ee578",
+  "1977-01-31/count.json": "sha256:a07b74a52491e31ed27465014e688d5cc03d5fc1bc2c56631b65a299304d5fbd",
+  "1977-01-28/pages.json": "sha256:26ca2a461b17099d0bd11d1bde76d71bc9cac6bc61dc78483c3e3153fecab6d3",
+  "1977-01-31/pages.json": "sha256:540b47fed18ddb6d0fdbc7a34eb4bb67ac8bf3fcdea00e1ebb710a672d1a775b",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

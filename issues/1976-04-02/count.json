@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-02",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:a55040ecb0cc07ca72712d7bf246656670b2cd36ee3005492be7f37e7829f361",
+  "map.json": "sha256:923d78149b6220ae75caf5ad6771322e8a8de5ea4ce2fe246545be4c08cfee91"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-02-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "BONANZA",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 109 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 87 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "answers on page 6",
+    "page": "s0-L005",
+    "where": "page"
+   },
+   "notes": "Down list (right of grid) is split into b29, b30, b32, b35 with gaps between them where OCR found no block; Across list under the grid is b10 plus b18, which also runs down into the Allegheny ad. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L005-g1",
+   "page": "s0-L005",
+   "scan": "collegian-pages-1976-04-02",
+   "leaf": 5,
+   "folio": 6,
+   "box": [
+    1314,
+    1109,
+    1682,
+    1467
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "(answers to page 4 puzzle)",
+   "answers": {
+    "quote": "answers to page 4",
+    "title": "BONANZA",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

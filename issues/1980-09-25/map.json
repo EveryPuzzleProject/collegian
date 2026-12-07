@@ -1,0 +1,102 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-09-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 13904,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:2f343ce62cbd2ffc9b8059f47a49594d0e436f030a2982148b5776eddb2e28cd"
+ },
+ "shown": {
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:9e821b44565fcf188267d88de9e299d4430d11914fe47ad9494c9e33423f35e2"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:6782d2e39c368eba07c46ed11745c788ddb33cf197b839544f1294711e0941a8"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:174c08a5cda65ba9457d033e4da64dedc59a544286b135c9a01256ba7847255d"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L006-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L006",
+     "blocks": [
+      "b24"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrows",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b29, page 13); printed pointer reads 'Answers in tomorrow's Collegian classifieds.' The Across and Down lists are left of the grid in the same box; only b24 (Down 1-5, OCR read as garbage) lies on them; the rest of both lists has no OCR block. No puzzle title printed.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L006",
+     "says": "0 of 2 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 61 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L006",
+     "says": "the quote is in the OCR of s0-L006"
+    }
+   ],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue list not in blocks",
+   "why": "Across and Down lists printed left of grid g1 inside the crossword box; no OCR block holds them as clue lines (b24 covers Down 1-5 only, read as 'UMO')."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers' (small subhead, too blurred to read; likely 'to yesterday's puzzle' as in later issues) in the classifieds, centre of the right half of the spread, just above the 'ATTENTION' ad (b30); not in the grid list. Probably the key to the 1980-09-24 crossword."
+  }
+ ],
+ "notes": "One crossword (p. 13); an answer key printed in the classifieds (p. 11) was missed by the grid finder.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-27",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16523,
+ "seconds": 27.0,
+ "inputs": {
+  "pages.json": "sha256:f84d125a93f78b1722ffe9823e3257603e72dd94d454b872b9aa56f507d8a779"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.4578,
+   "source": "sha256:7c8ac70cb76aa93d11285a99abb120db1aaa25d2e7aeec299593b2ee4f7ac11a"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.4599,
+   "source": "sha256:e9c720768f95dd2dc8b74ad1b92b51b08b35eb98e40fc6b5c1f281c9fe66a967"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46003,
+   "source": "sha256:6f34d8364461887a20f3ffa3ce5c28565be002ebbd553e925d69209535e1fdbf"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.46189,
+   "source": "sha256:16c2aab6f510d22eae017ca76d432f2098c7a65af29ee1f03a1e30692b0ff75a"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "The Sciences",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b3",
+      "b6",
+      "b11",
+      "b10"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers on page 11)",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk, in a Penn State Bookstore box. Down list is right of the grid (b10 holds Down 1-61; Down 63-67 and the pointer fall just below b10, inside the large b3). Across list is under the grid, mostly inside b3, with b6 and b11 holding parts of its second and third columns. Pointer printed under the Down list; code did not list it.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 75 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.014,
+     "share_valid": 1.0,
+     "says": "1 of the grid's 71 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.739)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L010 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "answers to pege 4 puzzle",
+    "title": "The Sciences",
+    "folio": 4
+   },
+   "notes": "Answer to today's page 4 puzzle (s0-L003-g1), in a box marked Compliments of the Penn State Bookstore. Quote is the OCR reading of the heading over the grid.",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword on page 4 with its answer grid on page 11 of the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

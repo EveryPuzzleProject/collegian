@@ -1,0 +1,2186 @@
+{
+ "scan:collegian-pages-1979-04-20/0000": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:24+00:00",
+   "output": "sha256:555ea53757fc01b879ceb45e9941382f838d2fd71269fc6d998c06d091860a49",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:555ea53757fc01b879ceb45e9941382f838d2fd71269fc6d998c06d091860a49"
+   },
+   "made": "2026-12-07T14:05:24+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:555ea53757fc01b879ceb45e9941382f838d2fd71269fc6d998c06d091860a49"
+   },
+   "made": "2026-12-07T14:05:28+00:00",
+   "output": "sha256:ad6147ee40bde927a5c6cb4ccaa8449c070c187da5aefa1210d2a13a3e5986fc",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0000#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:555ea53757fc01b879ceb45e9941382f838d2fd71269fc6d998c06d091860a49"
+   },
+   "made": "2026-12-07T16:54:13+00:00",
+   "output": "sha256:443a30c773ca7f3f3fa81599d96f330c01319331f821d66806e7f64feb8ca4f9",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0000#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:555ea53757fc01b879ceb45e9941382f838d2fd71269fc6d998c06d091860a49"
+   },
+   "made": "2026-12-07T16:52:05+00:00",
+   "output": "sha256:4f0efd558e583ec1512a1950a79a1297db7a7730cef3fb857809f05c96603ff7",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0000#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:555ea53757fc01b879ceb45e9941382f838d2fd71269fc6d998c06d091860a49"
+   },
+   "made": "2026-12-07T16:49:52+00:00",
+   "output": "sha256:4c214794e392ea3726ed4350bab19ec1686c8fbfe75a79c206e7243cdba87d42",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0001": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:28+00:00",
+   "output": "sha256:bab2759716a2688d3cbe7fb1aab084f7ce6cdebbc87cc3d6dbe62f69f0ef9d70",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:bab2759716a2688d3cbe7fb1aab084f7ce6cdebbc87cc3d6dbe62f69f0ef9d70"
+   },
+   "made": "2026-12-07T14:05:28+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:bab2759716a2688d3cbe7fb1aab084f7ce6cdebbc87cc3d6dbe62f69f0ef9d70"
+   },
+   "made": "2026-12-07T14:05:32+00:00",
+   "output": "sha256:a710e937be2d020d6e45fde4ae7b8c9a33449357e01c2853292a977266dfede3",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0001#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:bab2759716a2688d3cbe7fb1aab084f7ce6cdebbc87cc3d6dbe62f69f0ef9d70"
+   },
+   "made": "2026-12-07T16:54:16+00:00",
+   "output": "sha256:37a004fd9b771a9a3dc581f0d6855bc98cc2f449194ddf5978b9804e910b7e9a",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0001#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:bab2759716a2688d3cbe7fb1aab084f7ce6cdebbc87cc3d6dbe62f69f0ef9d70"
+   },
+   "made": "2026-12-07T16:52:09+00:00",
+   "output": "sha256:d4a5d3938da97384c2ff5fa6f3cbde7c0a9fe0bdd75beb2e157c273010d3f718",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0001#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:bab2759716a2688d3cbe7fb1aab084f7ce6cdebbc87cc3d6dbe62f69f0ef9d70"
+   },
+   "made": "2026-12-07T16:49:56+00:00",
+   "output": "sha256:62207283e7584a8d2df5b046ed44f863a771c5463425a2172a6832d6faa13d1b",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0002": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:32+00:00",
+   "output": "sha256:e3e6615d0481936343fcd6583731b63643516febb5d04e64c5085155b1dc6b2a",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:e3e6615d0481936343fcd6583731b63643516febb5d04e64c5085155b1dc6b2a"
+   },
+   "made": "2026-12-07T14:05:32+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:e3e6615d0481936343fcd6583731b63643516febb5d04e64c5085155b1dc6b2a"
+   },
+   "made": "2026-12-07T14:05:35+00:00",
+   "output": "sha256:79d8ecc27236e1a419af2d915c82c2d45b7f9b82bc3b24e4a4f1b249e8670f4a",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0002#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:e3e6615d0481936343fcd6583731b63643516febb5d04e64c5085155b1dc6b2a"
+   },
+   "made": "2026-12-07T16:54:19+00:00",
+   "output": "sha256:6c4f86593249a70ba99f35ac714e41d2481f28e8d94112377d4572b012e6a470",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0002#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:e3e6615d0481936343fcd6583731b63643516febb5d04e64c5085155b1dc6b2a"
+   },
+   "made": "2026-12-07T16:52:12+00:00",
+   "output": "sha256:5704be975db3dff90158e69e63dc13ae6303c12b1705d4df865a3c0a6712c157",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0002#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:e3e6615d0481936343fcd6583731b63643516febb5d04e64c5085155b1dc6b2a"
+   },
+   "made": "2026-12-07T16:49:58+00:00",
+   "output": "sha256:83fc16477ac27101c6e24d911aabdb72a1295527629475a2205a83748c537cb0",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0003": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:35+00:00",
+   "output": "sha256:43f7f9145d4689ecc32269d69c49bc2740e7d16299bb9e3aadd766adcd854c45",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:43f7f9145d4689ecc32269d69c49bc2740e7d16299bb9e3aadd766adcd854c45"
+   },
+   "made": "2026-12-07T14:05:35+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:43f7f9145d4689ecc32269d69c49bc2740e7d16299bb9e3aadd766adcd854c45"
+   },
+   "made": "2026-12-07T14:05:38+00:00",
+   "output": "sha256:1fb3e2dceb5e3de8299c055545e7a689e0f1cc8699ab5e98b623e09e02373ae1",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0003#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:43f7f9145d4689ecc32269d69c49bc2740e7d16299bb9e3aadd766adcd854c45"
+   },
+   "made": "2026-12-07T16:54:22+00:00",
+   "output": "sha256:e382b016b86c0bd63e3f300dc39b77633873a2e7add3bb0ce4d2b907b739392b",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0003#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:43f7f9145d4689ecc32269d69c49bc2740e7d16299bb9e3aadd766adcd854c45"
+   },
+   "made": "2026-12-07T16:52:15+00:00",
+   "output": "sha256:3bffb84ea63267cac0b4925702bf726614aa8831ac408bccf87a28fab54ec839",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0003#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:43f7f9145d4689ecc32269d69c49bc2740e7d16299bb9e3aadd766adcd854c45"
+   },
+   "made": "2026-12-07T16:50:03+00:00",
+   "output": "sha256:b2379ca586dec4e951190e75129557409b1e602e7701926cf2e3209b58aed704",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0004": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:38+00:00",
+   "output": "sha256:6bc64454cfe405eac34770ae935257f1c72025b8a22b4fb6cbddd04bd10d7df1",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:6bc64454cfe405eac34770ae935257f1c72025b8a22b4fb6cbddd04bd10d7df1"
+   },
+   "made": "2026-12-07T14:05:38+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:6bc64454cfe405eac34770ae935257f1c72025b8a22b4fb6cbddd04bd10d7df1"
+   },
+   "made": "2026-12-07T14:05:41+00:00",
+   "output": "sha256:650af8de999f4489cea336e0a2c8c26e1cd0ecb01082828c390d80ba592d5174",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0004#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:6bc64454cfe405eac34770ae935257f1c72025b8a22b4fb6cbddd04bd10d7df1"
+   },
+   "made": "2026-12-07T16:54:25+00:00",
+   "output": "sha256:e6ccd29fd658ce0f30c25dd3b7ef399692af157ebf326c905337aa515f85ef6c",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0004#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:6bc64454cfe405eac34770ae935257f1c72025b8a22b4fb6cbddd04bd10d7df1"
+   },
+   "made": "2026-12-07T16:52:18+00:00",
+   "output": "sha256:548f864615e8f808272e90aaca2d5b797963b8582e7b985f21ab2fa08faf383e",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0004#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:6bc64454cfe405eac34770ae935257f1c72025b8a22b4fb6cbddd04bd10d7df1"
+   },
+   "made": "2026-12-07T16:50:06+00:00",
+   "output": "sha256:4c9013736f3a3c59b2d4719332edbdd87c83bd340dcb28f92d4210ca1e8485cc",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0005": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:41+00:00",
+   "output": "sha256:4d3103acade143c3b9afce5811f4eb949ed3f1d3b6101ded50229866f5113930",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:4d3103acade143c3b9afce5811f4eb949ed3f1d3b6101ded50229866f5113930"
+   },
+   "made": "2026-12-07T14:05:41+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:4d3103acade143c3b9afce5811f4eb949ed3f1d3b6101ded50229866f5113930"
+   },
+   "made": "2026-12-07T14:05:44+00:00",
+   "output": "sha256:c99da654bcad99e7d49b41bd14eb4ff781bd20b3081779cbc4fa50b0739953fe",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0005#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:4d3103acade143c3b9afce5811f4eb949ed3f1d3b6101ded50229866f5113930"
+   },
+   "made": "2026-12-07T16:54:28+00:00",
+   "output": "sha256:5ab624cac7b86e2c443b30c8331ca12402488367528188b351aeeb6a253f54bf",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0005#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:4d3103acade143c3b9afce5811f4eb949ed3f1d3b6101ded50229866f5113930"
+   },
+   "made": "2026-12-07T16:52:22+00:00",
+   "output": "sha256:b513e5b39638274e8f5205539e3bfabe7a2261bebf725a682850ff868ff1622b",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0005#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:4d3103acade143c3b9afce5811f4eb949ed3f1d3b6101ded50229866f5113930"
+   },
+   "made": "2026-12-07T16:50:10+00:00",
+   "output": "sha256:562e7e39fe4326b7fe75937d92b1fef2fb95bb337cab89a79da62133bc38f70e",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0006": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:44+00:00",
+   "output": "sha256:3d1dd30e386d5d21d4b19b62cc87a71ce497fabdfa0390349c3f49d9cc65d5f7",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:3d1dd30e386d5d21d4b19b62cc87a71ce497fabdfa0390349c3f49d9cc65d5f7"
+   },
+   "made": "2026-12-07T14:05:44+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:3d1dd30e386d5d21d4b19b62cc87a71ce497fabdfa0390349c3f49d9cc65d5f7"
+   },
+   "made": "2026-12-07T14:05:46+00:00",
+   "output": "sha256:7d2f642c0bef5c41f258c3900e902be11343bef83cb682bf3ae726eb467b525d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0006#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:3d1dd30e386d5d21d4b19b62cc87a71ce497fabdfa0390349c3f49d9cc65d5f7"
+   },
+   "made": "2026-12-07T16:54:31+00:00",
+   "output": "sha256:e01d7951618b2754f6fb5c3b574dc66255e8ef7ee67d265d9088615ae12e7bb2",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0006#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:3d1dd30e386d5d21d4b19b62cc87a71ce497fabdfa0390349c3f49d9cc65d5f7"
+   },
+   "made": "2026-12-07T16:52:26+00:00",
+   "output": "sha256:27ab188089da049cc73be5f919ec59a256a37c09e0a1fc58f79ecbc8f9c542ab",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0006#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:3d1dd30e386d5d21d4b19b62cc87a71ce497fabdfa0390349c3f49d9cc65d5f7"
+   },
+   "made": "2026-12-07T16:50:13+00:00",
+   "output": "sha256:f8c4bb40f83436dc0c51d7229fae2f3d52ee02add306edd6ba724822889618e3",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0007": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:46+00:00",
+   "output": "sha256:c8c9d8ac694b3c44d543e459639810857187dddd07869b585c8a1c3a117a1da4",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:c8c9d8ac694b3c44d543e459639810857187dddd07869b585c8a1c3a117a1da4"
+   },
+   "made": "2026-12-07T14:05:47+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:c8c9d8ac694b3c44d543e459639810857187dddd07869b585c8a1c3a117a1da4"
+   },
+   "made": "2026-12-07T14:05:50+00:00",
+   "output": "sha256:897720f3955e66bd9a417c663747261cf64072c1528bf66b91df72196b5e40e0",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0007#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:c8c9d8ac694b3c44d543e459639810857187dddd07869b585c8a1c3a117a1da4"
+   },
+   "made": "2026-12-07T16:54:34+00:00",
+   "output": "sha256:3e886ac3632e8c32f493cfef19dca69f9c281f38a032f90ef50c8c6e11bb0c50",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0007#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:c8c9d8ac694b3c44d543e459639810857187dddd07869b585c8a1c3a117a1da4"
+   },
+   "made": "2026-12-07T16:52:29+00:00",
+   "output": "sha256:2717a426470e698e41719833dc47337e08347fde10a79334e0b1e9b0c08016a7",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0007#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:c8c9d8ac694b3c44d543e459639810857187dddd07869b585c8a1c3a117a1da4"
+   },
+   "made": "2026-12-07T16:50:16+00:00",
+   "output": "sha256:1b0c65f4723384106f3fd603c50fddf5fccace5fe8a0eab3e8dd1a8fd3920e2e",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0008": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:50+00:00",
+   "output": "sha256:e0eac6b5ce6945e86ebc47fa455084813bd28e83f549330c0d3d37a859e49650",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:e0eac6b5ce6945e86ebc47fa455084813bd28e83f549330c0d3d37a859e49650"
+   },
+   "made": "2026-12-07T14:05:50+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:e0eac6b5ce6945e86ebc47fa455084813bd28e83f549330c0d3d37a859e49650"
+   },
+   "made": "2026-12-07T14:05:54+00:00",
+   "output": "sha256:6f550d46b34da6e2ef420fd722227bb6f0ea275448147658b77338ca8dbe7e7c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0008#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:e0eac6b5ce6945e86ebc47fa455084813bd28e83f549330c0d3d37a859e49650"
+   },
+   "made": "2026-12-07T16:54:37+00:00",
+   "output": "sha256:9d4615acbdcfb2e71bed0f9f17a81a5b862e1c985f5a1d70c5b172e08993c5e6",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0008#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:e0eac6b5ce6945e86ebc47fa455084813bd28e83f549330c0d3d37a859e49650"
+   },
+   "made": "2026-12-07T16:52:32+00:00",
+   "output": "sha256:3bbef6b3a89f69dde6e775236c561580090fb316cc2ea20074ad1755a1de67b1",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0008#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:e0eac6b5ce6945e86ebc47fa455084813bd28e83f549330c0d3d37a859e49650"
+   },
+   "made": "2026-12-07T16:50:19+00:00",
+   "output": "sha256:3850972d4d6e6c42693bddfac49618fd9be65daf65c837e0b72d1e337d5e133f",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0009": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:54+00:00",
+   "output": "sha256:ab9d77f99a41919490eeee35deeb12a345e43e0010359840c4fb3b21935532bd",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:ab9d77f99a41919490eeee35deeb12a345e43e0010359840c4fb3b21935532bd"
+   },
+   "made": "2026-12-07T14:05:54+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:ab9d77f99a41919490eeee35deeb12a345e43e0010359840c4fb3b21935532bd"
+   },
+   "made": "2026-12-07T14:05:57+00:00",
+   "output": "sha256:94a94c84b9d98be8a02d8d48fa811790ea23e4d6cd2856cad6217f18ec0487e2",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0009#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:ab9d77f99a41919490eeee35deeb12a345e43e0010359840c4fb3b21935532bd"
+   },
+   "made": "2026-12-07T16:54:40+00:00",
+   "output": "sha256:fd9ca34b30fa652defbe07069c721a2e26722eb34c4fd22e67c31d02509f0ad9",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0009#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:ab9d77f99a41919490eeee35deeb12a345e43e0010359840c4fb3b21935532bd"
+   },
+   "made": "2026-12-07T16:52:35+00:00",
+   "output": "sha256:d87b42ff397f1d9e540f7a9a1decb851a8e55eb9ab5a7ac05dae835cbea84fe6",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0009#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:ab9d77f99a41919490eeee35deeb12a345e43e0010359840c4fb3b21935532bd"
+   },
+   "made": "2026-12-07T16:50:21+00:00",
+   "output": "sha256:b6a32740eaf8b79092eb3817e498e49fa191b33473e97e294393841e9243f20e",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0010": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:57+00:00",
+   "output": "sha256:2a15ea3111634382164d797d01126948006e95b4dd7ca857905a0ed189463145",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:2a15ea3111634382164d797d01126948006e95b4dd7ca857905a0ed189463145"
+   },
+   "made": "2026-12-07T14:05:57+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:2a15ea3111634382164d797d01126948006e95b4dd7ca857905a0ed189463145"
+   },
+   "made": "2026-12-07T14:05:59+00:00",
+   "output": "sha256:dfe968f8115c55c79e409d49a3146de625449e93fd387e6fde641b1847f183bc",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0010#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:2a15ea3111634382164d797d01126948006e95b4dd7ca857905a0ed189463145"
+   },
+   "made": "2026-12-07T16:54:44+00:00",
+   "output": "sha256:e25351b0299bd92f6eb71d6e97c637756512ad56c5f48172901eb2f375debb7d",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0010#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:2a15ea3111634382164d797d01126948006e95b4dd7ca857905a0ed189463145"
+   },
+   "made": "2026-12-07T16:52:38+00:00",
+   "output": "sha256:bcc052c76611affedc240e4bcb8c197dc46a5a7c6e93a11489382e5e26a6725e",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0010#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:2a15ea3111634382164d797d01126948006e95b4dd7ca857905a0ed189463145"
+   },
+   "made": "2026-12-07T16:50:25+00:00",
+   "output": "sha256:e4e7adcc8709886b5ce313fdf6a2ba7e718bcb10639b74173277f3baaf3133ab",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0011": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:05:59+00:00",
+   "output": "sha256:43241d5ac04f1cea28b37e5623c416e0e4e95dd0775fde8414b719244544ff21",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:43241d5ac04f1cea28b37e5623c416e0e4e95dd0775fde8414b719244544ff21"
+   },
+   "made": "2026-12-07T14:05:59+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:43241d5ac04f1cea28b37e5623c416e0e4e95dd0775fde8414b719244544ff21"
+   },
+   "made": "2026-12-07T14:06:06+00:00",
+   "output": "sha256:d83d2a5d662d6439949d20762648d7c6417461cdaa402247a6ee8e5be3ff78c3",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0011#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:43241d5ac04f1cea28b37e5623c416e0e4e95dd0775fde8414b719244544ff21"
+   },
+   "made": "2026-12-07T16:54:47+00:00",
+   "output": "sha256:322c202dc9d87821e9313e961e820703e94de47759c111888a056ae24bebcb15",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0011#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:43241d5ac04f1cea28b37e5623c416e0e4e95dd0775fde8414b719244544ff21"
+   },
+   "made": "2026-12-07T16:52:41+00:00",
+   "output": "sha256:5d25cf06a65cd599fdc69635326c68641a4081d418654ed3ba8728006edd615b",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0011#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:43241d5ac04f1cea28b37e5623c416e0e4e95dd0775fde8414b719244544ff21"
+   },
+   "made": "2026-12-07T16:50:28+00:00",
+   "output": "sha256:43dab14bc6195a7ba2b2bc81b4b26ae8a24a3c9bf43cfc8b3e3eb4c6940ba402",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0012": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:06+00:00",
+   "output": "sha256:129f9844f09cad4f874fea2429cac077976f862e995fc61486a999b09298709e",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:129f9844f09cad4f874fea2429cac077976f862e995fc61486a999b09298709e"
+   },
+   "made": "2026-12-07T14:06:06+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:129f9844f09cad4f874fea2429cac077976f862e995fc61486a999b09298709e"
+   },
+   "made": "2026-12-07T14:06:12+00:00",
+   "output": "sha256:8f30547876c34450fe36955c0e8ef290609e2dfde675bd3a6cbeadb2ab2beb9e",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0012#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:129f9844f09cad4f874fea2429cac077976f862e995fc61486a999b09298709e"
+   },
+   "made": "2026-12-07T16:54:50+00:00",
+   "output": "sha256:6b7f880c55243bd49b0e00b65a7de344d0ba39925175631cb2d9aa1a8f36a3b0",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0012#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:129f9844f09cad4f874fea2429cac077976f862e995fc61486a999b09298709e"
+   },
+   "made": "2026-12-07T16:52:44+00:00",
+   "output": "sha256:a2cecd875cf46cc810a2be21624f4b8718e3ecca686df43fe299cb0e5da4b464",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0012#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:129f9844f09cad4f874fea2429cac077976f862e995fc61486a999b09298709e"
+   },
+   "made": "2026-12-07T16:50:30+00:00",
+   "output": "sha256:04c0afb1ff22d7538e01b945c1318bd19b6b5833239149f462834d9551b205e5",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0013": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:12+00:00",
+   "output": "sha256:5981eaa6e733ddfc18caf6071342763c7ce784a3e7ab7439aab897fd6288bf87",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:5981eaa6e733ddfc18caf6071342763c7ce784a3e7ab7439aab897fd6288bf87"
+   },
+   "made": "2026-12-07T14:06:12+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:5981eaa6e733ddfc18caf6071342763c7ce784a3e7ab7439aab897fd6288bf87"
+   },
+   "made": "2026-12-07T14:06:15+00:00",
+   "output": "sha256:68d9a31d81acf6779d6117dcde8c733688abaa300ab867fd1cd4fed4c9b4f77a",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0013#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:5981eaa6e733ddfc18caf6071342763c7ce784a3e7ab7439aab897fd6288bf87"
+   },
+   "made": "2026-12-07T16:54:53+00:00",
+   "output": "sha256:5c0158e14869956c7bae5662331de4c06717d497d87d9a0852a4b87d7060519a",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0013#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:5981eaa6e733ddfc18caf6071342763c7ce784a3e7ab7439aab897fd6288bf87"
+   },
+   "made": "2026-12-07T16:52:48+00:00",
+   "output": "sha256:9e8f34111b1e341f82b0489206f9a2b9c7b489a642c45f5dade9f193749c478f",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0013#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:5981eaa6e733ddfc18caf6071342763c7ce784a3e7ab7439aab897fd6288bf87"
+   },
+   "made": "2026-12-07T16:50:34+00:00",
+   "output": "sha256:c6cd90a25f33356e0beaedf13f9298e5cf12f577ce08d139154e82dfe5c78c39",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0014": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:15+00:00",
+   "output": "sha256:234ee158808441e15493b56cb8760f790bf9e424ab19533a0ef0c787dbf330d8",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:234ee158808441e15493b56cb8760f790bf9e424ab19533a0ef0c787dbf330d8"
+   },
+   "made": "2026-12-07T14:06:15+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:234ee158808441e15493b56cb8760f790bf9e424ab19533a0ef0c787dbf330d8"
+   },
+   "made": "2026-12-07T14:06:17+00:00",
+   "output": "sha256:3a453dce6153d27b8c11a87b9b8777261be99acc5489ad97e9e03c495618f653",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0014#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:234ee158808441e15493b56cb8760f790bf9e424ab19533a0ef0c787dbf330d8"
+   },
+   "made": "2026-12-07T16:54:57+00:00",
+   "output": "sha256:f6b87dd66abbc4172ae339f0edc1556f0c4c57aaab0090760de4e0e2dac4ead3",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0014#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:234ee158808441e15493b56cb8760f790bf9e424ab19533a0ef0c787dbf330d8"
+   },
+   "made": "2026-12-07T16:52:51+00:00",
+   "output": "sha256:92600dd1649c88bba7836c0b6ff390ddbed10dc83836e6110bfe942e635c8d11",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0014#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:234ee158808441e15493b56cb8760f790bf9e424ab19533a0ef0c787dbf330d8"
+   },
+   "made": "2026-12-07T16:50:38+00:00",
+   "output": "sha256:aaa24470f07d2fc21f6a415e12a5860d77cb6e481221fb9ec75044cdee71b0e3",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0015": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:17+00:00",
+   "output": "sha256:85fb04df6fe548af054a0a7ee290f79d414ccb774390bff56c1f436b1b7740e7",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:85fb04df6fe548af054a0a7ee290f79d414ccb774390bff56c1f436b1b7740e7"
+   },
+   "made": "2026-12-07T14:06:17+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:85fb04df6fe548af054a0a7ee290f79d414ccb774390bff56c1f436b1b7740e7"
+   },
+   "made": "2026-12-07T14:06:20+00:00",
+   "output": "sha256:5e76230aa90c6843d148e2a568ce0809711c4d38b4ebc9abe318e058ce0c7122",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0015#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:85fb04df6fe548af054a0a7ee290f79d414ccb774390bff56c1f436b1b7740e7"
+   },
+   "made": "2026-12-07T16:55:00+00:00",
+   "output": "sha256:8a073f46ad52cdacf9fcd79d888854331a9d8923f38c7a33bfbe5636f8dc24ce",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0015#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:85fb04df6fe548af054a0a7ee290f79d414ccb774390bff56c1f436b1b7740e7"
+   },
+   "made": "2026-12-07T16:52:54+00:00",
+   "output": "sha256:ff5c0f17f3ee5be20d09d1e978221db6992d9d72ec780e5d83cb43f77333ea4d",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0015#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:85fb04df6fe548af054a0a7ee290f79d414ccb774390bff56c1f436b1b7740e7"
+   },
+   "made": "2026-12-07T16:50:41+00:00",
+   "output": "sha256:9ad47503f79587c74091891cf462af4046ddc1972b15d02b86e5f5b948e03ba5",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0016": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:20+00:00",
+   "output": "sha256:c589ba3a33343da9ce970d9052ec4de5841bf143d3e83647d3a8e3e271d3d873",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:c589ba3a33343da9ce970d9052ec4de5841bf143d3e83647d3a8e3e271d3d873"
+   },
+   "made": "2026-12-07T14:06:20+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:c589ba3a33343da9ce970d9052ec4de5841bf143d3e83647d3a8e3e271d3d873"
+   },
+   "made": "2026-12-07T14:06:24+00:00",
+   "output": "sha256:10ea44b96446a8cdef984bf535405408fb75b58ca7e0ca49f4295619cf54b804",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0016#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:c589ba3a33343da9ce970d9052ec4de5841bf143d3e83647d3a8e3e271d3d873"
+   },
+   "made": "2026-12-07T16:55:03+00:00",
+   "output": "sha256:c7502bcee8fc3d542f22f2162dd3d02dadca782a6c6057cbbceaad848151af04",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0016#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:c589ba3a33343da9ce970d9052ec4de5841bf143d3e83647d3a8e3e271d3d873"
+   },
+   "made": "2026-12-07T16:52:57+00:00",
+   "output": "sha256:dd3cd3697f13ab4188003db349affaa2706897ee201d0eec459b930112dbc648",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0016#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:c589ba3a33343da9ce970d9052ec4de5841bf143d3e83647d3a8e3e271d3d873"
+   },
+   "made": "2026-12-07T16:50:44+00:00",
+   "output": "sha256:55cdf8459d585e6d2becdc5e7f9b94e890b50dee41447e92934ab53d257c722b",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0017": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:24+00:00",
+   "output": "sha256:230750ec716d670f3f4e4526297b4718027b2f11b70212af487e514b66c2acd2",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:230750ec716d670f3f4e4526297b4718027b2f11b70212af487e514b66c2acd2"
+   },
+   "made": "2026-12-07T14:06:24+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:230750ec716d670f3f4e4526297b4718027b2f11b70212af487e514b66c2acd2"
+   },
+   "made": "2026-12-07T14:06:27+00:00",
+   "output": "sha256:64f80133beefe33cb89ea97ed2097a5c609924593e342a7eac980f36c934e424",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0017#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:230750ec716d670f3f4e4526297b4718027b2f11b70212af487e514b66c2acd2"
+   },
+   "made": "2026-12-07T16:55:07+00:00",
+   "output": "sha256:f21e2e79114b7e24932eec172161d89b1521280e07343560347703481092b17d",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0017#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:230750ec716d670f3f4e4526297b4718027b2f11b70212af487e514b66c2acd2"
+   },
+   "made": "2026-12-07T16:53:01+00:00",
+   "output": "sha256:fa7eb0d251acc0ad4ee87a166ee62bb8c4064e5229e1ad2f598f6e3fefc99497",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0017#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:230750ec716d670f3f4e4526297b4718027b2f11b70212af487e514b66c2acd2"
+   },
+   "made": "2026-12-07T16:50:47+00:00",
+   "output": "sha256:526de857e5963515617587630e06389b84f49292b5cbc79e9737683022781e6d",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0018": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:27+00:00",
+   "output": "sha256:349c6771a812f69c73cc1ba0ef429f9422d44d3bbc014b7c3e58a977cb95a50d",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:349c6771a812f69c73cc1ba0ef429f9422d44d3bbc014b7c3e58a977cb95a50d"
+   },
+   "made": "2026-12-07T14:06:27+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:349c6771a812f69c73cc1ba0ef429f9422d44d3bbc014b7c3e58a977cb95a50d"
+   },
+   "made": "2026-12-07T14:06:29+00:00",
+   "output": "sha256:84e7a406ad900caee109f78802fb43018d0def93bb3eb3a6a8550d456c4c14d6",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0018#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:349c6771a812f69c73cc1ba0ef429f9422d44d3bbc014b7c3e58a977cb95a50d"
+   },
+   "made": "2026-12-07T16:55:10+00:00",
+   "output": "sha256:71fd5f93855198c197eb38419c4a2ef21195c272fb8e07841c62885942870122",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0018#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:349c6771a812f69c73cc1ba0ef429f9422d44d3bbc014b7c3e58a977cb95a50d"
+   },
+   "made": "2026-12-07T16:53:04+00:00",
+   "output": "sha256:1dfda5c0e8f79b73161aaf43ef31b98f18e5dd8a8b80440c14e497d87dc5a758",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0018#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:349c6771a812f69c73cc1ba0ef429f9422d44d3bbc014b7c3e58a977cb95a50d"
+   },
+   "made": "2026-12-07T16:50:50+00:00",
+   "output": "sha256:32985913baa2cdd0e505c81816485a4d545e9f159d5a0cbdc8d47993a7702495",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0019": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:29+00:00",
+   "output": "sha256:19b55d72d080e4c9435f11552ac6698cadb1cd6da815f0837435d4e92c3b7bfc",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:19b55d72d080e4c9435f11552ac6698cadb1cd6da815f0837435d4e92c3b7bfc"
+   },
+   "made": "2026-12-07T14:06:30+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:19b55d72d080e4c9435f11552ac6698cadb1cd6da815f0837435d4e92c3b7bfc"
+   },
+   "made": "2026-12-07T14:06:32+00:00",
+   "output": "sha256:631befff38e78620cc386cea966bbbbe8cf7f669ea0c59618d9d68778444e0ba",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0019#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:19b55d72d080e4c9435f11552ac6698cadb1cd6da815f0837435d4e92c3b7bfc"
+   },
+   "made": "2026-12-07T16:55:13+00:00",
+   "output": "sha256:74b2be29b9995c838c9d802b745534f282a2c70962a7ad54c6b242693baa5ed7",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0019#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:19b55d72d080e4c9435f11552ac6698cadb1cd6da815f0837435d4e92c3b7bfc"
+   },
+   "made": "2026-12-07T16:53:08+00:00",
+   "output": "sha256:779d8afd8516620ebc2d2852ad84b431d997ef0a32dd6c07031cfec76e6a6a3d",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0019#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:19b55d72d080e4c9435f11552ac6698cadb1cd6da815f0837435d4e92c3b7bfc"
+   },
+   "made": "2026-12-07T16:50:54+00:00",
+   "output": "sha256:f277d037a675fd9d763e4e72d97d6f8323a7cad24a0ac0c402b64a6130ff5a88",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0020": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:32+00:00",
+   "output": "sha256:fabd516110a867fb777d103219b11dd00e4125589c513ac6f38a48cac4522524",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:fabd516110a867fb777d103219b11dd00e4125589c513ac6f38a48cac4522524"
+   },
+   "made": "2026-12-07T14:06:32+00:00",
+   "output": "sha256:fde51127de06da812cd5563828cab76c6e5ff7dd122ce24707b3acb07e190667",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:fabd516110a867fb777d103219b11dd00e4125589c513ac6f38a48cac4522524"
+   },
+   "made": "2026-12-07T14:06:33+00:00",
+   "output": "sha256:4e806430a1e8540c94083086362504d0919ca30ad358debe621e00a4fc106902",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0020#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:fabd516110a867fb777d103219b11dd00e4125589c513ac6f38a48cac4522524"
+   },
+   "made": "2026-12-07T16:55:17+00:00",
+   "output": "sha256:36a0c177b8d9ace0fabc84c00bb82d2002e08e44b3c24f86d882ed1c16a2c0d3",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0020#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:fabd516110a867fb777d103219b11dd00e4125589c513ac6f38a48cac4522524"
+   },
+   "made": "2026-12-07T16:53:11+00:00",
+   "output": "sha256:20a1c5b7b0d9f61cd879888479023038e32e9f8b41681dbccc3a536af23a2406",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0020#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:fabd516110a867fb777d103219b11dd00e4125589c513ac6f38a48cac4522524"
+   },
+   "made": "2026-12-07T16:50:57+00:00",
+   "output": "sha256:3e51114774ea784937f2950edba5b7efbce4e92169f8af5a6a6dfd4cbe0676c1",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0021": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:33+00:00",
+   "output": "sha256:231f25d2eda01f91157b3eafb7d0099df69bc02dc86937c9486e173a3712b70c",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:231f25d2eda01f91157b3eafb7d0099df69bc02dc86937c9486e173a3712b70c"
+   },
+   "made": "2026-12-07T14:06:33+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:231f25d2eda01f91157b3eafb7d0099df69bc02dc86937c9486e173a3712b70c"
+   },
+   "made": "2026-12-07T14:06:35+00:00",
+   "output": "sha256:651107898748cbc4d10f97a959908f797696ccea3cd1df00873a30b326705da4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0021#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:231f25d2eda01f91157b3eafb7d0099df69bc02dc86937c9486e173a3712b70c"
+   },
+   "made": "2026-12-07T16:55:20+00:00",
+   "output": "sha256:0708711b2d1f5964b1db6cff44e792f9df0b5c4591202bd79cf5097d82a280f9",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0021#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:231f25d2eda01f91157b3eafb7d0099df69bc02dc86937c9486e173a3712b70c"
+   },
+   "made": "2026-12-07T16:53:14+00:00",
+   "output": "sha256:98b0d92137fde4c81efa94317cfade4440d1044dc06d74a6a841083a76b85d30",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0021#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:231f25d2eda01f91157b3eafb7d0099df69bc02dc86937c9486e173a3712b70c"
+   },
+   "made": "2026-12-07T16:51:00+00:00",
+   "output": "sha256:f5ad42631929cc5a04c4dc4eac4c2bcb8e525e16047d08b08625ddb144e44243",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0022": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:35+00:00",
+   "output": "sha256:7fc6eb40b1c6cab70716e89ce3d8975da957f8c1d49afd249758a9691c8bca40",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:7fc6eb40b1c6cab70716e89ce3d8975da957f8c1d49afd249758a9691c8bca40"
+   },
+   "made": "2026-12-07T14:06:35+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:7fc6eb40b1c6cab70716e89ce3d8975da957f8c1d49afd249758a9691c8bca40"
+   },
+   "made": "2026-12-07T14:06:41+00:00",
+   "output": "sha256:d43b57101c98b03d7bb30a218a2adfe901b73108efaa42813d4fed8120d0a043",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0022#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:7fc6eb40b1c6cab70716e89ce3d8975da957f8c1d49afd249758a9691c8bca40"
+   },
+   "made": "2026-12-07T16:55:23+00:00",
+   "output": "sha256:7a3d8f8707fd66edc8605a1a5270d087df3f771f6c42e07ed7aed92ca2700d4f",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0022#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:7fc6eb40b1c6cab70716e89ce3d8975da957f8c1d49afd249758a9691c8bca40"
+   },
+   "made": "2026-12-07T16:53:17+00:00",
+   "output": "sha256:43c945fce49e130e9deb86b0c9a747370de07c9907493f9fc3172578aeb3433c",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0022#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:7fc6eb40b1c6cab70716e89ce3d8975da957f8c1d49afd249758a9691c8bca40"
+   },
+   "made": "2026-12-07T16:51:03+00:00",
+   "output": "sha256:e4e424c9ebd5c94787bb8c6c3905cc6609bbd70b219a255331485ab43517cc5c",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0023": {
+  "image": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {},
+   "made": "2026-12-07T14:06:41+00:00",
+   "output": "sha256:efe950337251764893d364c5c8f6261752f3791b5aa15c34c8295ecdcce722e3",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:efe950337251764893d364c5c8f6261752f3791b5aa15c34c8295ecdcce722e3"
+   },
+   "made": "2026-12-07T14:06:41+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "image": "sha256:efe950337251764893d364c5c8f6261752f3791b5aa15c34c8295ecdcce722e3"
+   },
+   "made": "2026-12-07T14:06:43+00:00",
+   "output": "sha256:85b9209789fa6baddcbef3fc647027cc6dfe62e0b108e77ce88b0f097382f943",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0023#fit-0bb7cfa6a33c8299": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:d842607fff7aad670cc427cd861384030b3d47454f5219623c8c00c5f218344c",
+    "image": "sha256:efe950337251764893d364c5c8f6261752f3791b5aa15c34c8295ecdcce722e3"
+   },
+   "made": "2026-12-07T16:55:27+00:00",
+   "output": "sha256:064c0fa4dedf5a09e89326c547369160e642b2d10a8b1c16e6ecf8f4e6b7543f",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0023#fit-2934eea349c334f6": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ef9e6a028a62042efd695108dc5a4beacdcbf6a228acb61aee8e9b60f446eb77",
+    "image": "sha256:efe950337251764893d364c5c8f6261752f3791b5aa15c34c8295ecdcce722e3"
+   },
+   "made": "2026-12-07T16:53:21+00:00",
+   "output": "sha256:ca754240f0b2814025c6967eaefb4b990a5a6ef6ce693e84ec61e4f0a3b6eea0",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:collegian-pages-1979-04-20/0023#fit-b5608f5730f96c9c": {
+  "keyfit": {
+   "code": "xword-ocr 0.1.0",
+   "inputs": {
+    "blocks": "sha256:ce4c6a560911dc382c00eeca0cde9ffe030018d017d7e1f2093303caca4e6bda",
+    "image": "sha256:efe950337251764893d364c5c8f6261752f3791b5aa15c34c8295ecdcce722e3"
+   },
+   "made": "2026-12-07T16:51:07+00:00",
+   "output": "sha256:0e81a101863ca9fb288d8ee78e161d679a0fe31be4f8c3f6c0fcfc2fdeeaea25",
+   "settings": {
+    "max_pitch": 60.0,
+    "min_pitch": 12.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-28",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:ac6a2844e2e74ec41e9d693a92810d470423f094144b21639c73144a5c0a9c31"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.4717,
+   "source": "sha256:906e4b40fb60e63f37a003aba9e288a7f3bdb9048167988dec8ef90da735a1c0"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46962,
+   "source": "sha256:502e73adae64a3951841f4422df83df9bc2f2404a8bc21863b5f7af871eb8205"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46552,
+   "source": "sha256:73e833b11dba89eb29ef67cf224f2ee9d68126b58ab80eb8f7dd0970f2dea143"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.46043,
+   "source": "sha256:07e0a30c721e9518e40298583d9030e3338f24509dba31154a7ec8339a09059c"
+  },
+  "s0-L012": {
+   "file": "s0-L012.jpg",
+   "scale": 0.46498,
+   "source": "sha256:0ed1516fd6bf65fbd84206a4d9aba95e7aef86c9c523aeb354dd01532fab5f60"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "PHILADELPHIA FREEDOM",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b4",
+      "b7",
+      "b16",
+      "b21"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 7)",
+    "page": "s0-L006",
+    "where": "page"
+   },
+   "notes": "Across list is b4, b7, b16 and its tail column inside b21; Down list is b21. Pointer printed in b21; code missed it. Byline By Mike Shenk. The 'continued' pointer code found on this page is not about the puzzle.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 56 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 87 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.656)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L006 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L006-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Answers this issue's page 4 crossword (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L006"
+  },
+  {
+   "grid": "s0-L012-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Star border / text columns of the 'Spring Week' ad, not a puzzle.",
+   "checks": [],
+   "page": "s0-L012"
+  },
+  {
+   "grid": "s0-L012-g2",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Left part of the same 'Spring Week' ad as s0-L012-g1.",
+   "checks": [],
+   "page": "s0-L012"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) and its answer grid (p. 7); two false grids in an ad on p. 13.",
+ "counts": {
+  "grids": 4,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1,
+   "advertisement": 2
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1980-04-23-L010",
+ "publication": "collegian",
+ "issue": "1980-04-23",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Crossword",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1980-04-23",
+   "scan": "collegian-pages-1980-04-23",
+   "leaf": 10,
+   "role": "grid",
+   "folio": 11,
+   "area": [
+    2029,
+    289,
+    2262,
+    522
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:bac4666d793a): its quad's bounding box, grid s0-L010-g1 15x15",
+   "grid": "s0-L010-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:e105348d5f819b8567c44e9ca3c0bdd9a09a9559bde9d72c012cc27c7f539a15",
+  "map_json": "sha256:f2339923f4368088354b2b88c4dfcb8d86e86ce2f42e1c6041f8e066f57129c9",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in tomorrow's",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "clues: the map names no clue blocks"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1980-04-23/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:19:49Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

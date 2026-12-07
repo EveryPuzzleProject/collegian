@@ -1,0 +1,118 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-11-10",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:2bbdcfea85a91d395d2d699a06d8309a60553d67fedbc9ff8397e69e3509f1b0",
+  "map.json": "sha256:6aada4eaafc0e4bbfdf1e2eb74c9d88a95572953f3637453ed3ff44e03348a40"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-11-10-L004",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L004-g1",
+   "page": "s0-L004",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 2 of the grid's 60 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 3 numbers read are start squares of the grid (67%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in today's Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b38). b21 holds the left column (Across 1-32, Down 1-29), b30 the lower right Across (50-60), b31 the right Down column (31-53); the top of the right Across column (37-47) falls outside the listed blocks. Pointer is printed under the byline (code did not find it). Answer grid is in this issue's classifieds, s0-L024-g1, headed 'Answers to today's puzzle'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L023-g1",
+   "page": "s0-L023",
+   "scan": "collegian-pages-1978-11-10",
+   "leaf": 23,
+   "folio": 24,
+   "box": [
+    432,
+    1691,
+    661,
+    1914
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers to Yesterday's Puzzle",
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle"
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L024-g1",
+   "page": "s0-L024",
+   "scan": "collegian-pages-1978-11-10",
+   "leaf": 24,
+   "folio": 25,
+   "box": [
+    163,
+    2744,
+    371,
+    2944
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "Answers to today's puzzle",
+   "answers": {
+    "quote": "Answers to today's puzzle",
+    "title": "Crossword",
+    "folio": 5
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L006-g1",
+   "page": "s0-L006",
+   "kind": "advertisement",
+   "notes": "Greek-key border of a 'now open' Mexican restaurant ad; not a grid.",
+   "box": [
+    827,
+    1911,
+    2264,
+    2426
+   ],
+   "rows": 10,
+   "cols": 21
+  }
+ ],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 2,
+  "not_puzzles": 1,
+  "doubts": 0
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-27",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:6545eeb31178eaf6ad57ab4b57dfdbef9eb09e6773274f6780c36822ea2aa4f9"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.48077,
+   "source": "sha256:c376a16c7af99dbf590d32ee325c0fa87cd27080866b83beb2e5262f321a91a9"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.48295,
+   "source": "sha256:e846fe71273ebafd75d4842e5621b4c9f59438743daea53c73ab3729b927b302"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46203,
+   "source": "sha256:2474583597f357bd9e6732a6fdea9a967fa32aa716481538d969cce65ae7b323"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.46702,
+   "source": "sha256:111316990d687d9b945d29fd6580a27eb7a0c602ebcece059896fb5ca0321bd1"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "HORRORS!",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b4",
+      "b5",
+      "b17",
+      "b23",
+      "b25"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 9)",
+    "page": "s0-L008",
+    "where": "page"
+   },
+   "notes": "Across list is b4, b5, b17 and its tail column inside b25; Down list is b23 (header and first lines) and b25. Pointer printed in b25; code missed it. Byline By Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 68 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 83 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.469)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L008 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L008-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Answers this issue's page 4 crossword (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L008"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) and its answer grid (p. 9) in the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

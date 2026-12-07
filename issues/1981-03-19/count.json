@@ -1,0 +1,69 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1981-03-19",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:66ddd099d3d2a975b09809c8b8d1a238925d6ae4587940a1ae20b40cbb85a235",
+  "map.json": "sha256:04321fdfe527d29d560af2d145e0c146bd554f55504feb9a2546d64cb001c53a"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1981-03-19-L006",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L006-g1",
+   "page": "s0-L006",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 13 (right half of the 12-13 spread, top right). The Across and Down lists left of the grid are in no OCR block with clue lines (b53, b55, b60 are small fragments inside them; b59 is the banner). Full pointer line reads 'Answers in tomorrow's Collegian classifieds.'"
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists left of the crossword (page 13) fall in no OCR block with clue lines; only fragments b53, b55, b60 overlap them."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "A filled answer grid headed 'Answers (to yesterday's puzzle)' sits at the top of the first classifieds column on page 10 (left half of the spread, above SERVICES); it is not in the grid list. It answers the 1981-03-18 crossword."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

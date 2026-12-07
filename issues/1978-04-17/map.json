@@ -1,0 +1,112 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-04-17",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:baa81f19da87b6630a651c086346b387dd79a3bdfb96a41cd0f67a429e73abf5"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46715,
+   "source": "sha256:ab01259e00094c0fd7b783f38f4344ed105078a857cfbe202541256d60c03654"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47004,
+   "source": "sha256:7bdb07d0ab52ddb2a45dee1801639fcbb6f8ed9107b425901d92e9860bd5c096"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46674,
+   "source": "sha256:22f79643a4e27a304b8bbe4e85a52990d202e2159d581902397d9032e35c9d2f"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.47421,
+   "source": "sha256:a39735d280b6853a19268d8337de58c101001ac23e4de6232727abf932cbfbe6"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b12",
+      "b14",
+      "b20"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Collegian Classifieds",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b24). b12 holds Across 1-34 and the top of Down; b14 lower left Down; b20 the right Across column and the first lines of the right Down column. The lower right Down lines (from about 30) and Down 5-7 fall outside the listed blocks. The answer grid is in this issue's classifieds, s0-L009-g1, headed 'Puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 37 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.017,
+     "share_valid": 1.0,
+     "says": "1 of the grid's 59 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L009-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 10).",
+   "checks": [],
+   "page": "s0-L009"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 10).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

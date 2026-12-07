@@ -1,0 +1,110 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-04-14",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:f2acde084c351f7379d63e56d058fb267dc5b4b936c09dd8123da269fbab5bb2"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46579,
+   "source": "sha256:079ac63d52222285ca6f8cdbe673b11849975ea61c89dd62192b8506421d36d4"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46688,
+   "source": "sha256:45af8443794fb448f0aed3e05e05bcb7f7d43d40c54d38d1c64ebc7877b0c701"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.45701,
+   "source": "sha256:9b57968c743a61e2eb9a841707cd174752369085f46c79e89a8fda8da57784a2"
+  },
+  "s0-L016": {
+   "file": "s0-L016.jpg",
+   "scale": 0.4745,
+   "source": "sha256:22d9ee538ea4ec3900e6fa3875b97cd28b649516e6882aba83540e192b7893d7"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b23"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b24). The grid box stops one column short: the printed grid is 15 wide, its right-hand column (at the page's right edge) is outside the box, so the finder's 15x14 is cut. The Across and Down lists (left of the grid) are printed in full but OCR found almost no blocks there: only b23, a fragment near the foot of Down. The answer grid is in this issue's classifieds, s0-L016-g1, headed 'Puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 3 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 60 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L016-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 17).",
+   "checks": [],
+   "page": "s0-L016"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 17). The page-4 clue lists are mostly not in any OCR block.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

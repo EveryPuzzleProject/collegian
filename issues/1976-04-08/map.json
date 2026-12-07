@@ -1,0 +1,131 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-08",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:16Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 17830,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:0e7c230c5999cd80ba2d1cf174e14e3ad717d88a30e5b4d7a228a4637a05ec67"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.47114,
+   "source": "sha256:22a33fd6136c6329dad0c055e055757e01b5218a4e5e52fdc2b7e8c94106cc94"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47548,
+   "source": "sha256:84e935adda659b35d9a58f3fdf23a092b3a4fb57289ec889e1dbf54f54296ee3"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46715,
+   "source": "sha256:7b359be51593534001ff63b496f7777238e882e95d831639317fc39d937db824"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.47421,
+   "source": "sha256:38d6084f63a3436b953add6c2339affd48341918cfcec847ad633299af43137e"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.46907,
+   "source": "sha256:3b66b53aeadce0141c1b2d2b28f0ef6f7192892a61bb35fd74c9ea3238e648f3"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.47393,
+   "source": "sha256:5c6cd618affc926fe409cb20feb7562ad7b94589dce49ad7defa6e09ebebb6fa"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "INDIA",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b22",
+      "b23",
+      "b6",
+      "b7",
+      "b14"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers on page 11)",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b22, its last lines under the grid in b23 (some lines between may be in no block); Across list under the grid in b6, b7 (which also covers the 8-Ball Tournament ad below) and b14. The answers pointer is printed small in the Down column; code did not find it. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 60 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 85 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.739)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L010 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L010-g1",
+   "kind": "answer grid",
+   "title": "(answers to page 4 puzzle)",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "INDIA",
+    "folio": 4
+   },
+   "notes": "Answer key to the page 4 crossword in this issue, among the classifieds; 'Compliments of the Penn State Bookstore' under it.",
+   "checks": [],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answer grid on p. 11 of the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

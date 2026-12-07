@@ -1,0 +1,111 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-04-20",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:0e47a6717046fc32acdee9f57e8dbd86c9dbcc61f47fd421c0c3028de49b7194"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46907,
+   "source": "sha256:e9eb6358c631423db9196d94d5709a1e36589e08a2b3db21db8d6a462868be9f"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47919,
+   "source": "sha256:52bdd507169fc1bc476ffc441fcdc3df52780a4c3b4313945cc0ff62a2a1bfee"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46323,
+   "source": "sha256:8f209ab1d4e0ee98b12b6b1fc0108a0c3c63c55a92b68dc22d9d9e650c8a5739"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.47421,
+   "source": "sha256:f28991389c2982e30874b11a731fb0f3338f290b4ce5f57538334aad5e023095"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b21",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Collegian Classifieds",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b33). b21 holds the left column (Across 1-35, Down 1-27), b27 the right column (Across 36 on, Down 30 on). The answer grid is in this issue's classifieds, s0-L011-g1, headed 'Puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 36 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 59 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L011-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 12).",
+   "checks": [],
+   "page": "s0-L011"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 12).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

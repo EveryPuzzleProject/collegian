@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-12",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:92b89fe0ff806b3b2e53bfb2a4b32c9ae0239e124f48d4f765097df86bd1a8b4",
+  "map.json": "sha256:8b1a5100bede74f79fd029145c8cf17ac5859aa6af6dfd8410db1f2c963b091e"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-12-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "It's Magic",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 68 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 83 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.531)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers to puzzle on page 8)",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b17, its last lines under the grid in b18; Across list under the grid in b6, which also runs down over the Broadcast Music exhibit ad. The answers pointer is printed small under the Down list; code did not find it. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L007-g1",
+   "page": "s0-L007",
+   "scan": "collegian-pages-1976-04-12",
+   "leaf": 7,
+   "folio": 8,
+   "box": [
+    251,
+    1257,
+    619,
+    1612
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "(answers to page 4 puzzle)",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "It's Magic",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

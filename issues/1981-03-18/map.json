@@ -1,0 +1,122 @@
+{
+ "format": "issue-map/1",
+ "issue": "1981-03-18",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:19Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 19775,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:c1e363d5ce2e180df9114d63c9901dd49bf8a98b71bf32f5afabb76dc69b66d6"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.66667,
+   "source": "sha256:4d75340197a8b43bc7cfbca6b4e1b7e50bf46ef322b37a6a82d680aa01058bdc"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:38262e1359a0964e23f78104b866a1b29f6fd45ac99ff1cc7a96882cc1a056ba"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:078b7b59e5374ca505a951d44ff683720498a6d22b247643406dcc3db68dcd03"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.66667,
+   "source": "sha256:a2929586d8e305ca19fcdc73559ab6065835cb4d026206beb5abd270c862fe18"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.66667,
+   "source": "sha256:03be0ee2eb3dd4943d1bf3b8a9aae2f78e235a762875c698c4d99b5b2a5bf6b2"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L008-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Monday's Classifieds)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 17 (right half of the 16-17 spread, top right). The finder's box (read as 20x20) runs past the grid's bottom into the decorative border of the contest notice below. The Across and Down lists left of the grid are in no OCR block. The pointer under the byline is faint; read as '(Answers in Monday's Classifieds)'.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L008",
+     "says": "not found in the OCR of s0-L008 (best 0.472)"
+    }
+   ],
+   "page": "s0-L008"
+  },
+  {
+   "grid": "s0-L008-g2",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Part of the decorative crossword-grid border around the Collegian 'Do You Have All the Answers?!?' contest notice (b50), bottom edge.",
+   "checks": [],
+   "page": "s0-L008"
+  },
+  {
+   "grid": "s0-L002-g1",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Grocery price-comparison table in the 'Shopper's helper' article (page 5).",
+   "checks": [],
+   "page": "s0-L002"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L008",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists left of the crossword (page 17) fall in no OCR block."
+  },
+  {
+   "page": "s0-L007",
+   "what": "grid missed",
+   "why": "A filled answer grid headed 'Answers (to Monday's puzzle)' (heading is b44) sits in the classifieds on page 15, right column below HELP WANTED/WANTED TO RENT; it is not in the grid list. It answers Monday's (1981-03-16) crossword."
+  }
+ ],
+ "notes": "One crossword (p. 17), answers promised in Monday's classifieds. The classifieds (p. 15) carry an unlisted answer grid to Monday's (1981-03-16) puzzle.",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "other": 2
+  }
+ }
+}

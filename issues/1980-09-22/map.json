@@ -1,0 +1,76 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-09-22",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16158,
+ "seconds": 17.0,
+ "inputs": {
+  "pages.json": "sha256:a4dd3b9e5762e9355a894855c1af75d54d60b6e8b2e46dd1886e66438e9c09f5"
+ },
+ "shown": {
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.66667,
+   "source": "sha256:1a8abc02cd26601c0cc7f26301cdcc3acaccd4c9ed469812276164f2d57a3030"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.66667,
+   "source": "sha256:7fe16dee762bb7c9b838cb578489224e5cd0901f18597938a5730b968825990a"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:2d3ef234b555126cc3fec2d3ba9cacbfebbbdb0d6eadc20667d1ac434ec1de18"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L004-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 11 (right half of the 10-11 spread). Across and Down lists printed left of the grid; no OCR block covers them (b36 is only the 'Across' heading). Pointer line under the banner not picked up by code; copied as printed.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L004",
+     "says": "not found in the OCR of s0-L004 (best 0.458)"
+    }
+   ],
+   "page": "s0-L004"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L004",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 11) are not captured as OCR blocks; b36 holds only the 'Across' heading."
+  }
+ ],
+ "notes": "The classifieds (where the key to the 09-19 puzzle would be, per its 'Answers in Monday's' line) are not among the pages given.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 1,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

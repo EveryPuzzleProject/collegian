@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-01-27",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:ae6c35889bd3de3919735d9f4cf350d726f1d5b86855926ef4938c99647366b0",
+  "map.json": "sha256:3c034fb7bfb492bc06233246079652622fa63f5c6994056d51bfc30f8bc260d2"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-27-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 1 of the grid's 59 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 2 numbers read are start squares of the grid (50%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.73)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b34). Across 1-21 (top of the first Across column) sits in no listed block; b20 starts mid-column and runs into Down; b22 spans the Down list and also the grid and the Sam Mannino ad. The answer grid is in this issue's classifieds, s0-L013-g1, headed 'puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L013-g1",
+   "page": "s0-L013",
+   "scan": "collegian-pages-1978-01-27",
+   "leaf": 13,
+   "folio": 14,
+   "box": [
+    414,
+    1085,
+    651,
+    1319
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

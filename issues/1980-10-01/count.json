@@ -1,0 +1,89 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-10-01",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:889969caa3ffded261144a88a72343478eee965f10d6148846f1afbf062ba2d8",
+  "map.json": "sha256:797fc3a16d28285c184b37856367637cf4ffff6142a0ebdf066f46470bcc87b5"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-10-01-L008",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L008-g1",
+   "page": "s0-L008",
+   "twins": [],
+   "size": "9x7",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b42, page 17); printed pointer reads 'Answers in tomorrow's Collegian classifieds.' The finder's box (9x7) covers only part of the upper-left of a 15x15 grid. The Across and Down lists are left of the grid in the same box but have no OCR block. No puzzle title printed."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [
+  {
+   "id": "s0-L009-g1",
+   "page": "s0-L009",
+   "kind": "other",
+   "notes": "Grocery price-comparison table (items by store) with the article 'How to carve the most out of your food dollars'; not a puzzle.",
+   "box": [
+    699,
+    185,
+    1187,
+    689
+   ],
+   "rows": 14,
+   "cols": 10
+  }
+ ],
+ "doubts": [
+  {
+   "page": "s0-L008",
+   "what": "grid cut",
+   "why": "g1 is 9x7 but the printed crossword grid is 15x15; the box covers only a part of its upper-left area."
+  },
+  {
+   "page": "s0-L008",
+   "what": "clue list not in blocks",
+   "why": "The Across and Down lists left of the grid have no OCR block at all."
+  },
+  {
+   "page": "s0-L007",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' in the classifieds (right half of the spread, middle, left of block b42); not in the grid list. Key to the 1980-09-30 crossword."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 1,
+  "doubts": 3
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-19",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:f255c9d386f400eb4cb48c619a84bb43c9f3cd95383da1e2a9a5e55121ea3407",
+  "map.json": "sha256:5a3156623548804cff1609f35de08450c7e08eed05a0701e54c8b8b7e9680a4a"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-19-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "The Event",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 91 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 97 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 1 numbers read are start squares of the grid (0%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "answers on page 8",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "b3 spans the whole bordered puzzle box (Down list right of grid, Across list below); b5 is a piece of the second Across column. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L007-g1",
+   "page": "s0-L007",
+   "scan": "collegian-pages-1977-01-19",
+   "leaf": 7,
+   "folio": 8,
+   "box": [
+    1835,
+    1401,
+    2186,
+    1747
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "answers to poge 4 puzzle",
+    "title": "The Event",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L013-g1",
+   "page": "s0-L013",
+   "kind": "advertisement",
+   "notes": "Calculator keypad in a Campus Stereo ad.",
+   "box": [
+    1913,
+    2356,
+    2169,
+    2552
+   ],
+   "rows": 4,
+   "cols": 5
+  }
+ ],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 1,
+  "doubts": 0
+ }
+}

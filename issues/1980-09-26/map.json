@@ -1,0 +1,103 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-09-26",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 13904,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:36249cde40661b49e870acaee142ee2e44513e8f4b8ee1c9538c38c4029f54fa"
+ },
+ "shown": {
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:6a40da3bc6f27d28316753332630c6cf8e819b4fbf93e4e5872bf75531eed862"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:764a4319f69113665a2782cce97da49cc1fd6a478c89f88d2a8cce0c374408ea"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:d97334b712fe762ad7c3a7ae978a1ddb5e02751e8c5b52cdf6906855da28653b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L006-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L006",
+     "blocks": [
+      "b45",
+      "b46"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Monday's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (page 13). The grid finder's box covers only the lower 9 rows of a 15x15 grid; the top 6 rows are above it. Of the Across/Down lists left of the grid, only b46 (one Across line) and b45 (second Across column, OCR garbled) have blocks; the first Across column and both Down columns have none. No puzzle title printed.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L006",
+     "says": "1 of 3 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.023,
+     "share_valid": 1.0,
+     "says": "1 of the grid's 43 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L006",
+     "says": "the quote is in the OCR of s0-L006"
+    }
+   ],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "grid cut",
+   "why": "g1 is 9x15 but the printed grid is 15x15: the finder's box starts about six rows below the grid's top edge (top rows sit just under the 'by Mike Shenk' line)."
+  },
+  {
+   "page": "s0-L006",
+   "what": "clue list not in blocks",
+   "why": "Most of the Across and Down lists left of the grid have no OCR block; b45 and b46 cover only part of the Across list."
+  }
+ ],
+ "notes": "One crossword (p. 13); no answer grid seen on the pages given.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

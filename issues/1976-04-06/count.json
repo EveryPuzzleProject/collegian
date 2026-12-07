@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-06",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:5c9ba6634a88cc4e230910b48971d28a00c5312aa49b90970b05bfef92a7b229",
+  "map.json": "sha256:447b2bfc7da375ee1474cc1c16415466610f4530ea6cc22cf984e72f04675f3c"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-06-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "DIRECTIONS",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 46 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 87 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "answers on page 11",
+    "page": "s0-L010",
+    "where": "page"
+   },
+   "notes": "Down list in b27 (right of grid, running down past it); Across list under the grid in b7, with b6 and b19 as pieces of it found separately. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L010-g1",
+   "page": "s0-L010",
+   "scan": "collegian-pages-1976-04-06",
+   "leaf": 10,
+   "folio": 11,
+   "box": [
+    715,
+    1688,
+    1090,
+    2049
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "(answers to page 4 puzzle)",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "DIRECTIONS",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

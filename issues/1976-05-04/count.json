@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-05-04",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:d6055ca124e4004b5fd993c8078caa0fd27e5e93cc10b046e2d3d3665458d2be",
+  "map.json": "sha256:7f53c6560f04a1bab126be97776cc6390157a5b95c3cb15d529166ab9af64844"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-05-04-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "SHERLOCK HOLMES",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 11 of the grid's 90 clue numbers start OCR lines in the areas named (12%, at least 40%); 11 of the 11 numbers read are start squares of the grid (100%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.5)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers to puzzle on page 8)",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "Across list is b2, b5, b8 and its last column inside b12. Down list starts inside b10 (merged with the news columns), then b11 and b12. Pointer printed beside the title (in b1); code missed it. Byline By Mike Shenk. The 'continued from page 1' pointers in this issue are news stories, not the puzzle."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L007-g1",
+   "page": "s0-L007",
+   "scan": "collegian-pages-1976-05-04",
+   "leaf": 7,
+   "folio": 8,
+   "box": [
+    1888,
+    2257,
+    2250,
+    2610
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

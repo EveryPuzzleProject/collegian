@@ -1,0 +1,118 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-14",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:e944c1b6105a71a56bbb80daa8a559dede0968ae671aa93d2fea2ea67db30899"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46661,
+   "source": "sha256:c3267124fb2b8ec897917d47bfa1d06927d439953cbac2ec2c29693f5f32f6af"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47562,
+   "source": "sha256:f1f978526599fa5b4d2b3abd752f705330c8a4d17562e866e3288923a67fc821"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46811,
+   "source": "sha256:a95be35449677cae2a83a827a07098502aa69e7c2e9c113e019aefceca00b82d"
+  },
+  "s0-L013": {
+   "file": "s0-L013.jpg",
+   "scale": 0.49065,
+   "source": "sha256:1b2d81456c63fbf7cd843f9f0e3bfb71c8a7d5d56be3f424fd8dc57f1a52e47c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "THE ROUND TABLE",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b6",
+      "b15"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 14)",
+    "page": "s0-L013",
+    "where": "page"
+   },
+   "notes": "Across list is b6; the Down list (beside the grid and its tail under the Across list) is inside b15, which the OCR merged with the news columns to its right. Pointer printed under the Down list; code missed it. Byline By Mike Shenk; banner 'Compliments of the Penn State Bookstore'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "2 of 376 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.011,
+     "share_valid": 0.5,
+     "says": "1 of the grid's 91 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 2 numbers read are start squares of the grid (50%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.758)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L013 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L013-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L013"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answer grid in the same issue (p. 14).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-23",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:f324f9b4039ebcfb232c251425bc1a4823af6665c9eb0258fb948109e295c531",
+  "map.json": "sha256:1b125a271c685bf573644864f5cb55628cab3d1c0c1f970eb68a98c5fbcac6bb"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-23-L005",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "GREEK-STYLE",
+   "grid": "s0-L005-g1",
+   "page": "s0-L005",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 53 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 83 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L005 (best 0.455)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers to puzzle on page 19)",
+    "page": "s0-L018",
+    "where": "page"
+   },
+   "notes": "Across list is b2, b5, b6 (merged with the Spring Art and Crafts ad below), b7 and the tail in b12 (with the pointer). Down list beside the grid is b11, but its first ~8 lines and its last line fall outside any block. Byline By Mike Shenk. Puzzle is on page 6 this issue, not page 4."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L018-g1",
+   "page": "s0-L018",
+   "scan": "collegian-pages-1976-04-23",
+   "leaf": 18,
+   "folio": 19,
+   "box": [
+    1295,
+    1712,
+    1668,
+    2077
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L018",
+   "what": "pointer mismatch",
+   "why": "answer grid heading says 'answers to page 4 puzzle' but the issue's crossword is on page 6 (s0-L005); page 4 has no puzzle"
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

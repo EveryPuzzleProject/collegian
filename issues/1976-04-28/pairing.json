@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-28",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-28-L003",
+   "title": "PHILADELPHIA FREEDOM",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-28",
+    "1976-04-29"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-28",
+     "page": "s0-L006",
+     "scan": "collegian-pages-1976-04-28",
+     "source": "scan",
+     "leaf": 6,
+     "folio": 7,
+     "box": [
+      207,
+      2320,
+      577,
+      2677
+     ],
+     "by": "grid finder",
+     "key": "s0-L006-g1",
+     "copy_of": "s0-L006-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:d91aa82f82a09caaeda6f6bf99eb573e6341bec7a44ab330c2907e9b5519cd52"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-28",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-28",
+    "leaf": 6,
+    "page": "s0-L006",
+    "box": [
+     207,
+     2320,
+     577,
+     2677
+    ],
+    "by": "grid finder",
+    "key": "s0-L006-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-28/count.json": "sha256:3b51d623ea1852880edcdbb22c726be3decaa956af9afbfc957b31e0caaddb74",
+  "1976-04-29/count.json": "sha256:d9009e2b94254cccd7c6c5eee0419aa6a2b87edc5efd2eef2456844444b1b2a5",
+  "1976-04-28/pages.json": "sha256:ac6a2844e2e74ec41e9d693a92810d470423f094144b21639c73144a5c0a9c31",
+  "1976-04-29/pages.json": "sha256:6494e5a6c4fa8f574d5a2f69cc0b6591e68e8475f8e291f23668ef970f7b03ad",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

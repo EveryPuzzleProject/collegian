@@ -1,0 +1,172 @@
+{
+ "format": "issue-map/1",
+ "issue": "1981-03-12",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:19Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 19775,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:b63582fc15c3060e4ff07659fb11de74bdc1d0679898eaf509b27257af984e7c"
+ },
+ "shown": {
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.66667,
+   "source": "sha256:fa971d3b36df5d4f102b9fb38f7f782bb9c31fb23b30a499e850740a8f30f5f8"
+  },
+  "s0-L012": {
+   "file": "s0-L012.jpg",
+   "scale": 0.66667,
+   "source": "sha256:79b61140f307c1e6b88883d332a46b48f4dd957fc71dfc00bb1a86d74a5af005"
+  },
+  "s0-L013": {
+   "file": "s0-L013.jpg",
+   "scale": 0.66667,
+   "source": "sha256:b369464628de6f19bc871d8c345c84d77f77a549a195e523dc1d38058180246b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L012-g2",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's Classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 25 (right half of the 24-25 spread, top right). The finder's box covers only the upper-left part of the 15x15 grid (about 10 columns by 11 rows); the rest of the grid lies right of and below it. The Across and Down lists left of the grid are in no OCR block with clue lines; b65 is a fragment of them (no clue lines found). The pointer under the byline is faint; read as 'Answers in tomorrow's Classifieds'. A Collegian 'Crossword Puzzle Contest' notice (b56, same page) refers to this daily puzzle.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L012",
+     "says": "not found in the OCR of s0-L012 (best 0.474)"
+    }
+   ],
+   "page": "s0-L012"
+  },
+  {
+   "grid": "s0-L012-g1",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Mostly the decorative crossword-grid border around the 'Collegian would like to congratulate Sue Schutz' contest notice (b68); its top edge overlaps the bottom rows of the crossword s0-L012-g2.",
+   "checks": [],
+   "page": "s0-L012"
+  },
+  {
+   "grid": "s0-L012-g3",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Table of textbook and supply prices by store in the 'Books and supplies' article (page 24).",
+   "checks": [],
+   "page": "s0-L012"
+  },
+  {
+   "grid": "s0-L012-g4",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Part of the decorative crossword-grid border around the Sue Schutz contest-winner notice (left side).",
+   "checks": [],
+   "page": "s0-L012"
+  },
+  {
+   "grid": "s0-L012-g5",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Part of the decorative crossword-grid border around the Sue Schutz contest-winner notice (bottom).",
+   "checks": [],
+   "page": "s0-L012"
+  },
+  {
+   "grid": "s0-L012-g6",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Part of the decorative crossword-grid border around the 'Do You Have All the Answers?!?' contest notice (b56, bottom).",
+   "checks": [],
+   "page": "s0-L012"
+  },
+  {
+   "grid": "s0-L012-g7",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Part of the decorative crossword-grid border around the 'Do You Have All the Answers?!?' contest notice (b56, top).",
+   "checks": [],
+   "page": "s0-L012"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L012",
+   "what": "grid partly found",
+   "why": "The page 25 crossword is one 15x15 grid, but s0-L012-g2 covers only its upper-left part (and g1 clips its bottom rows); the full grid box was not found."
+  },
+  {
+   "page": "s0-L012",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists left of the crossword (page 25) fall in no OCR block with clue lines; only fragment b65 overlaps them."
+  }
+ ],
+ "notes": "One crossword (p. 25). The other grids are decorative crossword-pattern borders on two Collegian contest notices and a price table. No answer key to an earlier puzzle seen on pp. 22-27.",
+ "counts": {
+  "grids": 7,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "other": 6
+  }
+ }
+}

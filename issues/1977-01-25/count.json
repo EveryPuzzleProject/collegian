@@ -1,0 +1,82 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:cca952940e21f4f3a123a9a04724c4bc91385a469481ce049cef080db82ecd52",
+  "map.json": "sha256:1155f55f6cf6f940482dbf349b785f4b4c7de773e24d22e1bf90ed62bd4572c6"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-25-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Puns and Anagrams",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 2 of the grid's 71 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "answers on page 7",
+    "page": "s0-L006",
+    "where": "page"
+   },
+   "notes": "Puns-and-anagrams style clues (American, not a British cryptic). b3 spans the bordered puzzle box; b20 is the Down list right of the grid; b8, b9, b13 are pieces of the three Across columns below. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L006-g1",
+   "page": "s0-L006",
+   "scan": "collegian-pages-1977-01-25",
+   "leaf": 6,
+   "folio": 7,
+   "box": [
+    481,
+    2985,
+    830,
+    3334
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Puns and Anagrams",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

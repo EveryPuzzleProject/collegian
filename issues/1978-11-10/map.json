@@ -1,0 +1,149 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-11-10",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14919,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:2bbdcfea85a91d395d2d699a06d8309a60553d67fedbc9ff8397e69e3509f1b0"
+ },
+ "shown": {
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.48368,
+   "source": "sha256:414f6637dcf1d90e26dae44dcbfbc5432e5b79a23a3b5ca9b54f995a7199e032"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.4677,
+   "source": "sha256:99922bb3e3afce143ba42ae5dd7e440a9dd78a8fb56623e703ac4f4381a0703d"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.47761,
+   "source": "sha256:3b8beb733ef896b35e5db058f53f82f854651ae1778f9cd58a0c4432859e79d6"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.46729,
+   "source": "sha256:e4fcd8304902377615fff9058bd4987aa25bfeebb572eee1428b5838f958abe2"
+  },
+  "s0-L023": {
+   "file": "s0-L023.jpg",
+   "scale": 0.47073,
+   "source": "sha256:03211eba3dd4da8b2839f36116564dd7471b3cc8ca905214508f1cd0de8f2183"
+  },
+  "s0-L024": {
+   "file": "s0-L024.jpg",
+   "scale": 0.47198,
+   "source": "sha256:6eb6225452ddc67cb0c346ab8b40183408c3e049db6483de47b4679a405b9d33"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L004-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L004",
+     "blocks": [
+      "b21",
+      "b30",
+      "b31"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in today's Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b38). b21 holds the left column (Across 1-32, Down 1-29), b30 the lower right Across (50-60), b31 the right Down column (31-53); the top of the right Across column (37-47) falls outside the listed blocks. Pointer is printed under the byline (code did not find it). Answer grid is in this issue's classifieds, s0-L024-g1, headed 'Answers to today's puzzle'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L004",
+     "says": "3 of 56 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.033,
+     "share_valid": 0.667,
+     "says": "2 of the grid's 60 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 3 numbers read are start squares of the grid (67%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L004",
+     "says": "the quote is in the OCR of s0-L004"
+    }
+   ],
+   "page": "s0-L004"
+  },
+  {
+   "grid": "s0-L006-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Greek-key border of a 'now open' Mexican restaurant ad; not a grid.",
+   "checks": [],
+   "page": "s0-L006"
+  },
+  {
+   "grid": "s0-L023-g1",
+   "kind": "answer grid",
+   "title": "Answers to Yesterday's Puzzle",
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle"
+   },
+   "notes": "In the classifieds (p. 24); answers the previous issue's crossword (1978-11-09, s0-L004-g1 there, which said answers in tomorrow's classifieds).",
+   "checks": [],
+   "page": "s0-L023"
+  },
+  {
+   "grid": "s0-L024-g1",
+   "kind": "answer grid",
+   "title": "Answers to today's puzzle",
+   "answers": {
+    "quote": "Answers to today's puzzle",
+    "title": "Crossword",
+    "folio": 5
+   },
+   "notes": "Answers to this issue's p. 5 crossword (s0-L004-g1), in the classifieds (p. 25). The finder's box (13x13) misses the top rows and left edge of the printed 15x15 answer grid, which runs above the red box.",
+   "checks": [],
+   "page": "s0-L024"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 5) answered in the same issue (p. 25); the issue also prints the answers to the 11-09 puzzle (p. 24).",
+ "counts": {
+  "grids": 4,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 2,
+   "advertisement": 1
+  }
+ }
+}

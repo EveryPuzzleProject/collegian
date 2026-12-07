@@ -1,0 +1,111 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-04-27",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14919,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:cf21560a7bbe0582dcb4ef41539766015f0ab96d88eb5aa78b2e7bd596a68f72"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46743,
+   "source": "sha256:be96b18f71398df59b7341b7c0768f46cae6021ac3a74fb823bfb0b75261ee3a"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47492,
+   "source": "sha256:854189da1d737d2991ba12db0850ccde3c7f158b88827098fe8285a246057535"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46593,
+   "source": "sha256:50ae75777596785ec07ae13e8ab5935af878b69070410a7c08cd43150f9860de"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.47704,
+   "source": "sha256:e57cc006b2ea28a813220af0253abfbef1fd168a37f50424b54f6a84c29cf5df"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b18",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Collegian Classifieds",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b26). Only fragments are in blocks: b18 (left column, Across 19-38 and Down 1) and b27 (right column, Down 30-34); the rest of both columns (Across 1-17, 39-63, Down 2-29, 37-57) falls outside the listed blocks. Answer grid is in this issue's classifieds, s0-L011-g1, headed 'Puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 11 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 63 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L011-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (Puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds (p. 12).",
+   "checks": [],
+   "page": "s0-L011"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 12).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

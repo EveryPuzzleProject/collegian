@@ -1,0 +1,25 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "collegian",
+ "note": "The Daily Collegian (Penn State), Mike Shenk's crossword 1976-03..1981-05 (blitz formats/issue-folder.md, Rules). One scan an issue: every page, fetched by rules/fetch_pages.py into a page folder outside the repo.",
+ "scans": {"from": "folder", "key": "collegian-pages-{issue}", "folder": "~/Projects/blitz-work/runs/rethink-slice3/collegian-pages"},
+ "issue_list": "rules/issues.tsv",
+ "pid": "{pub}{issue}-L{leaf:03d}",
+ "keys": [
+  {"to": "1978-08-31", "where": ["same issue", "next issue"], "window": 1,
+   "note": "to August 1978 the key ran in the puzzle's own issue (in 1976 on a page the puzzle names, 'Answers to puzzle on p. 15'; from December 1977 in the same day's classifieds)"},
+  {"from": "1978-09-01", "where": ["next issue", "same issue", "later issue"], "window": 2,
+   "note": "from September 1978 the key ran in the next issue's classifieds ('Answers in tomorrow's Collegian classifieds'); a few ran two issues on, over a holiday"}
+ ],
+ "key_pitch": [12, 60],
+ "pattern_fit": "window",
+ "pattern_fit_note": "every page of the issues in the key window: the 1980-81 keys are white on black in the classifieds, with no heading or pointer OCR reads (design/rethink-slice3.md; the owner approved one re-score, 2026-12-07)",
+ "scope": {
+  "crossword": {"in": true, "why": "Shenk's daily crossword"},
+  "diagramless": {"in": true, "why": "collected as diagramless (collection rules): counted, held for shape"},
+  "cryptic": {"in": true, "why": "the daily puzzle, whatever its style"},
+  "variety": {"in": false, "why": "not a crossword"}
+ },
+ "count_issues": [],
+ "map_note": "A student daily newspaper. The crossword (when printed) is one grid with its Across and Down lists on one page, usually page 4 in 1976-78 and two pages from the end in 1979-81, under a 'Crossword' banner, with a line such as 'Answers on p. 15', 'Answers in tomorrow's Collegian classifieds' or 'Puzzle compliments of the Penn State Bookstore'. The answer key to an earlier puzzle is a small filled grid, often in the classifieds near the end of the paper, sometimes printed white on black with no visible grid lines, headed 'Answers to yesterday's puzzle' or similar. Other grids are mostly advertisements, tables and charts."
+}

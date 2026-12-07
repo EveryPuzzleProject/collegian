@@ -1,0 +1,182 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1979-04-11",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-11-L016",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1979-04-11",
+    "1979-04-12",
+    "1979-04-13"
+   ],
+   "candidates": [
+    {
+     "issue": "1979-04-12",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1979-04-12",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      134,
+      2418,
+      370,
+      2659
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 6,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 6,
+      "record": "sha256:ea9785ba8d182d3b87582876e8b7f1acd92336216028c2fc1c3226f037affe29"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      6
+     ]
+    },
+    {
+     "issue": "1979-04-11",
+     "page": "s0-L014",
+     "scan": "collegian-pages-1979-04-11",
+     "source": "scan",
+     "leaf": 14,
+     "folio": 15,
+     "box": [
+      427,
+      2336,
+      665,
+      2575
+     ],
+     "by": "grid finder",
+     "key": "s0-L014-g1",
+     "copy_of": "s0-L014-g1",
+     "window_at": null,
+     "mismatches": 8,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "relation": "same issue",
+     "era": 1,
+     "distance": 0,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      1,
+      0,
+      1,
+      1,
+      8
+     ]
+    },
+    {
+     "issue": "1979-04-13",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1979-04-13",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      1483,
+      2432,
+      1720,
+      2665
+     ],
+     "by": "grid finder",
+     "key": "s0-L009-g1",
+     "copy_of": "s0-L009-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:6e9aae0be1568d64ae2fcdcdb28ffd00b04b1c6a076296a0b2efb89ec02049bb"
+     },
+     "relation": "later issue",
+     "era": 2,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      2,
+      2,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1979-04-12",
+    "source": "scan",
+    "scan": "collegian-pages-1979-04-12",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     134,
+     2418,
+     370,
+     2659
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 6,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1979-04-11/count.json": "sha256:65f8fd1c3e9d9eca7bdeb8692546d9f28a4b043088bf361b49dc0277e76d39d2",
+  "1979-04-12/count.json": "sha256:c51a1abc49b9b2c0b386288e33cb7e7471c9f5137a653ac66a565696932817cb",
+  "1979-04-13/count.json": "sha256:22100f463c1a1b74c93bf8481656b989259301d7b377d2658ed41686e8347cba",
+  "1979-04-11/pages.json": "sha256:eb0f13adb738433495648f845b90735b14d20598ce59d57866d30fc534646d76",
+  "1979-04-12/pages.json": "sha256:959d0f69c9f1d62414a7678648e869ed9b513ef9ab314907113fa8d49a9258ab",
+  "1979-04-13/pages.json": "sha256:0010d42143d0c401ecb4bdec05b98744264ce0bbd3d4e465556be277bc5afe6a",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

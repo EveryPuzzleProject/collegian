@@ -1,0 +1,85 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-10-02",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:35ea3f865bafb01ac0deedbd05589e337f36c7298f35fa0e174c80c78cb786a2",
+  "map.json": "sha256:6b24c0bf252fb3f80446d126b0e0ffde015469cb4b59555769ebc9419828ee57"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-10-02-L006",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L006-g1",
+   "page": "s0-L006",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L006 (best 0.5)",
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b29, page 13); the pointer line is printed just below b29 and is not in any block. The Across and Down lists are left of the grid in the same box but have no OCR block. No puzzle title printed."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [
+  {
+   "id": "s0-L006-g2",
+   "page": "s0-L006",
+   "kind": "advertisement",
+   "notes": "Keypad of a calculator drawn in the Campus Stereo advertisement.",
+   "box": [
+    1963,
+    1506,
+    2027,
+    1579
+   ],
+   "rows": 6,
+   "cols": 4
+  }
+ ],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue list not in blocks",
+   "why": "The Across and Down lists left of grid g1 have no OCR block at all."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' at the bottom of the classifieds (right half of the spread, lower right, left of block b53); not in the grid list. Key to the 1980-10-01 crossword."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 1,
+  "doubts": 2
+ }
+}

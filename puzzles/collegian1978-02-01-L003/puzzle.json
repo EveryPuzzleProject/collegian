@@ -1,0 +1,91 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1978-02-01-L003",
+ "publication": "collegian",
+ "issue": "1978-02-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Crossword",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1978-02-01",
+   "scan": "collegian-pages-1978-02-01",
+   "leaf": 3,
+   "role": "grid",
+   "folio": 4,
+   "area": [
+    1788,
+    332,
+    2259,
+    803
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:933f9dfc597b): its quad's bounding box, grid s0-L003-g1 15x15",
+   "grid": "s0-L003-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:collegian-pages-1978-02-01",
+   "scan": "collegian-pages-1978-02-01",
+   "leaf": 3,
+   "role": "clues",
+   "folio": 4,
+   "area": [
+    1241,
+    215,
+    2129,
+    1613
+   ],
+   "area_from": "OCR text blocks b15, b17, b19, b16, b18, b20, b21 of s0-L003 (issue-pages/2)",
+   "blocks": [
+    "b15",
+    "b17",
+    "b19",
+    "b16",
+    "b18",
+    "b20",
+    "b21"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:e8cac55953c7425dde6ca671dc8a36d1f5d5fb7e94dd18605b92667aab1b9383",
+  "map_json": "sha256:8bc2faeb17e8f56a7718516fee7435f75fb3047855e2d05ad1c0e730d0fabfd6",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "(Answers in Collegian Classifieds)",
+   "page": "",
+   "where": "page"
+  },
+  "doubts": [
+   "clues-text: 1 of 63 OCR lines start with a clue number; an ACROSS/DOWN heading",
+   "numbers-fit: 1 of the grid's 58 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)",
+   "solution-quote: not found in the OCR of s0-L003 (best 0.568)"
+  ]
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:04:07Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 1 of 63 OCR lines start with a clue number; an ACROSS/DOWN heading; numbers-fit: 1 of the grid's 58 clue numbers start OCR lines in the areas named (2%); solution-quote: not found in the OCR of s0-L003 (best 0.568)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:53:24Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 1 of 63 OCR lines start with a clue number; an ACROSS/DOWN heading; numbers-fit: 1 of the grid's 58 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%); solution-quote: not found in the OCR of s0-L003 (best 0.568)); 2 page(s)"
+  }
+ ]
+}

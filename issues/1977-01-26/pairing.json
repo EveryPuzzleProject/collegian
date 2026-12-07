@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-26",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-26-L003",
+   "title": "14 Karat",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-26",
+    "1977-01-27"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-26",
+     "page": "s0-L011",
+     "scan": "collegian-pages-1977-01-26",
+     "source": "scan",
+     "leaf": 11,
+     "folio": 12,
+     "box": [
+      1013,
+      1745,
+      1364,
+      2092
+     ],
+     "by": "grid finder",
+     "key": "s0-L011-g1",
+     "copy_of": "s0-L011-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "14 Karat",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:f16c4e3e1c6e5f93047d6b59b59316ed969fbe03bf9ff8f9b4958449ef7ed60c"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-26",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-26",
+    "leaf": 11,
+    "page": "s0-L011",
+    "box": [
+     1013,
+     1745,
+     1364,
+     2092
+    ],
+    "by": "grid finder",
+    "key": "s0-L011-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-26/count.json": "sha256:d70933feab14dcf758daf239f3a668d42c7303836b91233f83aa57cd36c94c82",
+  "1977-01-27/count.json": "sha256:d682ebb62de7db147b32974ed43b00dc157661d3a304065d9e348ec525a96c89",
+  "1977-01-26/pages.json": "sha256:6150005e8c9d97417b4b2caab3102272a588c783eac1137c5f38d86a24c440c0",
+  "1977-01-27/pages.json": "sha256:f84d125a93f78b1722ffe9823e3257603e72dd94d454b872b9aa56f507d8a779",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

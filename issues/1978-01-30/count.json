@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-01-30",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:37ea9368bf46a5cf1838f377077f2e448f13a836cce72528d9d75d076f9f0a73",
+  "map.json": "sha256:18d1ef99ad81d7ecdf11631e4e3b63dfc828a2614158ffce444e351ab67257ce"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-30-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 32 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 55 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.432)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b21). The clue blocks cover the lists only in part: Across 5-19, Down 6-12 and the last lines of the right-hand columns sit in no listed block; b16 runs from Across into Down. The answer grid is in this issue's classifieds, s0-L006-g1, headed 'puzzle on page 4'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L006-g1",
+   "page": "s0-L006",
+   "scan": "collegian-pages-1978-01-30",
+   "leaf": 6,
+   "folio": 7,
+   "box": [
+    153,
+    2665,
+    385,
+    2898
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

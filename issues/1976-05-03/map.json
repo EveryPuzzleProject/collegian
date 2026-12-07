@@ -1,0 +1,121 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-05-03",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:4187f525e32445882014ecffd9e068c92f85f2ed5a67a39c4ea2c189cd2ac25d"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.47239,
+   "source": "sha256:7564e9806155fcc9f08200cbffd59b1be588bd596215272385cad58a32670db4"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.48236,
+   "source": "sha256:aceb8a26ad6eeabf9534c16aaf40852115da8a4651dfcb038884f74e404bc81f"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46471,
+   "source": "sha256:ffeae26e3e32ab8a5da5faf06f9c40019f8cb44a428ed5f8791c14673dd703b0"
+  },
+  "s0-L014": {
+   "file": "s0-L014.jpg",
+   "scale": 0.46123,
+   "source": "sha256:7b9bed5228d7a334637523c24a935bf81cb15a76f17f5475ba5c10adeb281b4f"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "TIME PIECES",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b4",
+      "b10",
+      "b16",
+      "b19",
+      "b22"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 15)",
+    "page": "s0-L014",
+    "where": "page"
+   },
+   "notes": "Across list is b4, b10 (most of column 2 is in no block), b16, and its last column inside b19 (merged with the news columns). Down list is b22 (with the pointer). Pointer printed; code missed it. Byline By Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 264 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.011,
+     "share_valid": 1.0,
+     "says": "1 of the grid's 87 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.455)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L014 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L014-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Answers this issue's page 4 crossword (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L014"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) and its answer grid (p. 15).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1977-01-20",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-20-L003",
+   "title": "Electrical",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1977-01-20",
+    "1977-01-21"
+   ],
+   "candidates": [
+    {
+     "issue": "1977-01-20",
+     "page": "s0-L007",
+     "scan": "collegian-pages-1977-01-20",
+     "source": "scan",
+     "leaf": 7,
+     "folio": 8,
+     "box": [
+      1842,
+      1550,
+      2196,
+      1904
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:dbebbf8c416a",
+     "mismatches": 0,
+     "lettered": 0.987,
+     "title": "",
+     "answers": {},
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1977-01-20",
+    "source": "scan",
+    "scan": "collegian-pages-1977-01-20",
+    "leaf": 7,
+    "page": "s0-L007",
+    "box": [
+     1842,
+     1550,
+     2196,
+     1904
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:dbebbf8c416a",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1977-01-20/count.json": "sha256:86b4e56bb410bcfb53441fde496021858e48560fb2ce30cadf2453f79d01b937",
+  "1977-01-21/count.json": "sha256:b8c649eed4d8ab999a069c69fae92b7a3baee4a8b73479976ddbc2049c10aacf",
+  "1977-01-20/pages.json": "sha256:6eb795d6f01adb68f1ee17cca8ab7db249c323fc0d076f49c52b981ab3370964",
+  "1977-01-21/pages.json": "sha256:1edb4566e29b936bd69be435d2831583d2628b13ea6d0710132bddffc1544d04",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

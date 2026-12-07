@@ -1,0 +1,80 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1981-03-16",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:2a45066020fda8c9acecec38b6167187c9a85a0faef00e43d9c3e3929fcc817f",
+  "map.json": "sha256:830a522fdbe65efb5e7d12950b6cb63c2fb42b0e9bcdca93362877a6e3297017"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1981-03-16-L010",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L010-g1",
+   "page": "s0-L010",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L010 (best 0.447)",
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's Classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 21 (right half of the 20-21 spread, top right). The Across and Down lists left of the grid are in no OCR block with clue lines (b43 is a small fragment; b41 is the banner). The pointer under the byline is faint; read as 'Answers in tomorrow's Classifieds'."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [
+  {
+   "id": "s0-L010-g2",
+   "page": "s0-L010",
+   "kind": "other",
+   "notes": "Part of the decorative crossword-grid border around the Collegian 'Do You Have All the Answers?!?' contest notice (b37), bottom edge.",
+   "box": [
+    1909,
+    1330,
+    2064,
+    1377
+   ],
+   "rows": 3,
+   "cols": 10
+  }
+ ],
+ "doubts": [
+  {
+   "page": "s0-L010",
+   "what": "clue blocks missing",
+   "why": "The Across and Down lists left of the crossword (page 21) fall in no OCR block with clue lines; only fragment b43 overlaps them."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 1,
+  "doubts": 1
+ }
+}

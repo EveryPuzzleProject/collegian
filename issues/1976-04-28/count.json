@@ -1,0 +1,113 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-28",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:ac6a2844e2e74ec41e9d693a92810d470423f094144b21639c73144a5c0a9c31",
+  "map.json": "sha256:a344efe3c87a0f2730e3e9fcf35dcb7e095d83baff59caf7c5c43be81c7a5687"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-28-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "PHILADELPHIA FREEDOM",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 56 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 87 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.656)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers to puzzle on page 7)",
+    "page": "s0-L006",
+    "where": "page"
+   },
+   "notes": "Across list is b4, b7, b16 and its tail column inside b21; Down list is b21. Pointer printed in b21; code missed it. Byline By Mike Shenk. The 'continued' pointer code found on this page is not about the puzzle."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L006-g1",
+   "page": "s0-L006",
+   "scan": "collegian-pages-1976-04-28",
+   "leaf": 6,
+   "folio": 7,
+   "box": [
+    207,
+    2320,
+    577,
+    2677
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L012-g1",
+   "page": "s0-L012",
+   "kind": "advertisement",
+   "notes": "Star border / text columns of the 'Spring Week' ad, not a puzzle.",
+   "box": [
+    892,
+    2725,
+    1192,
+    3309
+   ],
+   "rows": 20,
+   "cols": 10
+  },
+  {
+   "id": "s0-L012-g2",
+   "page": "s0-L012",
+   "kind": "advertisement",
+   "notes": "Left part of the same 'Spring Week' ad as s0-L012-g1.",
+   "box": [
+    140,
+    2744,
+    447,
+    3320
+   ],
+   "rows": 20,
+   "cols": 10
+  }
+ ],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 2,
+  "doubts": 0
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-04-14",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:92cc21774ac1507f5d2138c48eb16b029d5c87a96d53652cf1bb7f55e66d9c3d",
+  "map.json": "sha256:b23162c236450c117a030bf32cfdac0d4dfb41840d332f06e85d6d6a1386f0f4"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-04-14-L006",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L006-g1",
+   "page": "s0-L006",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in Monday's Collegian classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. The Across and Down lists are printed left of the grid (p. 13, top right of the spread), but OCR made no block over them, so no clue blocks can be named. The pointer says Monday although this is a Monday issue (presumably the next Monday)."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue lists not in OCR blocks",
+   "why": "Across and Down lists left of grid s0-L006-g1 are clearly printed, but no OCR block covers them; the text step will find no clues."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' in the classifieds on the right-hand page of the spread (p. 11), bottom right, beside the Sutton Court Apartments ad; not in the grid list. It is the key to the previous (Friday 1980-04-11) crossword."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

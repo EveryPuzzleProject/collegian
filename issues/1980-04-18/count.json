@@ -1,0 +1,69 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-04-18",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:5389d207fda2fb87db3c7a468008b0d38807d30f02842fe28c99a5be235d4553",
+  "map.json": "sha256:c38aba100a2f3e5673321efa7633a6735624373c0e554b06da4bfa71327adc4b"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-04-18-L005",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Crossword",
+   "grid": "s0-L005-g1",
+   "page": "s0-L005",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in Monday's Collegian classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 11 (right half of the 10-11 spread). Across and Down lists printed left of the grid; no OCR block covers them (b50 is the byline only)."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L005",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 11) are not captured as any OCR block."
+  },
+  {
+   "page": "s0-L004",
+   "what": "grid missed",
+   "why": "A small filled answer grid in an 'Answers' box in the classifieds on printed page 9 (right half, upper right, about x 1865-1995, y 780-890 in page coordinates), presumably the key to the 04-17 puzzle; not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

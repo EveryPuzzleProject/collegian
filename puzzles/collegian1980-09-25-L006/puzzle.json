@@ -1,0 +1,101 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1980-09-25-L006",
+ "publication": "collegian",
+ "issue": "1980-09-25",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1980-09-25",
+   "scan": "collegian-pages-1980-09-25",
+   "leaf": 6,
+   "role": "grid",
+   "folio": 7,
+   "area": [
+    1996,
+    275,
+    2225,
+    503
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:ed050852d538): its quad's bounding box, grid s0-L006-g1 15x15",
+   "grid": "s0-L006-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:collegian-pages-1980-09-25",
+   "scan": "collegian-pages-1980-09-25",
+   "leaf": 6,
+   "role": "clues",
+   "folio": 7,
+   "area": [
+    1749,
+    345,
+    1852,
+    401
+   ],
+   "area_from": "OCR text blocks b24 of s0-L006 (issue-pages/2)",
+   "blocks": [
+    "b24"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:2f343ce62cbd2ffc9b8059f47a49594d0e436f030a2982148b5776eddb2e28cd",
+  "map_json": "sha256:e71d8581d1d05c78a8d7869830f91e100158bace4478fe2c1db8052a62ea35b3",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in tomorrows",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "clues-text: 0 of 2 OCR lines start with a clue number",
+   "numbers-fit: 0 of the grid's 61 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1980-09-25/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:20:58Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 0 of 2 OCR lines start with a clue number; numbers-fit: 0 of the grid's 61 clue numbers start OCR lines in the areas named (0%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:54Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 0 of 2 OCR lines start with a clue number; numbers-fit: 0 of the grid's 61 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

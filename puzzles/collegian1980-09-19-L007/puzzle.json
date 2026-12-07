@@ -1,0 +1,82 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1980-09-19-L007",
+ "publication": "collegian",
+ "issue": "1980-09-19",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 9
+ },
+ "title_printed": "Crossword",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1980-09-19",
+   "scan": "collegian-pages-1980-09-19",
+   "leaf": 7,
+   "role": "grid",
+   "folio": 8,
+   "area": [
+    2016,
+    361,
+    2248,
+    499
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:218eaf3dde7c): its quad's bounding box, grid s0-L007-g1 9x15",
+   "grid": "s0-L007-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:e0e84aa3340a963bed1e8627bcca63998bcc932716124c93451216f133f44888",
+  "map_json": "sha256:88e2fecf7507e01e6c0524a37fc1e90f38ec1ca6bcffaaf28d8097e3ec98d17e",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in Monday's Collegian classifieds",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "clues: the map names no clue blocks"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1980-09-19/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:19:49Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

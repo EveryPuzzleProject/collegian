@@ -1,0 +1,76 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-09-24",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 13904,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:50b200d181d2f01cbfb634d7ffbf1378e121571c78a7ddde7f3b496a572bc027"
+ },
+ "shown": {
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:fdcfbae8e640ae566350f624ab47ed436b7edd62294cc9f9ab652403460b5c12"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:15f772a85737b2f988891b6b39a2cd47ea423ad94fd7e7e9e4046c1dcc3f296f"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.66667,
+   "source": "sha256:b7bfaa873bde213464a07ec0823e9919a6ce4f582b7d511d7785e4720a378510"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L007-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b37, page 15). The Across and Down lists are printed left of the grid in the same box, but OCR found no text block there, so no clue blocks can be named. Circled squares spell a quotation; no puzzle title printed.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L007",
+     "says": "not found in the OCR of s0-L007 (best 0.75)"
+    }
+   ],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L007",
+   "what": "clue list not in blocks",
+   "why": "Across and Down lists are printed left of grid g1 inside the crossword box (between the Peanuts strip and the grid), but no OCR block covers them."
+  }
+ ],
+ "notes": "One crossword (p. 15). No answer grid on the pages given.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 1,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

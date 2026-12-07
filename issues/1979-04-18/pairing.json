@@ -1,0 +1,168 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1979-04-18",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-18-L014",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1979-04-18",
+    "1979-04-19",
+    "1979-04-20"
+   ],
+   "candidates": [
+    {
+     "issue": "1979-04-19",
+     "page": "s0-L013",
+     "scan": "collegian-pages-1979-04-19",
+     "source": "scan",
+     "leaf": 13,
+     "folio": 14,
+     "box": [
+      1463,
+      397,
+      1700,
+      634
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:9cd9466b5273",
+     "mismatches": 0,
+     "lettered": 1.0,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "issue": "1979-04-19",
+     "page": "s0-L014",
+     "scan": "collegian-pages-1979-04-19",
+     "source": "scan",
+     "leaf": 14,
+     "folio": 15,
+     "box": [
+      1803,
+      351,
+      2266,
+      814
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:71101cd6c1e8",
+     "mismatches": 11,
+     "lettered": 0.598,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      11
+     ]
+    },
+    {
+     "issue": "1979-04-18",
+     "page": "s0-L012",
+     "scan": "collegian-pages-1979-04-18",
+     "source": "scan",
+     "leaf": 12,
+     "folio": 13,
+     "box": [
+      944,
+      1929,
+      1182,
+      2169
+     ],
+     "by": "grid finder",
+     "key": "s0-L012-g1",
+     "copy_of": "s0-L012-g1",
+     "window_at": null,
+     "mismatches": 2,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 2,
+      "record": "sha256:0448f65411a3c9186c32b1b030c8e3c7cad3466db17fe1faf9a48951643d9f3a"
+     },
+     "relation": "same issue",
+     "era": 1,
+     "distance": 0,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      1,
+      0,
+      1,
+      1,
+      2
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1979-04-19",
+    "source": "scan",
+    "scan": "collegian-pages-1979-04-19",
+    "leaf": 13,
+    "page": "s0-L013",
+    "box": [
+     1463,
+     397,
+     1700,
+     634
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:9cd9466b5273",
+    "mismatches": 0,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1979-04-18/count.json": "sha256:fc812b0ac205f226ca8dac649eb73694cd15f90e222d26eb4664b0aa5d03561f",
+  "1979-04-19/count.json": "sha256:07ed66225ba364ebb6a4fdc5206e83abbd54f521f99c9e8b4a831efd5be1f1a8",
+  "1979-04-20/count.json": "sha256:faed3a43df145f0c09ed7594efe5d2ed15572bf55e19b900f957a3a8df77af6d",
+  "1979-04-18/pages.json": "sha256:1b67c374bd6975ac12de6f2b0b8ec082914e458cc4332cf3458869da7dc8b687",
+  "1979-04-19/pages.json": "sha256:d5b982e4771b473eb4ebb6a8bff7322ab68f36236c45e29de354ad47c925d907",
+  "1979-04-20/pages.json": "sha256:ac054ee06a0cf70ac4d50a439d10ed84e177843871f469b0def6e8f13aeebc34",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

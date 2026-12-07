@@ -1,0 +1,104 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1979-04-19",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-19-L014",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1979-04-19",
+    "1979-04-20",
+    "1979-04-23"
+   ],
+   "candidates": [
+    {
+     "issue": "1979-04-23",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1979-04-23",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      943,
+      2007,
+      1180,
+      2246
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:5feb1270e641e2be3ef6d8f980243d22a68800d2c0f7e04aa029dc74bf41d8cc"
+     },
+     "relation": "later issue",
+     "era": 2,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      2,
+      2,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1979-04-23",
+    "source": "scan",
+    "scan": "collegian-pages-1979-04-23",
+    "leaf": 10,
+    "page": "s0-L010",
+    "box": [
+     943,
+     2007,
+     1180,
+     2246
+    ],
+    "by": "grid finder",
+    "key": "s0-L010-g1",
+    "mismatches": 0,
+    "relation": "later issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1979-04-19/count.json": "sha256:07ed66225ba364ebb6a4fdc5206e83abbd54f521f99c9e8b4a831efd5be1f1a8",
+  "1979-04-20/count.json": "sha256:faed3a43df145f0c09ed7594efe5d2ed15572bf55e19b900f957a3a8df77af6d",
+  "1979-04-23/count.json": "sha256:d3c6e5f2c83029364bcb3cc84fe9c1e7d482853f1f9f499ed578411488b44e56",
+  "1979-04-19/pages.json": "sha256:d5b982e4771b473eb4ebb6a8bff7322ab68f36236c45e29de354ad47c925d907",
+  "1979-04-20/pages.json": "sha256:ac054ee06a0cf70ac4d50a439d10ed84e177843871f469b0def6e8f13aeebc34",
+  "1979-04-23/pages.json": "sha256:b2462d61e985a9070a433a3bd33c88290eaaa00e637dfe630887cb8d8a15fb2b",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

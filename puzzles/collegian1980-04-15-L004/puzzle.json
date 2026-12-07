@@ -1,0 +1,122 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1980-04-15-L004",
+ "publication": "collegian",
+ "issue": "1980-04-15",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1980-04-15",
+   "scan": "collegian-pages-1980-04-15",
+   "leaf": 4,
+   "role": "grid",
+   "folio": 5,
+   "area": [
+    2024,
+    279,
+    2258,
+    513
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:ae1ade75b0d2): its quad's bounding box, grid s0-L004-g1 15x15",
+   "grid": "s0-L004-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:6d579d8ea995842537f3bf76fe023a344247c69a71c1f961d4c2bc8b4dc2bd54",
+  "map_json": "sha256:184f74d504da0066b1fbee11b6a7f6082f16da53fb9f120b06521174095ccaea",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in tomorrow's",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "clues: the map names no clue blocks"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1980-04-15/pairing.json"
+  },
+  "solution_candidates": [
+   {
+    "issue": "1980-04-16",
+    "scan": "collegian-pages-1980-04-16",
+    "leaf": 7,
+    "box": [
+     2014,
+     266,
+     2235,
+     487
+    ],
+    "by": "key finder pattern fit",
+    "mismatches": 2,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   },
+   {
+    "issue": "1980-04-16",
+    "scan": "collegian-pages-1980-04-16",
+    "leaf": 8,
+    "box": [
+     2007,
+     266,
+     2228,
+     487
+    ],
+    "by": "key finder pattern fit",
+    "mismatches": 4,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  ]
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:20:20Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:53Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T18:02:01Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  }
+ ]
+}

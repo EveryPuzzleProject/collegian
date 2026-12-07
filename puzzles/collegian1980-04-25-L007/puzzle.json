@@ -1,0 +1,65 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1980-04-25-L007",
+ "publication": "collegian",
+ "issue": "1980-04-25",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Crossword",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1980-04-25",
+   "scan": "collegian-pages-1980-04-25",
+   "leaf": 7,
+   "role": "grid",
+   "folio": 8,
+   "area": [
+    2006,
+    277,
+    2242,
+    513
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:18a0112b285c): its quad's bounding box, grid s0-L007-g1 15x15",
+   "grid": "s0-L007-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:5393537edb309c540e2061b6a5820613194640551069deda6de242c6c1346fa0",
+  "map_json": "sha256:d4866a69cf396ab779be354678e0607220177a86d50a0495a5b6963a65499b92",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in Monday's Coliegian classifieds",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "clues: the map names no clue blocks"
+  ]
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:19:49Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues: the map names no clue blocks); 1 page(s)"
+  }
+ ]
+}

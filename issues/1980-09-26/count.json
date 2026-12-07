@@ -1,0 +1,70 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-09-26",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:36249cde40661b49e870acaee142ee2e44513e8f4b8ee1c9538c38c4029f54fa",
+  "map.json": "sha256:c42442e30c1298e472824cbef6811c660b918c38a083f2608079a1ac1ac1ed7f"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-09-26-L006",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L006-g1",
+   "page": "s0-L006",
+   "twins": [],
+   "size": "9x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 3 OCR lines start with a clue number",
+    "numbers-fit: 1 of the grid's 43 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in Monday's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (page 13). The grid finder's box covers only the lower 9 rows of a 15x15 grid; the top 6 rows are above it. Of the Across/Down lists left of the grid, only b46 (one Across line) and b45 (second Across column, OCR garbled) have blocks; the first Across column and both Down columns have none. No puzzle title printed."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "grid cut",
+   "why": "g1 is 9x15 but the printed grid is 15x15: the finder's box starts about six rows below the grid's top edge (top rows sit just under the 'by Mike Shenk' line)."
+  },
+  {
+   "page": "s0-L006",
+   "what": "clue list not in blocks",
+   "why": "Most of the Across and Down lists left of the grid have no OCR block; b45 and b46 cover only part of the Across list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

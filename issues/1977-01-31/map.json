@@ -1,0 +1,126 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-31",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16523,
+ "seconds": 27.0,
+ "inputs": {
+  "pages.json": "sha256:540b47fed18ddb6d0fdbc7a34eb4bb67ac8bf3fcdea00e1ebb710a672d1a775b"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45872,
+   "source": "sha256:0c5b5d147e22cec07db24ee99c276bda422f66e77a4573fcd0020ffc27e4e4b2"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46404,
+   "source": "sha256:18e22c6149fa555dae3b003985ffd6cbea91cd63fec06d14317ac6ecb75cb9f4"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46444,
+   "source": "sha256:9601fe6a46a90b63d2f9f519fa596ba096f47d14773f36b33014eba4181882e1"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.46417,
+   "source": "sha256:e8ffe60e46025f02047991cec233f9c1b30dea6787cea7439ee245d49e91d4af"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Forest",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b4",
+      "b15",
+      "b14",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers on page 12)",
+    "page": "s0-L011",
+    "where": "page"
+   },
+   "notes": "Printed 'FOREST', by Mike Shenk, in a Penn State Bookstore box. Down list is right of the grid: b14 holds the top (to about 15) and b27 a short middle run; the rest of the Down list (about 16-68) is in no OCR block. Across list under the grid: b4 (first columns) and b15 (third column). Pointer printed under the Down list; code did not list it.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 34 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 72 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.652)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L011 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L011-g1",
+   "kind": "answer grid",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "Forest",
+    "folio": 4
+   },
+   "notes": "Answer to today's page 4 puzzle (s0-L003-g1); heading is not in any OCR block (b17 starts at the caption under the grid). Caption: Compliments of the Penn State Bookstore.",
+   "checks": [],
+   "page": "s0-L011"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L003",
+   "what": "clue list not in OCR blocks",
+   "why": "Most of the Down list (roughly Down 16-68), in the column right of the grid between b14 and the pointer, is not inside any listed block"
+  }
+ ],
+ "notes": "One crossword on page 4 with its answer grid on page 12 of the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

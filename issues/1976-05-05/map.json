@@ -1,0 +1,120 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-05-05",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:7f96a688e5beea174f4f5140fab0e64ad2007ececc097154d8544eff2f22ee43"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46579,
+   "source": "sha256:071b485fe76eb233d0242486a6c5469f50ee7d14e80e733cf82e9bc22b55dc81"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46962,
+   "source": "sha256:96d628219f1685ed138bf023ff8d80f2e39bd60cbb3ab7aebd18ae0ed63034bf"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.4603,
+   "source": "sha256:67a5c9ca9932be0c3bc218aab8ff43f2b7c31360fe9c82df1799cf6f24514ecc"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.46337,
+   "source": "sha256:60ed7c2c865e08ddc3999787cc9b52cb48cb6003d0f2f9301a19e31b1080944a"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "KIPLING",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b2",
+      "b3",
+      "b5",
+      "b7"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 9)",
+    "page": "s0-L008",
+    "where": "page"
+   },
+   "notes": "Across list is b2, b3, b5 and its last column inside b7; Down list is b7 (with the pointer). Pointer printed; code missed it. Byline By Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 85 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 87 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.469)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L008 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L008-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Answers this issue's page 4 crossword (s0-L003-g1). Bottom row of the grid is cut by the page box edge but visible.",
+   "checks": [],
+   "page": "s0-L008"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) and its answer grid (p. 9).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

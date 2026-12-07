@@ -1,0 +1,83 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1979-04-17",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:227f58bf8fa380e567b3107c3b16942634508c59c00ac1ed43e58de3ce5dac50",
+  "map.json": "sha256:5d9f465e5eab5bd2f26acc19f76dcbac22d39249e11ee547d69b9c378c6af789"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-17-L010",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L010-g1",
+   "page": "s0-L010",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 66 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 61 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. Across starts in b27, continues in b32; Down starts in b27's lower part and continues in b33. Printed pointer: '(Answers in tomorrow's Collegian Classifieds)'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L008-g1",
+   "page": "s0-L008",
+   "scan": "collegian-pages-1979-04-17",
+   "leaf": 8,
+   "folio": 9,
+   "box": [
+    941,
+    1993,
+    1180,
+    2230
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers to Yesterday's Puzzle",
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

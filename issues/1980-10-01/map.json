@@ -1,0 +1,102 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-10-01",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:19Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 13904,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:889969caa3ffded261144a88a72343478eee965f10d6148846f1afbf062ba2d8"
+ },
+ "shown": {
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:c5193435c0894b3c10c2694bbd990842ed23be6b70e67641b3f00f1be92e40a1"
+  },
+  "s0-L008": {
+   "file": "s0-L008.jpg",
+   "scale": 0.66667,
+   "source": "sha256:ecdb2bd3fef16455ef8c01e6df092b72fc4c25e91fddd83af62169e65a527947"
+  },
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.66667,
+   "source": "sha256:a897fa15e73ffd0c076405cb8ee7cf3fcd988aa4711c7e272b465ae26e522d8c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L008-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b42, page 17); printed pointer reads 'Answers in tomorrow's Collegian classifieds.' The finder's box (9x7) covers only part of the upper-left of a 15x15 grid. The Across and Down lists are left of the grid in the same box but have no OCR block. No puzzle title printed.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L008",
+     "says": "the quote is in the OCR of s0-L008"
+    }
+   ],
+   "page": "s0-L008"
+  },
+  {
+   "grid": "s0-L009-g1",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Grocery price-comparison table (items by store) with the article 'How to carve the most out of your food dollars'; not a puzzle.",
+   "checks": [],
+   "page": "s0-L009"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L008",
+   "what": "grid cut",
+   "why": "g1 is 9x7 but the printed crossword grid is 15x15; the box covers only a part of its upper-left area."
+  },
+  {
+   "page": "s0-L008",
+   "what": "clue list not in blocks",
+   "why": "The Across and Down lists left of the grid have no OCR block at all."
+  },
+  {
+   "page": "s0-L007",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' in the classifieds (right half of the spread, middle, left of block b42); not in the grid list. Key to the 1980-09-30 crossword."
+  }
+ ],
+ "notes": "One crossword (p. 17) and a price table (p. 18); an answer key in the classifieds (p. 15) was missed by the grid finder.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 3,
+  "links": 1,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "other": 1
+  }
+ }
+}

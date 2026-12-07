@@ -1,0 +1,112 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-01-27",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14800,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:ae6c35889bd3de3919735d9f4cf350d726f1d5b86855926ef4938c99647366b0"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45767,
+   "source": "sha256:f29a5b72efed29d193acef88e697d4bbc20e4362a436c319a24cf2a81dc9e31b"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.46444,
+   "source": "sha256:11b595ad7e3b33c79a69ff065a36d5037bf0e899bcaaf4002ad8439fd463b746"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.44893,
+   "source": "sha256:d04fb147c0c8dcd7a55b7c3f2e4b56fe867c98b8be086d4cea684250197804b5"
+  },
+  "s0-L013": {
+   "file": "s0-L013.jpg",
+   "scale": 0.46498,
+   "source": "sha256:acef874c52f1cf6443d5426724c9cdd2f867ebd1a92e19d5505fc6700009f779"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b29",
+      "b20",
+      "b22"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "",
+    "where": "page"
+   },
+   "notes": "By Mike Shenk (b34). Across 1-21 (top of the first Across column) sits in no listed block; b20 starts mid-column and runs into Down; b22 spans the Down list and also the grid and the Sam Mannino ad. The answer grid is in this issue's classifieds, s0-L013-g1, headed 'puzzle on page 4'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "2 of 53 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.017,
+     "share_valid": 0.5,
+     "says": "1 of the grid's 59 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 2 numbers read are start squares of the grid (50%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.73)"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L013-g1",
+   "kind": "answer grid",
+   "title": "Answers",
+   "answers": {
+    "quote": "Answers (puzzle on page 4)",
+    "title": "Crossword",
+    "folio": 4
+   },
+   "notes": "Answers to this issue's page-4 crossword (s0-L003-g1), in the classifieds.",
+   "checks": [],
+   "page": "s0-L013"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answers in the same issue's classifieds (p. 14).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

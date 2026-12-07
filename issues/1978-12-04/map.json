@@ -1,0 +1,115 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-12-04",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 14919,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:d79603dad8a6112ed3b82cd2a25d99878a5264a605a7ce0697af029fee5e5d16"
+ },
+ "shown": {
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47281,
+   "source": "sha256:0964d8f886dad2dca89028418ee880aa87be3cf488ff547c55ac2ef81fb0111a"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46337,
+   "source": "sha256:c5bf725e467c1383e26af6c131e03f853531a77efa6a9d825c3f08f6781f3b8a"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.46512,
+   "source": "sha256:06ee87ed61b0ffb783629ce7eee86cec73303bdb50aa526d48f60adbd37b4937"
+  },
+  "s0-L012": {
+   "file": "s0-L012.jpg",
+   "scale": 0.4688,
+   "source": "sha256:56c12c856bc56ae9c3ec2db0e3c883c71555ba51d8df2f1af63bcbca7c2e624f"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L004-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [
+    {
+     "page": "s0-L004",
+     "blocks": [
+      "b15",
+      "b22"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "By Mike Shenk (b26). b15 holds the left column (Across 1-39, Down 1-32), b22 the right column (Across 40-69, Down 33-62). Printed pointer: 'Answers in tomorrow's classifieds'. Folio 5.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L004",
+     "says": "2 of 82 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.029,
+     "share_valid": 1.0,
+     "says": "2 of the grid's 69 clue numbers start OCR lines in the areas named (3%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L004",
+     "says": "the quote is in the OCR of s0-L004"
+    }
+   ],
+   "page": "s0-L004"
+  },
+  {
+   "grid": "s0-L012-g1",
+   "kind": "answer grid",
+   "title": "Answers to Friday's puzzle",
+   "answers": {
+    "quote": "Answers to Friday's puzzle"
+   },
+   "notes": "In the classifieds (p. 13); answers the previous issue's crossword (1978-12-01, s0-L021-g1 there). The finder's box (14x14) misses the right column and bottom row of the printed 15x15 answer grid.",
+   "checks": [],
+   "page": "s0-L012"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L012",
+   "what": "grid missed",
+   "why": "A second filled answer grid headed 'Answers to Thursday's puzzle' (block b7) sits directly above s0-L012-g1 in the classifieds column, about x 1200-1460, y 1080-1420; it answers the 1978-11-30 puzzle and is not in the grid list."
+  }
+ ],
+ "notes": "One crossword (p. 5), answered in the next issue; the classifieds (p. 13) print two answer grids, to Thursday's (11-30) and Friday's (12-01) puzzles, and the finder found only Friday's.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-01-18",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-18-L003",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1978-01-18",
+    "1978-01-19"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-01-18",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1978-01-18",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      420,
+      2070,
+      652,
+      2302
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:1b4c30759cd4",
+     "mismatches": 0,
+     "lettered": 1.0,
+     "title": "",
+     "answers": {},
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": false,
+     "rank": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1978-01-18",
+    "source": "scan",
+    "scan": "collegian-pages-1978-01-18",
+    "leaf": 9,
+    "page": "s0-L009",
+    "box": [
+     420,
+     2070,
+     652,
+     2302
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:1b4c30759cd4",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1978-01-18/count.json": "sha256:7ee44e3137163c225829ec495eb8bad5912b5eafe70de9f11661d6ceef2d0bb0",
+  "1978-01-19/count.json": "sha256:1c4a3c3a35725d89d90540caef3475688e30520974f5301746e2327c30803b40",
+  "1978-01-18/pages.json": "sha256:ec81ff8a4c495ca5bae937e6eaad0a01d629f2b578f95888eaadbcceabfc750d",
+  "1978-01-19/pages.json": "sha256:0560c99714615cec1cb0173e0fe4051cd3442696619841b00b1536ffee5fa731",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

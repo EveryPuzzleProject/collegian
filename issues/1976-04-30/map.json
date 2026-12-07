@@ -1,0 +1,123 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-30",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16749,
+ "seconds": 22.0,
+ "inputs": {
+  "pages.json": "sha256:9e3b60e374240fefe347029bc9729c3b01fd07c9fd18c10119f931c611e28c42"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.47045,
+   "source": "sha256:a049ce9e3b6c9dda80f75cf637023aadd9216bb19c0e84ecc845f2c0328e9389"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.4677,
+   "source": "sha256:fd86c7db9302ff7e98b96dee0620d3989cd02ef9e70e5844eb9e9412567b4fdb"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46017,
+   "source": "sha256:77b1bd8a88e24470f6b74dfd1bc7104b732359e3c07896418f49e38700756a01"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.46784,
+   "source": "sha256:a0530b0c754e1ee88aa4e3a781fecd05c1575126d1996af37c3467f44e7f800b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "DOCTOR",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b31",
+      "b30",
+      "b33",
+      "b42",
+      "b36",
+      "b38",
+      "b40"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 8)",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "Across list is b31, b30, b33, b42 under the grid. Down list beside the grid (right side of the page) is only partly in blocks (b36, b38, b40); most of its lines and the pointer are in no block. Pointer printed; code missed it. Byline By Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 52 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.011,
+     "share_valid": 1.0,
+     "says": "1 of the grid's 89 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.656)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L007 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L007-g1",
+   "kind": "answer grid",
+   "title": "COMPLIMENTS OF THE PENN STATE BOOKSTORE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "",
+    "folio": 4
+   },
+   "notes": "Answers this issue's page 4 crossword (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4, right half of the page) and its answer grid (p. 8).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

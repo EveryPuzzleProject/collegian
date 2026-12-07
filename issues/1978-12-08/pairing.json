@@ -1,0 +1,87 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1978-12-08",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1978-12-08-L024",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1978-12-08",
+    "1978-12-11",
+    "1978-12-12"
+   ],
+   "candidates": [
+    {
+     "issue": "1978-12-11",
+     "page": "s0-L013",
+     "scan": "collegian-pages-1978-12-11",
+     "source": "scan",
+     "leaf": 13,
+     "folio": 14,
+     "box": [
+      1241,
+      2242,
+      1477,
+      2469
+     ],
+     "by": "grid finder",
+     "key": "s0-L013-g1",
+     "copy_of": "s0-L013-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:36a4cf4bbf0c1127fa6909f34007ffa64cd9f176cc22601a8205906729f6e6d0"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "choose",
+   "level": 2,
+   "conflict": "the key 1978-12-11/s0-L013-g1 fits 2 puzzles equally: collegian1978-12-07-L004, collegian1978-12-08-L024"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "choose": 1,
+  "none": 0
+ },
+ "inputs": {
+  "1978-12-08/count.json": "sha256:f6498709a874428a9c5ebf40b484d65958cdcadab2ef4cceaa9cd424d6baf006",
+  "1978-12-11/count.json": "sha256:3b93a14c31007aeb86c3b72985612dd0c987766193e7e16449c8e7c0bdc73490",
+  "1978-12-12/count.json": "sha256:f31fe80e6894906ab65307334cad5518d70331afc9f0ec242204653627386df9",
+  "1978-12-08/pages.json": "sha256:27dc58e2dbf779292c4d27e29c05ba36b4a9f8733aeb4acd081174d42a3c3d70",
+  "1978-12-11/pages.json": "sha256:7e718a0b28b2f7231b69977b91fd43fddd31c03fe20137c0ccc20e81d8696966",
+  "1978-12-12/pages.json": "sha256:f750c5b46a89b248534db57d7479587740e098b354c7dec61ecb92b16ce8000f",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

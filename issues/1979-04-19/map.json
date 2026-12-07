@@ -1,0 +1,109 @@
+{
+ "format": "issue-map/1",
+ "issue": "1979-04-19",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16467,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:d5b982e4771b473eb4ebb6a8bff7322ab68f36236c45e29de354ad47c925d907"
+ },
+ "shown": {
+  "s0-L013": {
+   "file": "s0-L013.jpg",
+   "scale": 0.45832,
+   "source": "sha256:2eb51057074bb04336c23ffee174314c6b555cf4b5646224f83ac196ae6ff0e0"
+  },
+  "s0-L014": {
+   "file": "s0-L014.jpg",
+   "scale": 0.4627,
+   "source": "sha256:f239eeb66f71a01f95fe1cd88b29eab1e1ccd2f1bb7081b89bf7eaf2cbd099e9"
+  },
+  "s0-L015": {
+   "file": "s0-L015.jpg",
+   "scale": 0.4631,
+   "source": "sha256:024b593f477bfc3f7a41e8f5b53eaa2d0a3fb55d91fcf4a0e4ed9ef19938c140"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L013-g1",
+   "kind": "answer grid",
+   "title": "Answers to Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Answer key in the classifieds (p. 14) to the previous issue's crossword. Finder reads it as 15x14 where the puzzles are 15x15; a row or column may be missed at the box edge.",
+   "checks": [],
+   "page": "s0-L013"
+  },
+  {
+   "grid": "s0-L014-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L014",
+     "blocks": [
+      "b17",
+      "b25",
+      "b26"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(Answers in tomorrow's Collegian Classifieds)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. Left column (Across and Down) in b17, a large block that also overlaps the ads below; right column Across in b25, Down in b26. Code found no pointer; it is printed under the banner.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L014",
+     "says": "7 of 93 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.098,
+     "share_valid": 0.857,
+     "says": "6 of the grid's 61 clue numbers start OCR lines in the areas named (10%, at least 40%); 6 of the 7 numbers read are start squares of the grid (86%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L014",
+     "says": "the quote is in the OCR of s0-L014"
+    }
+   ],
+   "page": "s0-L014"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 15) answered in the next issue; answer key to the previous issue's puzzle on p. 14.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "format": "issue-map/1",
+ "issue": "1977-01-19",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 15123,
+ "seconds": 14.0,
+ "inputs": {
+  "pages.json": "sha256:f255c9d386f400eb4cb48c619a84bb43c9f3cd95383da1e2a9a5e55121ea3407"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.45754,
+   "source": "sha256:c15233e4bc3bea581f32cc7465c2d328da6b856a317094fd2da2340cf35489cb"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.45858,
+   "source": "sha256:594aa6465dbac349b9e44d529a3aaf7abc711f37ea7a893f9647bca59eb0de0f"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.4599,
+   "source": "sha256:68d6a9084b6a5cf6c6de13fd1337215fca4643d520b63628c316fbc6572c8044"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.46136,
+   "source": "sha256:5b4642af85da31e6190b5a27fa2238d956d9d98f20489dfd7eb94f771ee17534"
+  },
+  "s0-L013": {
+   "file": "s0-L013.jpg",
+   "scale": 0.4639,
+   "source": "sha256:a6dcd721ae80ad3a81efe00a64ead0652e0163bab04b59d972a9258dc758dad3"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "The Event",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b3",
+      "b5"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answers on page 8",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "b3 spans the whole bordered puzzle box (Down list right of grid, Across list below); b5 is a piece of the second Across column. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 91 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0.0,
+     "says": "0 of the grid's 97 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 1 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L007 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L007-g1",
+   "kind": "answer grid",
+   "title": "",
+   "answers": {
+    "quote": "answers to poge 4 puzzle",
+    "title": "The Event",
+    "folio": 4
+   },
+   "notes": "Answers this issue's page 4 puzzle (s0-L003-g1).",
+   "checks": [],
+   "page": "s0-L007"
+  },
+  {
+   "grid": "s0-L013-g1",
+   "kind": "advertisement",
+   "title": "",
+   "notes": "Calculator keypad in a Campus Stereo ad.",
+   "checks": [],
+   "page": "s0-L013"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1,
+   "advertisement": 1
+  }
+ }
+}

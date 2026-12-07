@@ -1,0 +1,82 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1977-01-24",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:9b794a74e7a89c10f7be5aa4839b1d421bdc22825790153e678028e7d3fe9d37",
+  "map.json": "sha256:863befe165e16a6dbba893d57ba7f7f3f02b2854ca1d3990147332aa5e7d9777"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1977-01-24-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "Quotation",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 1 of the grid's 74 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 2 numbers read are start squares of the grid (50%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "answers on page 10",
+    "page": "s0-L009",
+    "where": "page"
+   },
+   "notes": "b3 spans the whole bordered puzzle box (Down list right of grid, Across list below); b7 is a piece of the second Across column. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L009-g1",
+   "page": "s0-L009",
+   "scan": "collegian-pages-1977-01-24",
+   "leaf": 9,
+   "folio": 10,
+   "box": [
+    1852,
+    1272,
+    2201,
+    1619
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "answers to page 4 puzzle",
+    "title": "Quotation",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

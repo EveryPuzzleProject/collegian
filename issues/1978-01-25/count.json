@@ -1,0 +1,89 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-01-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:b54063225bc32b583bc686dd74923e0cae315881b927427890eed6e6c2bb47b0",
+  "map.json": "sha256:e070c1882b5a4e91c866dfe96fed358ee79e913ce8337141081098cab0e0284e"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-25-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 1 of the grid's 61 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 2 numbers read are start squares of the grid (50%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.757)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "s0-L011",
+    "where": "page"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner; no puzzle title printed. Clue lists left of the grid. OCR blocks cover only parts: b19 (Across 1-34 and the Down heading), b26 (Across 46-60), b21 (Down 8-28; also takes in the ad below), b27 (Down 30-57; its box also overlaps the grid and the ad below). Across 35-45 and 61 and Down 1-7 fall in no block (b25, a scrap above Across 35, holds noise). Today's classifieds (s0-L011) carry its answer grid headed 'Answers (Puzzle on page 4)'."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L011-g1",
+   "page": "s0-L011",
+   "scan": "collegian-pages-1978-01-25",
+   "leaf": 11,
+   "folio": 12,
+   "box": [
+    948,
+    1636,
+    1186,
+    1870
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "(Puzzle on page 4)",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L003",
+   "what": "clue list not in OCR blocks",
+   "why": "Across 35-45 and 61 and Down 1-7, left of the grid, fall outside every listed block"
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-09",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-09-L003",
+   "title": "CROSSWORDS",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-09",
+    "1976-04-12"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-09",
+     "page": "s0-L011",
+     "scan": "collegian-pages-1976-04-09",
+     "source": "scan",
+     "leaf": 11,
+     "folio": 12,
+     "box": [
+      1812,
+      2859,
+      2177,
+      3211
+     ],
+     "by": "grid finder",
+     "key": "s0-L011-g1",
+     "copy_of": "s0-L011-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "(answers to page 4 puzzle)",
+     "answers": {
+      "quote": "answers to page 4 puzzle",
+      "title": "CROSSWORDS",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:45ae47a7bc55ce9c00cca115b1d9a2f3e5334e345fc9a1185c1dc501ee388f8f"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-09",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-09",
+    "leaf": 11,
+    "page": "s0-L011",
+    "box": [
+     1812,
+     2859,
+     2177,
+     3211
+    ],
+    "by": "grid finder",
+    "key": "s0-L011-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-09/count.json": "sha256:a804d796b6d989ffc91a4c55d3e68d1f9684c74a74a6ab54669bb38cfd584261",
+  "1976-04-12/count.json": "sha256:415ca37c512b8b22f6b960721ab92fed994394399f73d1a8359b2becd7ae13fd",
+  "1976-04-09/pages.json": "sha256:9a9159de8904ed9a16bfcb7a9c46869b51045dc231c8ccce50e9339818bcc52e",
+  "1976-04-12/pages.json": "sha256:92b89fe0ff806b3b2e53bfb2a4b32c9ae0239e124f48d4f765097df86bd1a8b4",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

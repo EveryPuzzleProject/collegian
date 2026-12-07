@@ -1,0 +1,81 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-04-21",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16158,
+ "seconds": 17.0,
+ "inputs": {
+  "pages.json": "sha256:44585604066382f0c404a1bdfd0c99200b0fb7a7d5a19eaca47764103fdf7699"
+ },
+ "shown": {
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:c920bb604c9337d6e62492d2f252e6a67dbcdeef97b04fb1070eabe908f5ea8c"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:713cef0069269b6bb7f3a7b4b582bbcc05c7197910093c93a13c7d9182bb140b"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:ff70c10b25add79da6194ab43cf3d3113ded19ecacfa1b6ec3c482cbd5693373"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L006-g1",
+   "kind": "crossword",
+   "title": "Crossword",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Crossword by Mike Shenk on printed page 13 (right half of the 12-13 spread). Across and Down lists printed left of the grid; no OCR block covers them.",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L006",
+     "says": "the quote is in the OCR of s0-L006"
+    }
+   ],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue blocks missing",
+   "why": "Across and Down lists printed to the left of the grid (top right of page 13) are not captured as any OCR block."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "A small filled answer grid in an 'Answers' box at the top right of the classifieds on printed page 11 (about x 2115-2245, y 990-1110 in page coordinates), presumably the key to the 04-18 puzzle; not in the grid list."
+  }
+ ],
+ "notes": "s0-L005 holds the classifieds (pages 10-11) with an answer key the finder missed.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

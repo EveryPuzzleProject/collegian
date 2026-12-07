@@ -1,0 +1,70 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1980-09-25",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:25Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:2f343ce62cbd2ffc9b8059f47a49594d0e436f030a2982148b5776eddb2e28cd",
+  "map.json": "sha256:e71d8581d1d05c78a8d7869830f91e100158bace4478fe2c1db8052a62ea35b3"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1980-09-25-L006",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L006-g1",
+   "page": "s0-L006",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 0 of 2 OCR lines start with a clue number",
+    "numbers-fit: 0 of the grid's 61 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "Answers in tomorrows",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b29, page 13); printed pointer reads 'Answers in tomorrow's Collegian classifieds.' The Across and Down lists are left of the grid in the same box; only b24 (Down 1-5, OCR read as garbage) lies on them; the rest of both lists has no OCR block. No puzzle title printed."
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue list not in blocks",
+   "why": "Across and Down lists printed left of grid g1 inside the crossword box; no OCR block holds them as clue lines (b24 covers Down 1-5 only, read as 'UMO')."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers' (small subhead, too blurred to read; likely 'to yesterday's puzzle' as in later issues) in the classifieds, centre of the right half of the spread, just above the 'ATTENTION' ad (b30); not in the grid list. Probably the key to the 1980-09-24 crossword."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

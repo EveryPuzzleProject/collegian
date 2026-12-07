@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1976-04-13",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-13-L003",
+   "title": "ROYAL FLUSH",
+   "size": "17x17",
+   "rule": [
+    "same issue",
+    "next issue"
+   ],
+   "window": [
+    "1976-04-13",
+    "1976-04-14"
+   ],
+   "candidates": [
+    {
+     "issue": "1976-04-13",
+     "page": "s0-L004",
+     "scan": "collegian-pages-1976-04-13",
+     "source": "scan",
+     "leaf": 4,
+     "folio": 5,
+     "box": [
+      1303,
+      1124,
+      1670,
+      1480
+     ],
+     "by": "grid finder",
+     "key": "s0-L004-g1",
+     "copy_of": "s0-L004-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "(answers to page 4 puzzle)",
+     "answers": {
+      "quote": "(answers to page 4 puzzle)",
+      "title": "ROYAL FLUSH",
+      "folio": 4
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:d00302b9514952e585f94482df389a1254e92d97bd69932930e8b58ddfdc4036"
+     },
+     "relation": "same issue",
+     "era": 0,
+     "distance": 0,
+     "pointer": true,
+     "title_match": true,
+     "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1976-04-13",
+    "source": "scan",
+    "scan": "collegian-pages-1976-04-13",
+    "leaf": 4,
+    "page": "s0-L004",
+    "box": [
+     1303,
+     1124,
+     1670,
+     1480
+    ],
+    "by": "grid finder",
+    "key": "s0-L004-g1",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1976-04-13/count.json": "sha256:5e61540a9b3449680631f5199c79765a9b60595e0a456d64f19f00c055e295a4",
+  "1976-04-14/count.json": "sha256:113e46d2698ac0bafcf6ae10884aa6fae2ece4c7fb30424aea734678a93b3430",
+  "1976-04-13/pages.json": "sha256:a87531ca3edb66f4c3245ddec0f87ead2377539579a7c87a67e2980f5094e491",
+  "1976-04-14/pages.json": "sha256:e944c1b6105a71a56bbb80daa8a559dede0968ae671aa93d2fea2ea67db30899",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

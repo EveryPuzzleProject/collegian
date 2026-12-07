@@ -1,0 +1,120 @@
+{
+ "format": "issue-map/1",
+ "issue": "1978-12-11",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16206,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:7e718a0b28b2f7231b69977b91fd43fddd31c03fe20137c0ccc20e81d8696966"
+ },
+ "shown": {
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47534,
+   "source": "sha256:e499b24e23ea07b5d9eb42e16549968ac6b3aae31a4e00099e958c7e2864e990"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.47156,
+   "source": "sha256:911834fbe6d82ecfb48f6e67b5def73927acc7886bf0e3aa797c44c2a3873637"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.47323,
+   "source": "sha256:350c3539b0cd962c87d34f8ab8334c33240f68e1bc4157adf2f935965eb2c383"
+  },
+  "s0-L013": {
+   "file": "s0-L013.jpg",
+   "scale": 0.47253,
+   "source": "sha256:c8c60b1da373319dafc7a15072bdea51501e2403d9ef46fec60ed1123e755d3c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L004-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L004",
+     "blocks": [
+      "b20",
+      "b25",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in tomorrow's",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b31); no puzzle title. Clues left of the grid: b20 (Across 1-33, Down 1-25), b25 (part of Across 34-59), b27 (Down 28-55). The top and bottom lines of the right Across column (about 34-37 and 48-59) seem to fall outside every block. Printed: 'Answers in tomorrow's classifieds'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L004",
+     "says": "3 of 55 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.051,
+     "share_valid": 1.0,
+     "says": "3 of the grid's 59 clue numbers start OCR lines in the areas named (5%, at least 40%); 3 of the 3 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L004",
+     "says": "the quote is in the OCR of s0-L004"
+    }
+   ],
+   "page": "s0-L004"
+  },
+  {
+   "grid": "s0-L013-g1",
+   "kind": "answer grid",
+   "title": "Answers to Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answers to Yesterday's Puzzle",
+    "title": "",
+    "folio": null
+   },
+   "notes": "In the classifieds (p. 14); Monday issue, so 'yesterday's' answers the Friday 1978-12-08 crossword.",
+   "checks": [],
+   "page": "s0-L013"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L004",
+   "what": "clue list not in OCR blocks",
+   "why": "the right Across column's first and last lines (about Across 34-37 and 48-59) lie outside b25, the only block over that column"
+  }
+ ],
+ "notes": "One crossword (p. 5) answered in tomorrow's classifieds; the classifieds (p. 14) carry the answer grid to Friday's puzzle.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

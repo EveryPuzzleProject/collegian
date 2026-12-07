@@ -1,0 +1,119 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-12",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:16Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 17830,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:92b89fe0ff806b3b2e53bfb2a4b32c9ae0239e124f48d4f765097df86bd1a8b4"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.46229,
+   "source": "sha256:a04333464a55849c65ed7357590c4d4a4177f83584e83237732516f8ba8c96bd"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47073,
+   "source": "sha256:4d3675504f44b8a9bfcf9c436411f5a6798c4dffdff9a515008d84ef231f3200"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46729,
+   "source": "sha256:10a71927dc76ad3f75335a7ed108c004799d3ee13ccda6bd83124bec72bd5223"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.47239,
+   "source": "sha256:1311e73b46a3f681677a96b49977e5350e5622bbc2924f2cbb275342e86b331c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "It's Magic",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b17",
+      "b18",
+      "b6"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(answers to puzzle on page 8)",
+    "page": "s0-L007",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b17, its last lines under the grid in b18; Across list under the grid in b6, which also runs down over the Broadcast Music exhibit ad. The answers pointer is printed small under the Down list; code did not find it. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "1 of 68 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.012,
+     "share_valid": 1.0,
+     "says": "1 of the grid's 83 clue numbers start OCR lines in the areas named (1%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "not found in the OCR of s0-L003 (best 0.531)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L007 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L007-g1",
+   "kind": "answer grid",
+   "title": "(answers to page 4 puzzle)",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "It's Magic",
+    "folio": 4
+   },
+   "notes": "Answer key to the page 4 crossword in this issue, under 'Compliments of the Penn State Bookstore'.",
+   "checks": [],
+   "page": "s0-L007"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answer grid on p. 8 of the same issue.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 3,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

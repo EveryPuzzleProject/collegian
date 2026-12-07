@@ -1,0 +1,81 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-04-14",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 16467,
+ "seconds": 20.0,
+ "inputs": {
+  "pages.json": "sha256:92cc21774ac1507f5d2138c48eb16b029d5c87a96d53652cf1bb7f55e66d9c3d"
+ },
+ "shown": {
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.66667,
+   "source": "sha256:3f400e558a1abbab56c5faaf772e496b13dd7a1bf8855d32cea75a29db24359b"
+  },
+  "s0-L006": {
+   "file": "s0-L006.jpg",
+   "scale": 0.66667,
+   "source": "sha256:37c3a948251c845ee247304a43beb9837d41e82d2988b33f380fdba86c5c1be9"
+  },
+  "s0-L007": {
+   "file": "s0-L007.jpg",
+   "scale": 0.66667,
+   "source": "sha256:e18fcd3072f08725322d443e6b89e0e5b2a2414b1912e125d826581425aa1f00"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L006-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Monday's Collegian classifieds",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner, no puzzle title. The Across and Down lists are printed left of the grid (p. 13, top right of the spread), but OCR made no block over them, so no clue blocks can be named. The pointer says Monday although this is a Monday issue (presumably the next Monday).",
+   "checks": [
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L006",
+     "says": "the quote is in the OCR of s0-L006"
+    }
+   ],
+   "page": "s0-L006"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L006",
+   "what": "clue lists not in OCR blocks",
+   "why": "Across and Down lists left of grid s0-L006-g1 are clearly printed, but no OCR block covers them; the text step will find no clues."
+  },
+  {
+   "page": "s0-L005",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Answers to yesterday's puzzle' in the classifieds on the right-hand page of the spread (p. 11), bottom right, beside the Sutton Court Apartments ad; not in the grid list. It is the key to the previous (Friday 1980-04-11) crossword."
+  }
+ ],
+ "notes": "One crossword (p. 13). Scan is two-page spreads at low resolution; the answer key to the previous puzzle is printed in the classifieds but the finder missed it.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 1,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

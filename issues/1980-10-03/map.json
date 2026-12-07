@@ -1,0 +1,97 @@
+{
+ "format": "issue-map/1",
+ "issue": "1980-10-03",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:19Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 13904,
+ "seconds": 23.0,
+ "inputs": {
+  "pages.json": "sha256:b7252769e277552bfae8f31e52e8c91b70e7ce1f9a41924d482bcc3fada81a71"
+ },
+ "shown": {
+  "s0-L009": {
+   "file": "s0-L009.jpg",
+   "scale": 0.66667,
+   "source": "sha256:6a172ed83f4cb874b914cd267baa968b132ad33409c44b9b4158ab79df3c85d2"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.66667,
+   "source": "sha256:627ed1d9b385f858e69a81072b1a59d43c4f2fffb6f5f15e37b8123c4b2cff95"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.66667,
+   "source": "sha256:987080fd1aaab038f58d73b1ba09e94f72bdab5d7464afc01bc696cef3fd167b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L010-g1",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L010",
+     "blocks": [
+      "b35"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers in Monday's Collegian classifieds.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner (b42, page 21). The Across and Down lists are left of the grid; b35 is the only block over them (14 lines, none read as clue lines; it reaches down into the Horoscope). No puzzle title printed.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L010",
+     "says": "0 of 14 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 65 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L010",
+     "says": "the quote is in the OCR of s0-L010"
+    }
+   ],
+   "page": "s0-L010"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L010",
+   "what": "clue list not in blocks",
+   "why": "The Across and Down lists left of grid g1 are mostly without OCR blocks; b35 overlaps part of them but OCR read no clue lines in it."
+  }
+ ],
+ "notes": "One crossword (p. 21); no answer grid on the pages given (Thursday's key would be in this issue's classifieds, not among the pages).",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 3,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

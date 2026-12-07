@@ -1,0 +1,117 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1978-01-20",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:24Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:906d9e7448e58276cbcb6ce6b2723b204a1d140fc3ff3dacb2c17a189b5c1914",
+  "map.json": "sha256:0f5ec6ae7ed22fd3897ad0e892165bee49f70552bfa8695efacc98a636676eb4"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1978-01-20-L000",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues: the map names no clue blocks"
+   ],
+   "solution_pointer": {
+    "quote": "The answers are in yesterday's classifieds.",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Front page, under the In Edition item 'It has 9 letters and means frustration' (b8): the Mike Shenk crossword was left out of yesterday's paper (1978-01-19) and is reproduced here. Only the grid is printed in this issue; no clue list for it appears on the pages given. The answers are in the previous issue's classifieds (1978-01-19, grid s0-L006-g1 there, headed 'Answers (Puzzle on page 4)'), so 'where' is an earlier issue, which the schema has no value for. The 'Continued on page 16' pointer on this page belongs to a news story, not the puzzle."
+  },
+  {
+   "pid": "collegian1978-01-20-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 94 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 1 of the grid's 59 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.459)"
+   ],
+   "solution_pointer": {
+    "quote": "(Answers in Collegian Classifieds)",
+    "page": "s0-L013",
+    "where": "page"
+   },
+   "notes": "Under the 'Crossword by Mike Shenk' banner; no puzzle title printed. Clue lists left of the grid. b21 (a news story block that runs down over the Across list) holds most of Across; b23 Across 17-21; b24 the Down heading and Down 1-5; b25 Down about 13-27 and 46-53 (b25 also takes in the ad below). Down 6-12 and 28-45 fall in no block. Today's classifieds (s0-L013) carry its answer grid."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L013-g1",
+   "page": "s0-L013",
+   "scan": "collegian-pages-1978-01-20",
+   "leaf": 13,
+   "folio": 14,
+   "box": [
+    678,
+    928,
+    923,
+    1187
+   ],
+   "rows": 16,
+   "cols": 15,
+   "filled": true,
+   "title": "Answers",
+   "answers": {
+    "quote": "(Puzzle on page 4)",
+    "title": "",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "clue list missing",
+   "why": "Front-page reprint of the grid omitted from 1978-01-19; its clues are not printed in this issue (presumably they ran in 1978-01-19 without the grid)"
+  },
+  {
+   "page": "s0-L003",
+   "what": "clue list not in OCR blocks",
+   "why": "Down 6-12 and Down 28-45, left of the grid, fall outside every listed block"
+  }
+ ],
+ "counts": {
+  "printed": 2,
+  "by_kind": {
+   "crossword": 2,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 2,
+  "by_state": {
+   "located": 0,
+   "counted": 2,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

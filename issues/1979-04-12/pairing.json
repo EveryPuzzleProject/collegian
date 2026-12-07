@@ -1,0 +1,177 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1979-04-12",
+ "made": "2026-12-07T18:02:01Z",
+ "tool": "blitz 0.1.0",
+ "pins": "not used (--no-pins)",
+ "puzzles": [
+  {
+   "pid": "collegian1979-04-12-L012",
+   "title": "",
+   "size": "15x15",
+   "rule": [
+    "next issue",
+    "same issue",
+    "later issue"
+   ],
+   "window": [
+    "1979-04-12",
+    "1979-04-13",
+    "1979-04-16"
+   ],
+   "candidates": [
+    {
+     "issue": "1979-04-13",
+     "page": "s0-L009",
+     "scan": "collegian-pages-1979-04-13",
+     "source": "scan",
+     "leaf": 9,
+     "folio": 10,
+     "box": [
+      1483,
+      2432,
+      1720,
+      2665
+     ],
+     "by": "grid finder",
+     "key": "s0-L009-g1",
+     "copy_of": "s0-L009-g1",
+     "window_at": null,
+     "mismatches": 6,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 5,
+      "record": "sha256:81454e9cc5a110aff427bd4be3be406bceaf1d4819fad50d296779fbdc13b699"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      6
+     ]
+    },
+    {
+     "issue": "1979-04-12",
+     "page": "s0-L010",
+     "scan": "collegian-pages-1979-04-12",
+     "source": "scan",
+     "leaf": 10,
+     "folio": 11,
+     "box": [
+      134,
+      2418,
+      370,
+      2659
+     ],
+     "by": "grid finder",
+     "key": "s0-L010-g1",
+     "copy_of": "s0-L010-g1",
+     "window_at": null,
+     "mismatches": 0,
+     "title": "Answers to Yesterday's Puzzle",
+     "answers": {
+      "quote": "Answers to Yesterday's Puzzle",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:e3da344f4288458e17c6a6dd74560b750e891cd220b87a06598df11a6e7b8c2e"
+     },
+     "relation": "same issue",
+     "era": 1,
+     "distance": 0,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "issue": "1979-04-16",
+     "page": "s0-L004",
+     "scan": "collegian-pages-1979-04-16",
+     "source": "scan",
+     "leaf": 4,
+     "folio": 5,
+     "box": [
+      1775,
+      342,
+      2255,
+      822
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:85eeb7f1e422",
+     "mismatches": 8,
+     "lettered": 0.56,
+     "title": "",
+     "answers": {},
+     "relation": "later issue",
+     "era": 2,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      2,
+      2,
+      1,
+      1,
+      8
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1979-04-13",
+    "source": "scan",
+    "scan": "collegian-pages-1979-04-13",
+    "leaf": 9,
+    "page": "s0-L009",
+    "box": [
+     1483,
+     2432,
+     1720,
+     2665
+    ],
+    "by": "grid finder",
+    "key": "s0-L009-g1",
+    "mismatches": 6,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1979-04-12/count.json": "sha256:c51a1abc49b9b2c0b386288e33cb7e7471c9f5137a653ac66a565696932817cb",
+  "1979-04-13/count.json": "sha256:22100f463c1a1b74c93bf8481656b989259301d7b377d2658ed41686e8347cba",
+  "1979-04-16/count.json": "sha256:48da31f0d3ec0655a181c01eb05b539223632fada75302fdea6ec29088959a65",
+  "1979-04-12/pages.json": "sha256:959d0f69c9f1d62414a7678648e869ed9b513ef9ab314907113fa8d49a9258ab",
+  "1979-04-13/pages.json": "sha256:0010d42143d0c401ecb4bdec05b98744264ce0bbd3d4e465556be277bc5afe6a",
+  "1979-04-16/pages.json": "sha256:6e8efdbc0f91c2f9c79bd495f7ec766d92e79c29f9ed05ec472508249de6dd6b",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
+  "rules/pins.tsv": "not used (--no-pins)"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1978-12-11-L004",
+ "publication": "collegian",
+ "issue": "1978-12-11",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1978-12-11",
+   "scan": "collegian-pages-1978-12-11",
+   "leaf": 4,
+   "role": "grid",
+   "folio": 5,
+   "area": [
+    1785,
+    389,
+    2255,
+    847
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:ae3788c754a2): its quad's bounding box, grid s0-L004-g1 15x15",
+   "grid": "s0-L004-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:collegian-pages-1978-12-11",
+   "scan": "collegian-pages-1978-12-11",
+   "leaf": 4,
+   "role": "clues",
+   "folio": 5,
+   "area": [
+    1231,
+    215,
+    1766,
+    817
+   ],
+   "area_from": "OCR text blocks b20, b25, b27 of s0-L004 (issue-pages/2)",
+   "blocks": [
+    "b20",
+    "b25",
+    "b27"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:7e718a0b28b2f7231b69977b91fd43fddd31c03fe20137c0ccc20e81d8696966",
+  "map_json": "sha256:4872e21732123c29ba4ac31619b2eb68b30634bb3faeb0f9335fca440a3c22a0",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in tomorrow's",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "numbers-fit: 3 of the grid's 59 clue numbers start OCR lines in the areas named (5%, at least 40%); 3 of the 3 numbers read are start squares of the grid (100%, at least 90%)"
+  ]
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:20:00Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 3 of the grid's 59 clue numbers start OCR lines in the areas named (5%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:53:24Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 3 of the grid's 59 clue numbers start OCR lines in the areas named (5%, at least 40%); 3 of the 3 numbers read are start squares of the grid (100%, at least 90%)); 2 page(s)"
+  }
+ ]
+}

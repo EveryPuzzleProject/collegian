@@ -1,0 +1,103 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "collegian1980-09-29-L006",
+ "publication": "collegian",
+ "issue": "1980-09-29",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "",
+ "pages": [
+  {
+   "source": "scan:collegian-pages-1980-09-29",
+   "scan": "collegian-pages-1980-09-29",
+   "leaf": 6,
+   "role": "grid",
+   "folio": 7,
+   "area": [
+    2011,
+    271,
+    2247,
+    506
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:2b762b4a4c7e): its quad's bounding box, grid s0-L006-g1 15x15",
+   "grid": "s0-L006-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:collegian-pages-1980-09-29",
+   "scan": "collegian-pages-1980-09-29",
+   "leaf": 6,
+   "role": "clues",
+   "folio": 7,
+   "area": [
+    1781,
+    218,
+    2006,
+    458
+   ],
+   "area_from": "OCR text blocks b40, b41, b31 of s0-L006 (issue-pages/2)",
+   "blocks": [
+    "b40",
+    "b41",
+    "b31"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:a86c58b50481260789be6939a769b427e69635071e43ccdb069cc10bdf54fa61",
+  "map_json": "sha256:11ce78870715bfe92ca6db399db9a041d47f8b9e4381ef7ad3b5eb78b2aab81b",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/2 sha256:2325542989dd",
+  "solution_pointer": {
+   "quote": "Answers in tomorrow's Collegian classifieds.",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "clues-text: 1 of 7 OCR lines start with a clue number",
+   "numbers-fit: 1 of the grid's 65 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1980-09-29/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T14:20:58Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 1 of 7 OCR lines start with a clue number; numbers-fit: 1 of the grid's 65 clue numbers start OCR lines in the areas named (2%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:24:54Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T14:53:25Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 1 of 7 OCR lines start with a clue number; numbers-fit: 1 of the grid's 65 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:54:24Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

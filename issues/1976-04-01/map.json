@@ -1,0 +1,146 @@
+{
+ "format": "issue-map/1",
+ "issue": "1976-04-01",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:16Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/2 sha256:2325542989dd",
+ "model": "claude-opus-5-5",
+ "tokens": 17830,
+ "seconds": 18.0,
+ "inputs": {
+  "pages.json": "sha256:5500a94f9009c24803d28853af1510a8f0ad3e958b6576627e8892dab61a4733"
+ },
+ "shown": {
+  "s0-L002": {
+   "file": "s0-L002.jpg",
+   "scale": 0.4677,
+   "source": "sha256:92131835ba731b76cf800e65bd06d2528e83bd758e7aa645ecd544a3fce5b0f6"
+  },
+  "s0-L003": {
+   "file": "s0-L003.jpg",
+   "scale": 0.47436,
+   "source": "sha256:30556c741364725d5bbe15410661f9695cedc758b81577672551cd8fb4a0505e"
+  },
+  "s0-L004": {
+   "file": "s0-L004.jpg",
+   "scale": 0.46838,
+   "source": "sha256:13986f2c724074a4f850a47be2ce0a3f4cbda6fe4954c0b5030a157ad49f82d4"
+  },
+  "s0-L005": {
+   "file": "s0-L005.jpg",
+   "scale": 0.471,
+   "source": "sha256:97dcc026ed3b9f7b84ca6df2c2821d6be5eb9ebda5ea44643012f254ed82c80b"
+  },
+  "s0-L010": {
+   "file": "s0-L010.jpg",
+   "scale": 0.47059,
+   "source": "sha256:a5e045b5d06b7bcfa5a825f2f38912ef5a33072c7d3e75f2e131a5003b8814a4"
+  },
+  "s0-L011": {
+   "file": "s0-L011.jpg",
+   "scale": 0.4745,
+   "source": "sha256:318c05348dc62b024003e9c6bc691ce39f6d90cf710a8484193d6f7e6b55022f"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L003-g1",
+   "kind": "crossword",
+   "title": "THE THIRD MAN",
+   "clues": [
+    {
+     "page": "s0-L003",
+     "blocks": [
+      "b24",
+      "b5",
+      "b6",
+      "b7"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Answers on page 6",
+    "page": "s0-L005",
+    "where": "page"
+   },
+   "notes": "Down list in b24 (right of grid); Across list under the grid split across b5, b6 and b7, and b7 also runs down into the Fred Harris ad below. Byline Mike Shenk.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L003",
+     "says": "0 of 52 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 94 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L003",
+     "says": "the quote is in the OCR of s0-L003"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L005 is a page of the issue"
+    }
+   ],
+   "page": "s0-L003"
+  },
+  {
+   "grid": "s0-L005-g1",
+   "kind": "answer grid",
+   "title": "(Answers to page 4 puzzle)",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "(Answers to page 4 puzzle)",
+    "title": "THE THIRD MAN",
+    "folio": 4
+   },
+   "notes": "Answer key to the page 4 crossword in this issue; 'Compliments of the Penn State Bookstore' under it.",
+   "checks": [],
+   "page": "s0-L005"
+  },
+  {
+   "grid": "s0-L011-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "April 1976 calendar in a full-page Penn State Bookstore ad (ring days).",
+   "checks": [],
+   "page": "s0-L011"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (p. 4) with its answer grid on p. 6 of the same issue.",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 4,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1,
+   "advertisement": 1
+  }
+ }
+}

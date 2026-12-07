@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/1",
+ "issue": "1976-04-07",
+ "publication": "collegian",
+ "made": "2026-12-07T14:53:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:3acaebf119903157c18eb797dac33bc1c3c9e3c91ae9048c87c43e62f20364f1",
+  "map.json": "sha256:1278b74cffcff87ed8212efc3818e095f5b94d000b0f4037f05daa89528570b3"
+ },
+ "puzzles": [
+  {
+   "pid": "collegian1976-04-07-L003",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "Shenk's daily crossword",
+   "title": "PRESIDENTS",
+   "grid": "s0-L003-g1",
+   "page": "s0-L003",
+   "twins": [],
+   "size": "17x17",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 1 of 47 OCR lines start with a clue number; an ACROSS/DOWN heading",
+    "numbers-fit: 0 of the grid's 88 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 1 numbers read are start squares of the grid (0%, at least 90%)",
+    "solution-quote: not found in the OCR of s0-L003 (best 0.522)"
+   ],
+   "solution_pointer": {
+    "quote": "(answers on page 13)",
+    "page": "s0-L012",
+    "where": "page"
+   },
+   "notes": "Down list right of the grid in b21 (its first few lines, above b21's top, are in no block); Across list under the grid in b6. The answers pointer is printed small in the Down column; code did not find it. Byline Mike Shenk."
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L012-g1",
+   "page": "s0-L012",
+   "scan": "collegian-pages-1976-04-07",
+   "leaf": 12,
+   "folio": 13,
+   "box": [
+    191,
+    1250,
+    558,
+    1605
+   ],
+   "rows": 17,
+   "cols": 17,
+   "filled": true,
+   "title": "(answers to page 4 puzzle)",
+   "answers": {
+    "quote": "(answers to page 4 puzzle)",
+    "title": "PRESIDENTS",
+    "folio": 4
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}
