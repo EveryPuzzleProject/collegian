@@ -26,6 +26,20 @@
    "grid": "s0-L006-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:collegian-pages-1980-04-24",
+   "scan": "collegian-pages-1980-04-24",
+   "leaf": 7,
+   "role": "solution",
+   "area": [
+    2014,
+    277,
+    2235,
+    498
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:e07ca6bc0b16): 4 squares disagree with the puzzle's",
+   "how": "paired (pair/1): later issue; 1 candidate(s) in the window"
   }
  ],
  "located_by": {
@@ -45,7 +59,7 @@
   ],
   "pairing": {
    "version": "pair/1",
-   "decision": "none",
+   "decision": "paired",
    "pairing_json": "issues/1980-04-22/pairing.json"
   }
  },
@@ -77,6 +91,12 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T18:02:01Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: collegian-pages-1980-04-24 leaf 7"
   }
  ]
 }

@@ -45,9 +45,43 @@
   ],
   "pairing": {
    "version": "pair/1",
-   "decision": "none",
+   "decision": "choose",
    "pairing_json": "issues/1980-04-15/pairing.json"
-  }
+  },
+  "solution_candidates": [
+   {
+    "issue": "1980-04-16",
+    "scan": "collegian-pages-1980-04-16",
+    "leaf": 7,
+    "box": [
+     2014,
+     266,
+     2235,
+     487
+    ],
+    "by": "key finder pattern fit",
+    "mismatches": 2,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   },
+   {
+    "issue": "1980-04-16",
+    "scan": "collegian-pages-1980-04-16",
+    "leaf": 8,
+    "box": [
+     2007,
+     266,
+     2228,
+     487
+    ],
+    "by": "key finder pattern fit",
+    "mismatches": 4,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  ]
  },
  "batches": [],
  "state": "counted",
@@ -77,6 +111,12 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T18:02:01Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
   }
  ]
 }

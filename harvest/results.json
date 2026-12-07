@@ -2,9 +2,9 @@
  "format": "harvest-results/1",
  "publication": "collegian",
  "title": "The Daily Collegian: 100 dates",
- "made": "2026-12-07T14:25:01Z",
- "scope": "100 dates (design/rethink-slice3/collegian-dates.tsv: five runs of ten issues per key era), pairing blind (--no-pins)",
- "summary": "Pages found 95 of 98 (96.9%) (old finder 47 of 98 (48.0%)); keys paired right 58 of 92 (63.0%), plus 2 where readers choose and the right key is among the choices (old matcher 61 of 92 (66.3%)); false pairings on no-key dates 3 of 6 (old matcher 0).",
+ "made": "2026-12-07T18:02:16Z",
+ "scope": "100 dates (design/rethink-slice3/collegian-dates.tsv: five runs of ten issues per key era), pairing blind (--no-pins); re-score of 2026-12-07's with pattern_fit \"window\" (every page of the key window issues)",
+ "summary": "Re-score (pattern_fit \"window\" (every page of the key window issues)): keys paired right 58 (first score 58), still fewer than the old matcher's 61; false pairings 5 (first 3). Pages found 95 of 98 (96.9%) (old finder 47 of 98 (48.0%)); keys paired right 58 of 92 (63.0%), plus 2 where readers choose and the right key is among the choices (old matcher 61 of 92 (66.3%)); false pairings on no-key dates 5 of 6 (old matcher 0). The truth includes keys the old matcher found and the owner accepted, so it favours the old matcher: the comparison is conservative.",
  "stop_conditions": [
   {
    "rule": "puzzles found below 95%",
@@ -29,6 +29,60 @@
   }
  ],
  "tables": [
+  {
+   "title": "The first score and the re-score",
+   "note": "One change between them: pattern_fit \"window\" (every page of the key window issues). The same 100 dates, the same truth, pairing blind (--no-pins); no other rule, threshold, era rule or tie-break changed. The first score was 2026-12-07.",
+   "columns": [
+    "measure",
+    "first score",
+    "re-score",
+    "old matcher"
+   ],
+   "rows": [
+    [
+     "keys paired right",
+     "58 of 92 (63.0%)",
+     "58 of 92 (63.0%)",
+     "61 of 92 (66.3%)"
+    ],
+    [
+     "readers choose (the right key among them)",
+     2,
+     2,
+     ""
+    ],
+    [
+     "false pairings on no-key dates",
+     "3 of 6 (50.0%)",
+     "5 of 6 (83.3%)",
+     "0 of 6 (0.0%)"
+    ],
+    [
+     "crossword pages found",
+     "95 of 98 (96.9%)",
+     "95 of 98 (96.9%)",
+     ""
+    ],
+    [
+     "pairing wall clock",
+     "3 to 5 min",
+     "183 min",
+     ""
+    ],
+    [
+     "whole-page key fits",
+     147,
+     3192,
+     ""
+    ],
+    [
+     "model tokens for pairing",
+     0,
+     0,
+     ""
+    ]
+   ]
+  },
   {
    "title": "Scores",
    "columns": [
@@ -64,7 +118,7 @@
     ],
     [
      "false pairings on no-key dates",
-     "3 of 6 (50.0%)",
+     "5 of 6 (83.3%)",
      "0 of 6 (0.0%)"
     ],
     [
@@ -1576,7 +1630,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "choose",
      "wrong/none"
     ],
     [
@@ -1616,7 +1670,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "paired",
      "wrong/none"
     ],
     [
@@ -1648,7 +1702,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "paired",
      "right"
     ],
     [
@@ -1664,7 +1718,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "paired",
      "wrong/none"
     ],
     [
@@ -1704,7 +1758,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "paired",
      "wrong/none"
     ],
     [
@@ -1760,7 +1814,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "paired",
      "wrong/none"
     ],
     [
@@ -1768,7 +1822,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "paired",
      ""
     ],
     [
@@ -1784,7 +1838,7 @@
      "found",
      "found",
      "found",
-     "none",
+     "paired",
      ""
     ],
     [
@@ -1848,7 +1902,7 @@
      "link": "/review/puzzle/?p=collegian1980-04-14-L006"
     },
     {
-     "text": "1980-04-15: key 1980-04-16 seq 6; harvest: none",
+     "text": "1980-04-15: key 1980-04-16 seq 6; harvest: choose",
      "link": "/review/puzzle/?p=collegian1980-04-15-L004"
     },
     {
@@ -1864,7 +1918,7 @@
      "link": "/review/puzzle/?p=collegian1980-04-21-L006"
     },
     {
-     "text": "1980-04-22: key 1980-04-23 seq 8; harvest: none",
+     "text": "1980-04-22: key 1980-04-23 seq 8; harvest: paired 1980-04-24 leaf 7",
      "link": "/review/puzzle/?p=collegian1980-04-22-L006"
     },
     {
@@ -1880,11 +1934,11 @@
      "link": "/review/puzzle/?p=collegian1980-09-19-L007"
     },
     {
-     "text": "1980-09-22: key 1980-09-23 seq 4; harvest: none",
+     "text": "1980-09-22: key 1980-09-23 seq 4; harvest: paired 1980-09-24 leaf 7",
      "link": "/review/puzzle/?p=collegian1980-09-22-L004"
     },
     {
-     "text": "1980-09-24: key 1980-09-25 seq 6; harvest: none",
+     "text": "1980-09-24: key 1980-09-25 seq 6; harvest: paired 1980-09-25 leaf 6",
      "link": "/review/puzzle/?p=collegian1980-09-24-L007"
     },
     {
@@ -1904,7 +1958,7 @@
      "link": "/review/puzzle/?p=collegian1980-09-30-L005"
     },
     {
-     "text": "1980-10-01: key 1980-10-02 seq 6; harvest: none",
+     "text": "1980-10-01: key 1980-10-02 seq 6; harvest: paired 1980-10-02 leaf 6",
      "link": "/review/puzzle/?p=collegian1980-10-01-L008"
     },
     {
@@ -1928,7 +1982,7 @@
      "link": "/review/puzzle/?p=collegian1981-03-12-L012"
     },
     {
-     "text": "1981-03-13: key 1981-03-16 seq 8; harvest: none",
+     "text": "1981-03-13: key 1981-03-16 seq 8; harvest: paired 1981-03-16 leaf 10",
      "link": "/review/puzzle/?p=collegian1981-03-13-L012"
     },
     {
@@ -1951,6 +2005,14 @@
     {
      "text": "1977-01-17: no key printed; harvest paired 1977-01-17 leaf 10",
      "link": "/review/puzzle/?p=collegian1977-01-17-L003"
+    },
+    {
+     "text": "1981-03-16: no key printed; harvest paired 1981-03-18 leaf 8",
+     "link": "/review/puzzle/?p=collegian1981-03-16-L010"
+    },
+    {
+     "text": "1981-03-18: no key printed; harvest paired 1981-03-20 leaf 10",
+     "link": "/review/puzzle/?p=collegian1981-03-18-L008"
     }
    ]
   },
@@ -1980,10 +2042,10 @@
   "key_new_choose": 2,
   "key_old": 61,
   "nokey": 6,
-  "nokey_new_false": 3,
+  "nokey_new_false": 5,
   "nokey_old_false": 0,
   "not_harvested": 0,
   "extra": 1
  },
- "recorded": "2026-12-07T14:25:14Z"
+ "recorded": "2026-12-07T18:03:29Z"
 }

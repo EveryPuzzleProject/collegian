@@ -46,6 +46,20 @@
     "b65"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:collegian-pages-1980-04-16",
+   "scan": "collegian-pages-1980-04-16",
+   "leaf": 8,
+   "role": "solution",
+   "area": [
+    2005,
+    263,
+    2237,
+    495
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:351d47419f6d): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue; 1 candidate(s) in the window"
   }
  ],
  "located_by": {
@@ -66,7 +80,7 @@
   ],
   "pairing": {
    "version": "pair/1",
-   "decision": "none",
+   "decision": "paired",
    "pairing_json": "issues/1980-04-16/pairing.json"
   }
  },
@@ -98,6 +112,12 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-07T18:02:01Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: collegian-pages-1980-04-16 leaf 8"
   }
  ]
 }

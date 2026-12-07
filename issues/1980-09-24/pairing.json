@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/1",
  "issue": "1980-09-24",
- "made": "2026-12-07T14:54:24Z",
+ "made": "2026-12-07T18:02:01Z",
  "tool": "blitz 0.1.0",
  "pins": "not used (--no-pins)",
  "puzzles": [
@@ -20,15 +20,67 @@
     "1980-09-25",
     "1980-09-26"
    ],
-   "candidates": [],
-   "decision": "none"
+   "candidates": [
+    {
+     "issue": "1980-09-25",
+     "page": "s0-L006",
+     "scan": "collegian-pages-1980-09-25",
+     "source": "scan",
+     "leaf": 6,
+     "folio": 7,
+     "box": [
+      2003,
+      281,
+      2219,
+      497
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:685d2bf2c569",
+     "mismatches": 2,
+     "lettered": 0.598,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      2
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1980-09-25",
+    "source": "scan",
+    "scan": "collegian-pages-1980-09-25",
+    "leaf": 6,
+    "page": "s0-L006",
+    "box": [
+     2003,
+     281,
+     2219,
+     497
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:685d2bf2c569",
+    "mismatches": 2,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
   }
  ],
  "counts": {
-  "paired": 0,
+  "paired": 1,
   "pinned": 0,
   "choose": 0,
-  "none": 1
+  "none": 0
  },
  "inputs": {
   "1980-09-24/count.json": "sha256:826f333c0411925dd5e63d344130d645212872900694bb6eb5d9ac86ffd2479e",
@@ -37,7 +89,7 @@
   "1980-09-24/pages.json": "sha256:50b200d181d2f01cbfb634d7ffbf1378e121571c78a7ddde7f3b496a572bc027",
   "1980-09-25/pages.json": "sha256:2f343ce62cbd2ffc9b8059f47a49594d0e436f030a2982148b5776eddb2e28cd",
   "1980-09-26/pages.json": "sha256:36249cde40661b49e870acaee142ee2e44513e8f4b8ee1c9538c38c4029f54fa",
-  "rules/harvest.json": "sha256:a54e117ed6ff86306c2e6e66a6eecd02c46dde0affd66449a40efc2b9099c12b",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
   "rules/pins.tsv": "not used (--no-pins)"
  }
 }

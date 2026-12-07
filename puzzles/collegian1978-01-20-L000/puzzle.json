@@ -43,7 +43,28 @@
   "doubts": [
    "clues: the map names no clue blocks"
   ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1978-01-20/pairing.json"
+  },
   "solution_candidates": [
+   {
+    "issue": "1978-01-23",
+    "scan": "collegian-pages-1978-01-23",
+    "leaf": 3,
+    "box": [
+     1796,
+     295,
+     2270,
+     769
+    ],
+    "by": "key finder pattern fit",
+    "mismatches": 10,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   },
    {
     "issue": "1978-01-23",
     "scan": "collegian-pages-1978-01-23",
@@ -60,12 +81,7 @@
     "pointer": false,
     "title_match": false
    }
-  ],
-  "pairing": {
-   "version": "pair/1",
-   "decision": "choose",
-   "pairing_json": "issues/1978-01-20/pairing.json"
-  }
+  ]
  },
  "batches": [],
  "state": "counted",
@@ -98,6 +114,12 @@
   },
   {
    "at": "2026-12-07T14:54:24Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-07T18:02:01Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: 2 level candidates; the readers choose (and record it)"

@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/1",
  "issue": "1978-01-20",
- "made": "2026-12-07T14:54:24Z",
+ "made": "2026-12-07T18:02:01Z",
  "tool": "blitz 0.1.0",
  "pins": "not used (--no-pins)",
  "puzzles": [
@@ -19,6 +19,38 @@
     "1978-01-23"
    ],
    "candidates": [
+    {
+     "issue": "1978-01-23",
+     "page": "s0-L003",
+     "scan": "collegian-pages-1978-01-23",
+     "source": "scan",
+     "leaf": 3,
+     "folio": 4,
+     "box": [
+      1796,
+      295,
+      2270,
+      769
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:8cc782799a08",
+     "mismatches": 10,
+     "lettered": 0.901,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 1,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      1,
+      1,
+      1,
+      1,
+      10
+     ]
+    },
     {
      "issue": "1978-01-23",
      "page": "s0-L007",
@@ -62,8 +94,7 @@
     }
    ],
    "decision": "choose",
-   "level": 2,
-   "conflict": "the key 1978-01-23/s0-L007-g1 fits 2 puzzles equally: collegian1978-01-20-L000, collegian1978-01-23-L003"
+   "level": 2
   },
   {
    "pid": "collegian1978-01-20-L003",
@@ -153,7 +184,7 @@
   "1978-01-23/count.json": "sha256:565ec30f3e0ecb20102ee7b7ed27951bbd6cad71185b1a1ae4065b0dbcd9c37a",
   "1978-01-20/pages.json": "sha256:906d9e7448e58276cbcb6ce6b2723b204a1d140fc3ff3dacb2c17a189b5c1914",
   "1978-01-23/pages.json": "sha256:4a32d105c320836453f6d1146403da9accde32ec8c58f29cc28415da1a4d55f9",
-  "rules/harvest.json": "sha256:a54e117ed6ff86306c2e6e66a6eecd02c46dde0affd66449a40efc2b9099c12b",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
   "rules/pins.tsv": "not used (--no-pins)"
  }
 }

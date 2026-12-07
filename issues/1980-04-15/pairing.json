@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/1",
  "issue": "1980-04-15",
- "made": "2026-12-07T14:54:24Z",
+ "made": "2026-12-07T18:02:01Z",
  "tool": "blitz 0.1.0",
  "pins": "not used (--no-pins)",
  "puzzles": [
@@ -20,15 +20,81 @@
     "1980-04-16",
     "1980-04-17"
    ],
-   "candidates": [],
-   "decision": "none"
+   "candidates": [
+    {
+     "issue": "1980-04-16",
+     "page": "s0-L007",
+     "scan": "collegian-pages-1980-04-16",
+     "source": "scan",
+     "leaf": 7,
+     "folio": 8,
+     "box": [
+      2014,
+      266,
+      2235,
+      487
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:3a9c5e7e078b",
+     "mismatches": 2,
+     "lettered": 0.606,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "issue": "1980-04-16",
+     "page": "s0-L008",
+     "scan": "collegian-pages-1980-04-16",
+     "source": "scan",
+     "leaf": 8,
+     "folio": 9,
+     "box": [
+      2007,
+      266,
+      2228,
+      487
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:9499e94fe798",
+     "mismatches": 4,
+     "lettered": 0.596,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      4
+     ]
+    }
+   ],
+   "decision": "choose",
+   "level": 2
   }
  ],
  "counts": {
   "paired": 0,
   "pinned": 0,
-  "choose": 0,
-  "none": 1
+  "choose": 1,
+  "none": 0
  },
  "inputs": {
   "1980-04-15/count.json": "sha256:846c599cca6b7a3e2424b06bd896b9d19e35a77833dca649896b69a15ed34d61",
@@ -37,7 +103,7 @@
   "1980-04-15/pages.json": "sha256:6d579d8ea995842537f3bf76fe023a344247c69a71c1f961d4c2bc8b4dc2bd54",
   "1980-04-16/pages.json": "sha256:88e23958e4ddd621e72fc08a1c77694793a5502a7efb5b276fa6d2fdceda8b0e",
   "1980-04-17/pages.json": "sha256:71bce17781e9d57c7d9357457830a5d847cd10149e75447373a83e062fdb3cad",
-  "rules/harvest.json": "sha256:a54e117ed6ff86306c2e6e66a6eecd02c46dde0affd66449a40efc2b9099c12b",
+  "rules/harvest.json": "sha256:92a965d468a63167c71fb26c5dec6f1eee27018ac30b40da516b7d6c49f0eef9",
   "rules/pins.tsv": "not used (--no-pins)"
  }
 }
