@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Render the Daily Collegian status page, site/index.html (plus copies of
 puzzles.tsv and exceptions.tsv), from puzzles.tsv and exceptions.tsv, with the
-counts of puzzles transcribed and published so far from shipped.tsv, the
+counts of puzzles shipped (transcribed and passed review) and published so far
+from shipped.tsv, the
 publication's manifest of its editions (blitz design/ship.md, "The edition": one
 row per shipped puzzle, with whether its edition is published). Runs in CI on every push to main; locally:
 
@@ -202,7 +203,7 @@ crossword is on in every issue the archive holds, the first step to preserving t
 <div class="stats">
 <div class="stat">{total}<small>issues in the archive</small></div>
 <div class="stat">{found}<small>puzzle located</small></div>
-<div class="stat">{transcribed}<small>transcribed so far</small></div>
+<div class="stat">{transcribed}<small>transcribed and checked</small></div>
 <div class="stat">{published}<small>edition published</small></div>
 <div class="stat">{absent}<small>no puzzle that day</small></div>
 <div class="stat">{unsure}<small>under review</small></div>
