@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Render the Daily Collegian status page, site/index.html (plus copies of
-puzzles.tsv and exceptions.tsv), from puzzles.tsv and exceptions.tsv. Runs in
-CI on every push to main; locally:
+puzzles.tsv and exceptions.tsv), from puzzles.tsv and exceptions.tsv, with the
+count of puzzles transcribed so far from gxd-exports.tsv (one row per finished
+puzzle). Runs in CI on every push to main; locally:
 
     python tools/render.py
 
@@ -52,6 +53,8 @@ def e(s) -> str:
 
 
 def read(name: str) -> list[dict]:
+    if not (ROOT / name).exists():
+        return []
     with open(ROOT / name, encoding="utf-8", newline="") as f:
         return [r for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if r.get("date")]
 
@@ -73,6 +76,7 @@ def main() -> None:
     label = lambda s: STATES.get(s, (s, ""))[0]
     total = len(rows)
     found, absent, unsure = count["found"], count["absent"], count["unsure"]
+    transcribed = len(read("gxd-exports.tsv"))
     first_d, last_d = dt.date.fromisoformat(rows[0]["date"]), dt.date.fromisoformat(rows[-1]["date"])
 
     def cell(d: dt.date) -> str:
@@ -195,6 +199,7 @@ crossword is on in every issue the archive holds, the first step to preserving t
 <div class="stats">
 <div class="stat">{total}<small>issues in the archive</small></div>
 <div class="stat">{found}<small>puzzle located</small></div>
+<div class="stat">{transcribed}<small>transcribed so far</small></div>
 <div class="stat">{absent}<small>no puzzle that day</small></div>
 <div class="stat">{unsure}<small>under review</small></div>
 </div>

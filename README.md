@@ -29,6 +29,7 @@ Newspaper Archive (open, with page images and OCR text). This repo holds an inde
   Puzzles from the missing issues are not included.
 - All 920 issues in the archive for the run are settled by a person: 874 with a puzzle page, 46 without one (14 of those absent days were looked at a second time).
 - Diagramless puzzles, if any, are not yet separated out: the OCR can't detect them.
+- The status page also counts the puzzles transcribed so far, one row each in `gxd-exports.tsv`.
 - Next: fetch the puzzle images, collect the answers (printed in the next day's classifieds), then read the
   puzzles into [xd](https://github.com/century-arcade/xd) format.
 
