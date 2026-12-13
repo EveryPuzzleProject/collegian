@@ -17,7 +17,7 @@
   "typed_clues": "people",
   "ship_grades": []
  },
- "at": "2026-12-13T20:29:43+00:00",
+ "at": "2026-12-13T20:37:27+00:00",
  "counts": {
   "puzzles": 797,
   "shipped": 117,
@@ -35509,18 +35509,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D38 is printed 'Paid'; 'Pair' was meant. Key square r2c4 confirmed as I; proposed 'Paid'->'Pair' for D38; byline set to 'by Mike Shenk' with Crossword as the feature. Ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D38 is printed 'Paid'; 'Pair' was meant. Key square r2c4 confirmed as I; proposed 'Paid'->'Pair' for D38; byline set to 'by Mike Shenk' with Crossword as the feature. Ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1185, 0, 2370, 480] in pixels of the 2370x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -35559,12 +35565,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "6d07adb2ff6a",
+   "as_shipped": "3bd6a6580292",
    "edition": {
     "status": "made",
-    "xd_fp": "ae44ed6c996d",
+    "xd_fp": "441170ec41aa",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -36269,20 +36280,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked the four repaired answers and two low-confidence key squares against the crops; all match the xd, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked the four repaired answers and two low-confidence key squares against the crops; all match the xd, no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1191, 0, 2382, 480] in pixels of the 2382x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 0,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -36310,12 +36327,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "fb018e2b52ec",
+   "as_shipped": "ce0e1996367a",
    "edition": {
     "status": "made",
-    "xd_fp": "fb018e2b52ec",
+    "xd_fp": "7d3b8c3792f0",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -38389,20 +38411,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "All items check out against the crops and key; restored D9's printed blank ('Viet —').; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "All items check out against the crops and key; restored D9's printed blank ('Viet —').; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1152, 0, 2305, 480] in pixels of the 2305x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -38430,12 +38458,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "57a5a52cb11a",
+   "as_shipped": "d042bd44e863",
    "edition": {
     "status": "made",
-    "xd_fp": "57a5a52cb11a",
+    "xd_fp": "237c0d86b2c8",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -46256,20 +46289,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "All items match the crops and key; restored D33's printed blank and removed a stray clue number from D43.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "All items match the crops and key; restored D33's printed blank and removed a stray clue number from D43.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1253, 0, 2506, 480] in pixels of the 2506x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -46297,12 +46336,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "d4c5b288e274",
+   "as_shipped": "6ad43f4a6181",
    "edition": {
     "status": "made",
-    "xd_fp": "d4c5b288e274",
+    "xd_fp": "b9f505c43e0f",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -46903,18 +46947,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "A15 is printed 'Commerical'; 'Commercial' was meant. A15 'Commerical' is printed: proposed as a typo; A62 blank matches; key matches the grid. Ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "A15 is printed 'Commerical'; 'Commercial' was meant. A15 'Commerical' is printed: proposed as a typo; A62 blank matches; key matches the grid. Ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1204, 0, 2408, 480] in pixels of the 2408x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -46955,12 +47005,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "b40cf2debed6",
+   "as_shipped": "2a0328f65c00",
    "edition": {
     "status": "made",
-    "xd_fp": "7a1a84543df5",
+    "xd_fp": "81d038a62d29",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -47420,7 +47475,7 @@
     "ok": true,
     "findings": []
    },
-   "review": "Author trimmed to 'Mike Shenk', as the AI proof reviewer's Ready of 2026-12-13 says it should follow the byline (its comment on meta:byline): the answers line '(Answers in tomorrow's Collegian Classifieds)' ran into it. Cut from the value as read, nothing typed. Asked for by the review of collegian #14.; D6 is printed 'Legates's'; 'Legatees'' was meant. Crops match; byline's run-in answers line removed; D6 'Legates's' proposed as a typo for 'Legatees''. Ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D6 is printed 'Legates's'; 'Legatees'' was meant. Crops match; byline's run-in answers line removed; D6 'Legates's' proposed as a typo for 'Legatees''. Ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1204, 0, 2409, 480] in pixels of the 2409x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 4,
@@ -47464,12 +47519,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "6802eb44124c",
+   "as_shipped": "d9223518abfd",
    "edition": {
     "status": "made",
-    "xd_fp": "011250540382",
+    "xd_fp": "05d03d464968",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -47808,18 +47868,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "A49 is printed 'Serious'; 'Serous' was meant. Checked the five crops; blanks are as printed; A49 'Serious' proposed as a typo for 'Serous'; ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "A49 is printed 'Serious'; 'Serous' was meant. Checked the five crops; blanks are as printed; A49 'Serious' proposed as a typo for 'Serous'; ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1202, 0, 2404, 480] in pixels of the 2404x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 4,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -47860,12 +47926,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "0a3c99991706",
+   "as_shipped": "94ba22ee2a2d",
    "edition": {
     "status": "made",
-    "xd_fp": "25d66dc0719e",
+    "xd_fp": "5e5616a2de23",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -49267,20 +49338,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked 7 clue items and two key squares against crops; all match the xd, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked 7 clue items and two key squares against crops; all match the xd, no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1223, 0, 2446, 480] in pixels of the 2446x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -49308,12 +49385,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "31856aecebaa",
+   "as_shipped": "a7791bff67b3",
    "edition": {
     "status": "made",
-    "xd_fp": "31856aecebaa",
+    "xd_fp": "9a67146a5b8d",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -49346,20 +49428,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked 5 clue items and four key squares against crops; all match the xd, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked 5 clue items and four key squares against crops; all match the xd, no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1243, 0, 2486, 480] in pixels of the 2486x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -49389,12 +49477,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "26c4abffa01d",
+   "as_shipped": "2de5bd613666",
    "edition": {
     "status": "made",
-    "xd_fp": "26c4abffa01d",
+    "xd_fp": "74dd4da02dd6",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -49528,20 +49621,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked all flagged clues and the three low-confidence key squares against the crops; all agree with the xd, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked all flagged clues and the three low-confidence key squares against the crops; all agree with the xd, no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1178, 0, 2356, 480] in pixels of the 2356x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -49571,12 +49670,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "60c9c3e56d77",
+   "as_shipped": "866c2b645d57",
    "edition": {
     "status": "made",
-    "xd_fp": "60c9c3e56d77",
+    "xd_fp": "2bb404fc93fa",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -50443,18 +50547,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "A40 is printed 'Brael'; 'Brawl' was meant. Checked crops and the key's right column (DEAR, SETTO, LUCE); proposed A40 'Brael' -> 'Brawl' as a printer's typo; ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "A40 is printed 'Brael'; 'Brawl' was meant. Checked crops and the key's right column (DEAR, SETTO, LUCE); proposed A40 'Brael' -> 'Brawl' as a printer's typo; ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1205, 0, 2411, 480] in pixels of the 2411x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -50493,12 +50603,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "b6665f6b9b66",
+   "as_shipped": "23bd3fef35f5",
    "edition": {
     "status": "made",
-    "xd_fp": "786533f71617",
+    "xd_fp": "c06acc840575",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -50531,20 +50646,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked A20 against its crop: matches as printed; nothing to change.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked A20 against its crop: matches as printed; nothing to change.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1205, 0, 2411, 480] in pixels of the 2411x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -50572,12 +50693,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "4fadd2873413",
+   "as_shipped": "ffb8df8824c7",
    "edition": {
     "status": "made",
-    "xd_fp": "4fadd2873413",
+    "xd_fp": "74048a508c5c",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -52275,20 +52401,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked the three blank clues against their crops (all as printed) and settled the title as untitled by the publication rule; no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked the three blank clues against their crops (all as printed) and settled the title as untitled by the publication rule; no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1182, 0, 2364, 480] in pixels of the 2364x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 4,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -52319,12 +52451,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "beb89d751351",
+   "as_shipped": "9f0e7fda6a73",
    "edition": {
     "status": "made",
-    "xd_fp": "66ab7288aab4",
+    "xd_fp": "4d6996740477",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -53288,18 +53425,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "The answer key printed 'D' at r7c7; corrected to 'P', which the crossing clues require. Cleaned the answers line out of byline/author; corrected the key's misprint at r7c7 (D to P: PONTS, PIKER); title banner settled as an ad.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1137, 0, 2274, 480] in pixels of the 2274x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; The answer key printed 'D' at r7c7; corrected to 'P', which the crossing clues require. Cleaned the answers line out of byline/author; corrected the key's misprint at r7c7 (D to P: PONTS, PIKER); title banner settled as an ad.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -53332,12 +53475,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "d12720c3a12d",
+   "as_shipped": "cad529dc7dff",
    "edition": {
     "status": "made",
-    "xd_fp": "d12720c3a12d",
+    "xd_fp": "c91d2460df3d",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -58617,20 +58765,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked all text-step findings and low-confidence key squares against the crops; the xd matches the print, D11 numbering is correct.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked all text-step findings and low-confidence key squares against the crops; the xd matches the print, D11 numbering is correct.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1153, 0, 2307, 480] in pixels of the 2307x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 0,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -58658,12 +58812,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "b7d882586e8c",
+   "as_shipped": "ad19cd6897aa",
    "edition": {
     "status": "made",
-    "xd_fp": "b7d882586e8c",
+    "xd_fp": "fa2a3435aaa5",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -58804,20 +58963,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked D6, A15, the byline and the low-confidence key square against the crops; everything matches the print.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked D6, A15, the byline and the low-confidence key square against the crops; everything matches the print.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1138, 0, 2277, 480] in pixels of the 2277x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -58845,12 +59010,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "ae197c7e75bf",
+   "as_shipped": "1ea33f604f18",
    "edition": {
     "status": "made",
-    "xd_fp": "ae197c7e75bf",
+    "xd_fp": "90e12c02306a",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -60119,20 +60289,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked blanks, unknown answers, A24 and three low-confidence key squares against crops; all agree, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked blanks, unknown answers, A24 and three low-confidence key squares against crops; all agree, no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1137, 0, 2275, 480] in pixels of the 2275x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 3,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -60160,12 +60336,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "bc3aa5928b74",
+   "as_shipped": "478765d6e87e",
    "edition": {
     "status": "made",
-    "xd_fp": "bc3aa5928b74",
+    "xd_fp": "c5227fab6004",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -62058,20 +62239,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked A62, A11, D1 crops and the key; all agree with the xd. No changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked A62, A11, D1 crops and the key; all agree with the xd. No changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1179, 0, 2358, 480] in pixels of the 2358x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -62099,12 +62286,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "9e550dc4215c",
+   "as_shipped": "fd9e92c9888a",
    "edition": {
     "status": "made",
-    "xd_fp": "9e550dc4215c",
+    "xd_fp": "43a07946dd8e",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -63748,20 +63940,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked A58's crop: the blank is printed. No changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked A58's crop: the blank is printed. No changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1193, 0, 2387, 480] in pixels of the 2387x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -63789,12 +63987,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "c14680048b23",
+   "as_shipped": "7107a32e9cc2",
    "edition": {
     "status": "made",
-    "xd_fp": "c14680048b23",
+    "xd_fp": "a5beb7886449",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -68991,18 +69194,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "A24 is printed 'by'; 'buy' was meant. A44 is printed 'follishly'; 'foolishly' was meant. Key matches the grid; byline/author stripped of the answers line; A24 'by' and A44 'follishly' proposed as printer's typos.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "A24 is printed 'by'; 'buy' was meant. A44 is printed 'follishly'; 'foolishly' was meant. Key matches the grid; byline/author stripped of the answers line; A24 'by' and A44 'follishly' proposed as printer's typos.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1184, 0, 2369, 480] in pixels of the 2369x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -69048,12 +69257,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "fadfc9e5c782",
+   "as_shipped": "694458411b90",
    "edition": {
     "status": "made",
-    "xd_fp": "625e0aa01c3f",
+    "xd_fp": "8787a7cb7867",
     "held": [],
-    "corrections": 2
+    "corrections": 2,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -75531,18 +75745,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D26 is printed 'protrayer'; 'portrayer' was meant. Key matches the grid; theme puns confirmed; D26 'protrayer' proposed as a printer's typo; no edits.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D26 is printed 'protrayer'; 'portrayer' was meant. Key matches the grid; theme puns confirmed; D26 'protrayer' proposed as a printer's typo; no edits.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1188, 0, 2376, 480] in pixels of the 2376x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 4,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -75581,12 +75801,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "021032afabe5",
+   "as_shipped": "7d1008a189dc",
    "edition": {
     "status": "made",
-    "xd_fp": "cfec7af4197f",
+    "xd_fp": "550079a406ce",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -76946,18 +77171,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D41 is printed 'bare bareback'; 'bareback' was meant. Key matches the grid; byline/author stripped of running head and answers line; D41's doubled 'bare' proposed as a printer's typo.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D41 is printed 'bare bareback'; 'bareback' was meant. Key matches the grid; byline/author stripped of running head and answers line; D41's doubled 'bare' proposed as a printer's typo.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1104, 0, 2209, 480] in pixels of the 2209x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -76996,12 +77227,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "40a05ac19cc6",
+   "as_shipped": "81e6cf3b89e9",
    "edition": {
     "status": "made",
-    "xd_fp": "dc5ba7ca5b26",
+    "xd_fp": "f75e944c6f8b",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -78186,18 +78422,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked the flagged clues and key squares against the crops: all agree; D34's blank restored from the crop, byline and author trimmed of the running head and answers line.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked the flagged clues and key squares against the crops: all agree; D34's blank restored from the crop, byline and author trimmed of the running head and answers line.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1134, 0, 2269, 480] in pixels of the 2269x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 3,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -78227,12 +78469,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "ccc5d1a41e26",
+   "as_shipped": "397f7f0ceaa9",
    "edition": {
     "status": "made",
-    "xd_fp": "ccc5d1a41e26",
+    "xd_fp": "9a863de7ea2a",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -78673,18 +78920,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "A63 is printed 'Castel'; 'Castle' was meant. A64 is printed 'tail'; 'tale' was meant. Checked the flagged clues and key squares against the crops: all agree; two printer's typos proposed (Castel, tail); byline and author trimmed.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "A63 is printed 'Castel'; 'Castle' was meant. A64 is printed 'tail'; 'tale' was meant. Checked the flagged clues and key squares against the crops: all agree; two printer's typos proposed (Castel, tail); byline and author trimmed.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1171, 0, 2343, 480] in pixels of the 2343x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -78730,12 +78983,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "11efa871857f",
+   "as_shipped": "b721f51fdef0",
    "edition": {
     "status": "made",
-    "xd_fp": "111ca2ab7189",
+    "xd_fp": "6621530e5071",
     "held": [],
-    "corrections": 2
+    "corrections": 2,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -79611,18 +79869,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D44 is printed 'od'; 'of' was meant. Checked the flagged clues and key squares against the crops: all agree; one printer's typo proposed (od for of).; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D44 is printed 'od'; 'of' was meant. Checked the flagged clues and key squares against the crops: all agree; one printer's typo proposed (od for of).; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1160, 0, 2321, 480] in pixels of the 2321x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -79666,12 +79930,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "eb914fa46f13",
+   "as_shipped": "435d7b786ef1",
    "edition": {
     "status": "made",
-    "xd_fp": "db222a8dc2b7",
+    "xd_fp": "381c14d70fda",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -79984,18 +80253,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "A10 is printed 'Catherdral'; 'Cathedral' was meant. Checked A10 against its crop and the byline: one printer's typo proposed (Catherdral); nothing else to change.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "A10 is printed 'Catherdral'; 'Cathedral' was meant. Checked A10 against its crop and the byline: one printer's typo proposed (Catherdral); nothing else to change.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1151, 0, 2302, 480] in pixels of the 2302x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -80040,12 +80315,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "934337e55b26",
+   "as_shipped": "cfca81270a6d",
    "edition": {
     "status": "made",
-    "xd_fp": "f8f18b7648eb",
+    "xd_fp": "32c9de789fd5",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -80439,20 +80719,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked the byline, A16/D12 against their crops and r2c14 on the key; all agree, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked the byline, A16/D12 against their crops and r2c14 on the key; all agree, no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1162, 0, 2324, 480] in pixels of the 2324x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -80485,12 +80771,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "d6d2b332aa9e",
+   "as_shipped": "bc6d8f34fde9",
    "edition": {
     "status": "made",
-    "xd_fp": "d6d2b332aa9e",
+    "xd_fp": "fd761b5187ef",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -82203,20 +82494,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "All flagged clues match their crops; the low-confidence key squares agree with the printed key and crossings. No changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "All flagged clues match their crops; the low-confidence key squares agree with the printed key and crossings. No changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1150, 0, 2301, 480] in pixels of the 2301x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 0,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -82244,12 +82541,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "60e3167b4522",
+   "as_shipped": "50c9cbbcf3e4",
    "edition": {
     "status": "made",
-    "xd_fp": "60e3167b4522",
+    "xd_fp": "09860147f9ea",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -82437,18 +82739,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D33 is printed 'Midwest'; 'Mideast' was meant. Checks confirmed; A16 blank restored to a dash; D33 'Midwest' proposed as typo for 'Mideast'.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D33 is printed 'Midwest'; 'Mideast' was meant. Checks confirmed; A16 blank restored to a dash; D33 'Midwest' proposed as typo for 'Mideast'.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1173, 0, 2347, 480] in pixels of the 2347x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -82487,12 +82795,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "17ee1112c0c6",
+   "as_shipped": "568a287e3bb0",
    "edition": {
     "status": "made",
-    "xd_fp": "c9e6e9bc0994",
+    "xd_fp": "7cd012bb9182",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -82698,20 +83011,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "A18 and the low-confidence key squares all agree with the crops; no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "A18 and the low-confidence key squares all agree with the crops; no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1170, 0, 2341, 480] in pixels of the 2341x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 0,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -82739,12 +83058,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "caa07265ea04",
+   "as_shipped": "5c055b41e868",
    "edition": {
     "status": "made",
-    "xd_fp": "caa07265ea04",
+    "xd_fp": "a0b823231116",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -86061,20 +86385,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked D8, A17, D18, A42, D36, A48, D39 and the key against their crops; all agree, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked D8, A17, D18, A42, D36, A48, D39 and the key against their crops; all agree, no changes.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1198, 0, 2396, 480] in pixels of the 2396x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -86100,12 +86430,17 @@
     "fixed": [],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "f24c7dbe7050",
+   "as_shipped": "563cf322768c",
    "edition": {
     "status": "made",
-    "xd_fp": "f24c7dbe7050",
+    "xd_fp": "3327d9c66081",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -87043,20 +87378,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Fixed the key's COOPERATE (r7c10 P, r7c11 E, giving MATCHUPS and LIME) and a stray number in A55; everything else checks.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Fixed the key's COOPERATE (r7c10 P, r7c11 E, giving MATCHUPS and LIME) and a stray number in A55; everything else checks.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1152, 0, 2305, 480] in pixels of the 2305x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 3,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -87084,12 +87425,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "c312e5e15b15",
+   "as_shipped": "53429c665ddb",
    "edition": {
     "status": "made",
-    "xd_fp": "c312e5e15b15",
+    "xd_fp": "478f11800731",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -87122,20 +87468,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked every flagged clue and the key against the crops; restored A32's dropped end blank; ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked every flagged clue and the key against the crops; restored A32's dropped end blank; ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1177, 0, 2354, 480] in pixels of the 2354x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 3,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -87163,12 +87515,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "054c635a323d",
+   "as_shipped": "6d4f11f112d4",
    "edition": {
     "status": "made",
-    "xd_fp": "054c635a323d",
+    "xd_fp": "165438db998e",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -87201,20 +87558,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked the flagged clues and the key squares against the crops; nothing to change; ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked the flagged clues and the key squares against the crops; nothing to change; ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1173, 0, 2347, 480] in pixels of the 2347x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -87242,12 +87605,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "d4b44c5164c2",
+   "as_shipped": "d1cd1e3e8170",
    "edition": {
     "status": "made",
-    "xd_fp": "d4b44c5164c2",
+    "xd_fp": "062d1b5b8c57",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -87602,20 +87970,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked the flagged clues, byline and key squares against the crops; all as printed; ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked the flagged clues, byline and key squares against the crops; all as printed; ready.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1146, 0, 2292, 480] in pixels of the 2292x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -87643,12 +88017,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "c660765ff449",
+   "as_shipped": "6660d0386a17",
    "edition": {
     "status": "made",
-    "xd_fp": "c660765ff449",
+    "xd_fp": "9da983c0a37a",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -87795,18 +88174,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D5 is printed 'or'; 'of' was meant. Clues and key squares checked against the crops; D5 restored to the printed 'or' with a typo proposal for 'of'.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D5 is printed 'or'; 'of' was meant. Clues and key squares checked against the crops; D5 restored to the printed 'or' with a typo proposal for 'of'.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1179, 0, 2359, 480] in pixels of the 2359x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -87845,12 +88230,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "1ac9a41ae8e3",
+   "as_shipped": "6affb9bccd8d",
    "edition": {
     "status": "made",
-    "xd_fp": "1c832d4f42ad",
+    "xd_fp": "b9d65596174d",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -88034,18 +88424,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D24 is printed 'aggrogantly'; 'arrogantly' was meant. Byline and author trimmed to Mike Shenk; D24 'aggrogantly' proposed as a typo for 'arrogantly'; other items check out.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D24 is printed 'aggrogantly'; 'arrogantly' was meant. Byline and author trimmed to Mike Shenk; D24 'aggrogantly' proposed as a typo for 'arrogantly'; other items check out.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1191, 0, 2382, 480] in pixels of the 2382x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 3,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -88084,12 +88480,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "988b2f9a05e1",
+   "as_shipped": "47a62b5ad77f",
    "edition": {
     "status": "made",
-    "xd_fp": "8d049db08057",
+    "xd_fp": "227e4c84a714",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -89180,18 +89581,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Byline and author trimmed to Mike Shenk; A35 and all low-confidence key squares confirmed.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Byline and author trimmed to Mike Shenk; A35 and all low-confidence key squares confirmed.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1174, 0, 2349, 480] in pixels of the 2349x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -89221,12 +89628,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "d68ffdd25ab4",
+   "as_shipped": "3254f0ec4bad",
    "edition": {
     "status": "made",
-    "xd_fp": "d68ffdd25ab4",
+    "xd_fp": "7082cad92d85",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -89483,6 +89895,12 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
@@ -89524,12 +89942,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "cf2a2b2145e9",
+   "as_shipped": "3c3780eac151",
    "edition": {
     "status": "made",
-    "xd_fp": "cf2a2b2145e9",
+    "xd_fp": "f74f6fcbc12e",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -89923,18 +90346,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D8 is printed 'Occurence'; 'Occurrence' was meant. Key matches the grid; fixed the run-in byline and proposed Occurence->Occurrence.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D8 is printed 'Occurence'; 'Occurrence' was meant. Key matches the grid; fixed the run-in byline and proposed Occurence->Occurrence.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1175, 0, 2351, 480] in pixels of the 2351x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 2,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -89973,12 +90402,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "5641cc1ddbff",
+   "as_shipped": "04dfea204cdb",
    "edition": {
     "status": "made",
-    "xd_fp": "5aca188d5fc2",
+    "xd_fp": "4c3aaac5f2d8",
     "held": [],
-    "corrections": 1
+    "corrections": 1,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -90513,20 +90947,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Fixed the key's misread X to H at r4c9 (THE LARK, SIGHS); clues, byline and other key squares check out.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Fixed the key's misread X to H at r4c9 (THE LARK, SIGHS); clues, byline and other key squares check out.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1179, 0, 2359, 480] in pixels of the 2359x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -90561,12 +91001,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "afa56e06841d",
+   "as_shipped": "542fadaa38b7",
    "edition": {
     "status": "made",
-    "xd_fp": "afa56e06841d",
+    "xd_fp": "0c225e42c7dd",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -92590,20 +93035,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked the key crop; fixed r8c15 B->E (SNEE, PIED); the rest of the grid matches the key.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked the key crop; fixed r8c15 B->E (SNEE, PIED); the rest of the grid matches the key.; The \"Crossword\" banner is printed over this puzzle: the puzzle's crop (page.jpg, its top right, box [1172, 0, 2345, 480] in pixels of the 2345x1600 crop) shows \"Crossword\" in display type with \"by Mike Shenk\" under it, above the Down list. The OCR read no line for it. Feature set to \"Crossword\" by the owner's rule in editorial.md (2026-12-13: the banner is the feature's name, the puzzle untitled). Looked at to diagnose, nothing else typed. Asked for by the review of collegian #17.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -92631,12 +93082,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "c3594bb454de",
+   "as_shipped": "0c750ebfc203",
    "edition": {
     "status": "made",
-    "xd_fp": "c3594bb454de",
+    "xd_fp": "fbb45d953b0b",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
