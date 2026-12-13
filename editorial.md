@@ -36,3 +36,9 @@ Each note: what the paper does, how we transcribe it, and where it was settled.
   `key_entries`), so a letter the crossings contradict is far more often a misreading than a
   misprint: only a letter the crop shows plainly, with both crossing clues against it, is one.
   (Alex, 2026-11-11.)
+- **"Crossword" over the grid is the feature's name, not a title.** From 1978 the puzzle runs under a
+  banner, "Crossword by Mike Shenk" (sometimes with the answers line after it). "Crossword" is the
+  name of the feature: transcribe it as `Feature: Crossword` and the puzzle as untitled (no `Title`),
+  with the byline as `by Mike Shenk`. Don't ask whether "Crossword" is the title; ask only when some
+  other words stand where a title would. The edition may give the feature's name as the Title, as a
+  fallback (blitz `design/ship.md`, "A Title from the feature heading"). (Alex, 2026-12-13.)
