@@ -17,7 +17,7 @@
   "typed_clues": "people",
   "ship_grades": []
  },
- "at": "2026-12-13T19:23:01+00:00",
+ "at": "2026-12-13T19:42:46+00:00",
  "counts": {
   "puzzles": 797,
   "shipped": 112,
@@ -47364,18 +47364,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D6 is printed 'Legates's'; 'Legatees'' was meant. Crops match; byline's run-in answers line removed; D6 'Legates's' proposed as a typo for 'Legatees''. Ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Author trimmed to 'Mike Shenk', as the AI proof reviewer's Ready of 2026-12-13 says it should follow the byline (its comment on meta:byline): the answers line '(Answers in tomorrow's Collegian Classifieds)' ran into it. Cut from the value as read, nothing typed. Asked for by the review of collegian #14.; D6 is printed 'Legates's'; 'Legatees'' was meant. Crops match; byline's run-in answers line removed; D6 'Legates's' proposed as a typo for 'Legatees''. Ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 4,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -47414,10 +47420,10 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "eefffc4f96c4",
+   "as_shipped": "6802eb44124c",
    "edition": {
     "status": "made",
-    "xd_fp": "0c03250d76fe",
+    "xd_fp": "011250540382",
     "held": [],
     "corrections": 1
    }
@@ -78853,11 +78859,11 @@
    "as_shipped": "94663fe3058b",
    "edition": {
     "status": "made",
-    "xd_fp": "8c15461998e6",
+    "xd_fp": "edf30836239f",
     "held": [],
     "corrections": 1,
     "title": {
-     "text": "Crossword by Mike Shenk Answers in Wednesday's Collegian classifieds",
+     "text": "Crossword",
      "from": "feature",
      "feature": "Crossword by Mike Shenk Answers in Wednesday's Collegian classifieds"
     },
