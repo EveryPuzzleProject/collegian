@@ -17,7 +17,7 @@
   "typed_clues": "people",
   "ship_grades": []
  },
- "at": "2026-12-13T19:44:43+00:00",
+ "at": "2026-12-13T20:16:50+00:00",
  "counts": {
   "puzzles": 797,
   "shipped": 117,
@@ -56131,20 +56131,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked dash blanks, unknown-answer clues, as-printed spellings and two low-confidence key squares against crops; all agree.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked dash blanks, unknown-answer clues, as-printed spellings and two low-confidence key squares against crops; all agree.; Feature, Byline and Author as read each carry \"(Answers in tomorrow's Collegian Classifieds)\" and the banner: cut to Feature \"Crossword\", Byline \"by Mike Shenk\", Author \"Mike Shenk\", by the owner's rule in editorial.md (2026-12-13): \"Crossword\" over the grid is the feature's name, the byline \"by Mike Shenk\". Cut from the values as read, nothing typed. Asked for by the re-check of collegian #16.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 5,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -56176,31 +56182,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "4feb039a783a",
+   "as_shipped": "0feaaaa9e159",
    "edition": {
     "status": "made",
-    "xd_fp": "41ec76c85d0d",
+    "xd_fp": "fac3f4ad5454",
     "held": [],
     "corrections": 0,
     "title": {
      "text": "Crossword",
      "from": "feature",
-     "feature": "Crossword by Mike Shenk (Answers in tomorrow's Collegian Classifieds)"
-    },
-    "headers": [
-     {
-      "header": "Feature",
-      "text": "Crossword",
-      "printed": "Crossword by Mike Shenk (Answers in tomorrow's Collegian Classifieds)",
-      "why": "cut before its byline"
-     },
-     {
-      "header": "Byline",
-      "text": "by Mike Shenk (Answers in tomorrow's Collegian Classifieds)",
-      "printed": "Crossword by Mike Shenk (Answers in tomorrow's Collegian Classifieds)",
-      "why": "begins at \"by\": the words before it are the feature's name or the puzzle's"
-     }
-    ]
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -78541,20 +78533,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked 16 clue crops and the answer key; all match the xd, D42's printed '43' is a sheet numbering slip already placed correctly. Ready.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Checked 16 clue crops and the answer key; all match the xd, D42's printed '43' is a sheet numbering slip already placed correctly. Ready.; Feature, Byline and Author as read carry the page's running head (\"The Daily Collegian Monday, June 23, 1980—9\") and the answers line: cut to Feature \"Crossword\", Byline \"by Mike Shenk\", Author \"Mike Shenk\", by the owner's rule in editorial.md (2026-12-13): \"Crossword\" over the grid is the feature's name, the byline \"by Mike Shenk\". Cut from the values as read, nothing typed. Asked for by the re-check of collegian #16.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -78582,16 +78580,16 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "4b38a4afca8f",
+   "as_shipped": "8acc59a4e42d",
    "edition": {
     "status": "made",
-    "xd_fp": "d95c82c1ef63",
+    "xd_fp": "a38cf27f31b4",
     "held": [],
     "corrections": 0,
     "title": {
-     "text": "The Daily Collegian Monday, June 23, 1980—9 Crossword by Mike Shenk Answers in Wednesday's Collegian classifieds",
+     "text": "Crossword",
      "from": "feature",
-     "feature": "The Daily Collegian Monday, June 23, 1980—9 Crossword by Mike Shenk Answers in Wednesday's Collegian classifieds"
+     "feature": "Crossword"
     }
    }
   },
@@ -78864,18 +78862,24 @@
      "answer": "ready",
      "at": "2026-12-13",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "D45 is printed 'around'; 'a round' was meant. Checked the flagged clues and key squares against the crops: all agree; one printer's typo proposed (around for 'a round'); byline and author trimmed of the answers line.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "D45 is printed 'around'; 'a round' was meant. Checked the flagged clues and key squares against the crops: all agree; one printer's typo proposed (around for 'a round'); byline and author trimmed of the answers line.; Feature as read ran the byline and the answers line into the banner (\"Crossword by Mike Shenk Answers in Wednesday's Collegian classifieds\"); cut to \"Crossword\", by the owner's rule in editorial.md (2026-12-13): \"Crossword\" over the grid is the feature's name, the byline \"by Mike Shenk\". Cut from the values as read, nothing typed. Asked for by the re-check of collegian #16.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
     "at": "2026-12-13"
    },
@@ -78914,7 +78918,7 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "94663fe3058b",
+   "as_shipped": "f907b005ef20",
    "edition": {
     "status": "made",
     "xd_fp": "edf30836239f",
@@ -78923,16 +78927,8 @@
     "title": {
      "text": "Crossword",
      "from": "feature",
-     "feature": "Crossword by Mike Shenk Answers in Wednesday's Collegian classifieds"
-    },
-    "headers": [
-     {
-      "header": "Feature",
-      "text": "Crossword",
-      "printed": "Crossword by Mike Shenk Answers in Wednesday's Collegian classifieds",
-      "why": "cut before its byline"
-     }
-    ]
+     "feature": "Crossword"
+    }
    }
   },
   {
@@ -84059,20 +84055,26 @@
      "answer": "ready",
      "at": "2026-11-11",
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "kind": "ai",
+     "answer": "ready",
+     "at": "2026-12-13",
+     "who": "Claude (Collegian batch manager)"
     }
    ],
    "check": {
     "ok": true,
     "findings": []
    },
-   "review": "Checked D52, A27, D21 against crops and the whole key against the grid; all agree, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "review": "Byline as read carries the page's running head (\"The Daily Collegian Thursday Oct. 30, 1980—13\") and the banner; no Feature was read. Feature \"Crossword\", Byline \"by Mike Shenk\", by the owner's rule in editorial.md (2026-12-13): \"Crossword\" over the grid is the feature's name, the byline \"by Mike Shenk\". Cut from the values as read, nothing typed. Asked for by the re-check of collegian #16.; Checked D52, A27, D21 against crops and the whole key against the grid; all agree, no changes.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
    "grade": "incomplete",
    "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger, or the publication's rules: pubrules.py): labelled on the proof page",
    "flags": 1,
    "settled": {
-    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "by": "Claude (Collegian batch manager)",
     "kind": "ai",
-    "at": "2026-11-11"
+    "at": "2026-12-13"
    },
    "doubts": [],
    "gaps": [
@@ -84107,12 +84109,17 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "16b280576063",
+   "as_shipped": "c38606409cbd",
    "edition": {
     "status": "made",
-    "xd_fp": "16b280576063",
+    "xd_fp": "213d3d952793",
     "held": [],
-    "corrections": 0
+    "corrections": 0,
+    "title": {
+     "text": "Crossword",
+     "from": "feature",
+     "feature": "Crossword"
+    }
    }
   },
   {
