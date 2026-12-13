@@ -76,6 +76,10 @@ this repo's branch is merged.
 - In PowerShell `$R` and `$r` are one variable: don't name the run folder `$R` in a script that also
   uses `$r`.
 
+## Since then
+
+- 2026-12-13 (`2026-12-13.md`): nothing new passes the ship rule on today's code; the 69 are on the edition path (`edition/`, `shipped.tsv`), edition not published.
+
 ## Next week, from the 2026-11-10 report
 
 1. The owner's three decisions (ship the 69 and publish run2; the 271-puzzle review; no-key-printed).

@@ -18,6 +18,10 @@ Newspaper Archive (open, with page images and OCR text). This repo holds an inde
 - `puzzles.tsv`: one row per issue in the archive for the run (920 issues): `found` (a puzzle on `page`),
   `absent` (a person looked: no puzzle that day) or, in a working copy, `unsure` (under review), and the archive link.
   The archive's page numbers (`seq`) count spreads in scan order, not the printed page numbers.
+- `xd/`: the puzzles transcribed so far (shipped by `blitz ship`), as printed, with `provenance.jsonl` saying how each
+  was read and reviewed; `edition/`: each one's edition, derived from it by rule (blitz `design/ship.md`, "The edition");
+  `shipped.tsv`: the manifest of the editions (status `held: not-published` until the owner publishes the batch's
+  edition on its batch page); `pipeline/edition.json`: what each edition was made from.
 - `exceptions.tsv`: oddities. 1978-01-20 reprints a missed grid on the front page, with an apology and no clues;
   nine issues from 1981-06-10 carry the help-wanted ad; 1976-03-22 is a puzzle titled "Nazism" whose grid is
   swastika-shaped (flagged for care when it is imported).
@@ -29,7 +33,8 @@ Newspaper Archive (open, with page images and OCR text). This repo holds an inde
   Puzzles from the missing issues are not included.
 - All 920 issues in the archive for the run are settled by a person: 874 with a puzzle page, 46 without one (14 of those absent days were looked at a second time).
 - Diagramless puzzles, if any, are not yet separated out: the OCR can't detect them.
-- The status page also counts the puzzles transcribed so far, one row each in `gxd-exports.tsv`.
+- The status page also counts the puzzles transcribed so far and those whose edition is published, from
+  `shipped.tsv` (below).
 - Next: fetch the puzzle images, collect the answers (printed in the next day's classifieds), then read the
   puzzles into [xd](https://github.com/century-arcade/xd) format.
 

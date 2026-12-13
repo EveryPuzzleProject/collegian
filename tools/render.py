@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Render the Daily Collegian status page, site/index.html (plus copies of
 puzzles.tsv and exceptions.tsv), from puzzles.tsv and exceptions.tsv, with the
-count of puzzles transcribed so far from gxd-exports.tsv (one row per finished
-puzzle). Runs in CI on every push to main; locally:
+counts of puzzles transcribed and published so far from shipped.tsv, the
+publication's manifest of its editions (blitz design/ship.md, "The edition": one
+row per shipped puzzle, with whether its edition is published). Runs in CI on every push to main; locally:
 
     python tools/render.py
 
@@ -76,7 +77,9 @@ def main() -> None:
     label = lambda s: STATES.get(s, (s, ""))[0]
     total = len(rows)
     found, absent, unsure = count["found"], count["absent"], count["unsure"]
-    transcribed = len(read("gxd-exports.tsv"))
+    shipped = [r for r in read("shipped.tsv") if r.get("status") != "withdrawn"]
+    transcribed = len(shipped)
+    published = sum(r.get("status") == "published" for r in shipped)
     first_d, last_d = dt.date.fromisoformat(rows[0]["date"]), dt.date.fromisoformat(rows[-1]["date"])
 
     def cell(d: dt.date) -> str:
@@ -200,6 +203,7 @@ crossword is on in every issue the archive holds, the first step to preserving t
 <div class="stat">{total}<small>issues in the archive</small></div>
 <div class="stat">{found}<small>puzzle located</small></div>
 <div class="stat">{transcribed}<small>transcribed so far</small></div>
+<div class="stat">{published}<small>edition published</small></div>
 <div class="stat">{absent}<small>no puzzle that day</small></div>
 <div class="stat">{unsure}<small>under review</small></div>
 </div>
