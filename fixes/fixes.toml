@@ -38,6 +38,29 @@ from = "1976-03-11"
 to = "1981-05-15"
 note = "the series is Mike Shenk's (1976-03-11 to 1981-05-15); the byline is printed with the Crossword banner, often as artwork the OCR doesn't read"
 
+# The standing Feature: from December 1977 the puzzle prints under a "Crossword" banner set in display
+# type the OCR doesn't read (on 42 of the untitled puzzles shipped by 2026-12-13 no line gave it; the
+# batch manager looked at the top of all 42 crops to diagnose, and every one shows the banner). The
+# owner's ruling (editorial.md, 2026-12-13): "Crossword" is the feature's name and the puzzle is
+# untitled. Where no printed line gives a Feature, this is it, shown on the proof page as a
+# publication rule. A Feature read from a printed line always wins.
+[[publication.feature]]
+value = "Crossword"
+from = "1977-12-01"
+to = "1981-05-15"
+note = "the Crossword banner over the puzzle from December 1977, display type the OCR often doesn't read; the owner's ruling in editorial.md: it is the feature's name"
+
+# The answers note printed with the puzzle ("(Answers in tomorrow's Collegian Classifieds)", "(answers
+# on page 6)"): the owner, 2026-12-13, text printed with the puzzle goes in Notes (editorial.md). A line
+# that is the note is labelled instructions and kept; the note read on the end of the byline's line is
+# split off as a line of its own. Spellings as read.
+[[publication.note_line]]
+pattern = "\\(?\\s*answers?\\s+(?:in|on)\\b.*$"
+label = "instructions"
+from = "1976-03-11"
+to = "1981-05-15"
+note = "the answers note printed with the puzzle; the owner: text printed with the puzzle goes in Notes"
+
 # The pages are the Penn State newspaper archive's page images of The Daily Collegian, described
 # in collegian-scans/pages.tsv (xword-ocr docs/sources.md): for each issue a whole page, the
 # puzzle crop at native resolution (crop_of), and the answer key's crop with the puzzle it answers
