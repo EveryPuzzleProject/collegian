@@ -49,3 +49,10 @@ Files here:
 - `doubts.md`: each note line's readers' doubts. The word "case" or "letter" for each doubt is the
   recorder's classification of what the reader wrote.
 - `reread.tsv`: the 13 corrected lines.
+
+**Re-run with blitz main 17b1c53 (#214), 2026-12-14.** The first write listed each re-read line a second
+time in the rows' `edits.packet`, credited to the AI reviewer's text review. Before the merge, the 13 rows
+were written again in a new commit: the ship outputs were put back as they are on main, and the same
+`ship --write` was run again. The 13 rows now credit each read to its reader (stage "read from the crop").
+Nothing else changed: the xds, editions, `shipped.tsv`, `pipeline/edition.json` and `gxd-exports.tsv` are
+identical to a21b207, and the 229 older rows are untouched. It was checked on scratch first, as before.
